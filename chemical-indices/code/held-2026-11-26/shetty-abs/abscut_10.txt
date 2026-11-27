@@ -1,0 +1,9 @@
+n=10 p=0 graphs=9743542 ABSmax 42.4264068712 x1 I~~~~~~~w
+n=10 p=1 graphs=1690206 ABSmax 34.6007203914 x1 ITm||}~~w
+n=10 p=2 graphs=239728 ABSmax 27.7579420857 x1 ICe[{~^nw
+n=10 p=3 graphs=35839 ABSmax 21.8911566178 x1 I?aK]]nfw
+n=10 p=4 graphs=6056 ABSmax 16.9885420548 x1 I?AELMVbw
+n=10 p=5 graphs=1029 ABSmax 13.0267548146 x1 I?AEDERaw
+n=10 p=6 graphs=155 ABSmax 9.6208960617 x1 I?AE@aIgg
+n=10 p=7 graphs=15 ABSmax 7.3369705871 x1 I?ABAaGgG
+n=10 p=8 graphs=1 ABSmax 6.1044480067 x1 I?ABA_gc?

@@ -1,0 +1,23 @@
+n 8 graphs 194
+m 7 all max 5.894011562930 cnt 1 : G?B@_[
+m 7 all min 5.143137261681 cnt 1 : G?`ad?
+m 8 all max 6.457056274684 cnt 1 : G?b@cK
+m 8 all min 4.898979485566 cnt 1 : G?qa`_
+m 8 mindeg>=2 max 4.898979485566 cnt 1 : G?qa`_
+m 8 mindeg>=2 min 4.898979485566 cnt 1 : G?qa`_
+m 9 all max 7.081294141987 cnt 1 : G?`cuG
+m 9 all min 5.528767216464 cnt 1 : GCOe`W
+m 9 mindeg>=2 max 6.323520916159 cnt 1 : G?qa`o
+m 9 mindeg>=2 min 5.528767216464 cnt 1 : GCOe`W
+m 10 all max 7.680916163646 cnt 1 : GCQeRG
+m 10 all min 5.915322230805 cnt 1 : GCp`eO
+m 10 mindeg>=2 max 7.246924691254 cnt 1 : G?otQg
+m 10 mindeg>=2 min 5.915322230805 cnt 1 : GCp`eO
+m 11 all max 7.993923743272 cnt 1 : GCQrV?
+m 11 all min 6.336555896998 cnt 1 : GCXed_
+m 11 mindeg>=2 max 7.993923743272 cnt 1 : GCQrV?
+m 11 mindeg>=2 min 6.336555896998 cnt 1 : GCXed_
+m 12 all max 8.121320343560 cnt 1 : GCY^B_
+m 12 all min 6.388722666335 cnt 1 : GCXmd_
+m 12 mindeg>=2 max 8.121320343560 cnt 1 : GCY^B_
+m 12 mindeg>=2 min 6.388722666335 cnt 1 : GCXmd_

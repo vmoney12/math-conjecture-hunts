@@ -1,0 +1,1 @@
+target Oh_GK?@?K??@?@_???G?@ n=16 m=15 sum d^2=70 | graphs 860041 same m and sum d^2 19939 | same psi(L) 0 same psi(Q) 0 both 0 (includes the target itself)

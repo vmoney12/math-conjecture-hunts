@@ -1,0 +1,16 @@
+n=5
+max_d1 17.1151815346 DQo
+max_d2 7.5615528128 DQo
+tree_min_d1 13.4244289009 D?{
+tree_min_d2 5.0000000000 D?{
+uni_min_d1 12.0000000000 DUW
+uni_max_d1 14.4202035376 DQw
+uni_min_d2 5.0000000000 DC{
+uni_max_d2 6.2290247061 DEw
+m=4 count=3 maxd1=17.1151815346 DQo
+m=5 count=5 maxd1=14.4202035376 DQw
+m=6 count=5 maxd1=12.8696576472 DTw
+m=7 count=4 maxd1=11.0000000000 DF{ DT{
+m=8 count=2 maxd1=10.0000000000 DV{
+m=9 count=1 maxd1=9.0000000000 D^{
+m=10 count=1 maxd1=8.0000000000 D~{

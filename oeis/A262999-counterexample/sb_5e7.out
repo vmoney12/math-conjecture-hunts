@@ -1,0 +1,18 @@
+na=44326 nb=31344
+ONE n=3
+ONE n=5
+ONE n=7
+ONE n=35
+ONE n=37
+ONE n=217
+ONE n=590
+ONE n=7439
+ONE n=10381
+ONE n=7872413
+block to 8388608: ones=10 zeros=0 min=1 at 3, mean in block 19.24
+block to 16777216: ones=10 zeros=0 min=2 at 9124729, mean in block 20.89
+block to 25165824: ones=10 zeros=0 min=2 at 17646189, mean in block 21.50
+block to 33554432: ones=10 zeros=0 min=2 at 26775330, mean in block 21.90
+block to 41943040: ones=10 zeros=0 min=2 at 37405448, mean in block 22.20
+block to 50000000: ones=10 zeros=0 min=3 at 43141674, mean in block 22.43
+DONE [1,50000000] ones=10 zeros=0

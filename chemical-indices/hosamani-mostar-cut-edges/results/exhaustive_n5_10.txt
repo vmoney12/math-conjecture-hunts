@@ -1,0 +1,144 @@
+n=5 graphs 21 mismatches 0
+k=0 count 11  maxMo 12 (Thm3.1 bound 0) VIOLATED  DF{   minMo 0 (Thm4.1 value 0)  DUW
+   k=0 mu=2 maxMo 8 > Thm5.1 bound 4  DQ{
+   k=0 mu=3 maxMo 12 > Thm5.1 bound 6  DF{
+k=1 count 4  maxMo 10 (Thm3.1 bound 6) VIOLATED  DE{   minMo 6 (Thm4.1 value 1) DIFFERS  DT{
+k=2 count 3  maxMo 10 (Thm3.1 bound 10)  DC{   minMo 8 (Thm4.1 value 2) DIFFERS  DEk
+k=4 count 3  maxMo 12 (Thm3.1 bound 12)  D?{   minMo 8 (Thm4.1 value 8)  DQo
+n=6 graphs 112 mismatches 0
+k=0 count 60  maxMo 24 (Thm3.1 bound 0) VIOLATED  E?~w   minMo 0 (Thm4.1 value 0)  EEh_
+   k=0 mu=2 maxMo 14 > Thm5.1 bound 6  ECZo
+   k=0 mu=3 maxMo 16 > Thm5.1 bound 9  E?~o
+   k=0 mu=4 maxMo 24 > Thm5.1 bound 12  E?~w
+   k=0 mu=5 maxMo 20 > Thm5.1 bound 15  EC~w
+k=1 count 25  maxMo 20 (Thm3.1 bound 8) VIOLATED  E?zw   minMo 8 (Thm4.1 value 0) DIFFERS  ECpo
+   k=1 mu=2 maxMo 16 > Thm5.1 bound 14  ECRw
+   k=1 mu=3 maxMo 20 > Thm5.1 bound 17  E?zw
+k=2 count 14  maxMo 18 (Thm3.1 bound 14) VIOLATED  E?rw   minMo 8 (Thm4.1 value 2) DIFFERS  E?zO
+k=3 count 7  maxMo 18 (Thm3.1 bound 18)  E?bw   minMo 12 (Thm4.1 value 4) DIFFERS  ECqg
+k=5 count 6  maxMo 20 (Thm3.1 bound 20)  E?Bw   minMo 12 (Thm4.1 value 12)  ECZ?
+n=7 graphs 853 mismatches 0
+k=0 count 502  maxMo 40 (Thm3.1 bound 0) VIOLATED  F?B~w   minMo 0 (Thm4.1 value 0)  FCp`_
+   k=0 mu=2 maxMo 24 > Thm5.1 bound 8  F?ov_
+   k=0 mu=3 maxMo 25 > Thm5.1 bound 12  F?ovo
+   k=0 mu=4 maxMo 30 > Thm5.1 bound 16  F?B~o
+   k=0 mu=5 maxMo 40 > Thm5.1 bound 20  F?B~w
+   k=0 mu=6 maxMo 36 > Thm5.1 bound 24  F?b~w
+   k=0 mu=7 maxMo 34 > Thm5.1 bound 28  F?r~w
+   k=0 mu=8 maxMo 34 > Thm5.1 bound 32  F?z~w
+k=1 count 197  maxMo 34 (Thm3.1 bound 10) VIOLATED  F?Bvw   minMo 8 (Thm4.1 value 1) DIFFERS  F?zvO
+   k=1 mu=2 maxMo 25 > Thm5.1 bound 18  F?`fo
+   k=1 mu=3 maxMo 26 > Thm5.1 bound 22  F?`fw
+   k=1 mu=4 maxMo 34 > Thm5.1 bound 26  F?Bvw
+k=2 count 91  maxMo 30 (Thm3.1 bound 18) VIOLATED  F?Bfw   minMo 12 (Thm4.1 value 2) DIFFERS  F?bao
+k=3 count 34  maxMo 28 (Thm3.1 bound 24) VIOLATED  F?BFw   minMo 17 (Thm4.1 value 5) DIFFERS  F?`v?
+k=4 count 18  maxMo 28 (Thm3.1 bound 28)  F?AFw   minMo 18 (Thm4.1 value 8) DIFFERS  FCQbO
+k=6 count 11  maxMo 30 (Thm3.1 bound 30)  F??Fw   minMo 18 (Thm4.1 value 18)  FCQb?
+n=8 graphs 11117 mismatches 0
+k=0 count 7403  maxMo 60 (Thm3.1 bound 0) VIOLATED  G??F~{   minMo 0 (Thm4.1 value 0)  G?qa`_
+   k=0 mu=2 maxMo 28 > Thm5.1 bound 10  G?b@bo
+   k=0 mu=3 maxMo 36 > Thm5.1 bound 15  G?`@fw
+   k=0 mu=4 maxMo 40 > Thm5.1 bound 20  G?B@vs
+   k=0 mu=5 maxMo 48 > Thm5.1 bound 25  G??F~w
+   k=0 mu=6 maxMo 60 > Thm5.1 bound 30  G??F~{
+   k=0 mu=7 maxMo 56 > Thm5.1 bound 35  G?AF~{
+   k=0 mu=8 maxMo 54 > Thm5.1 bound 40  G?BF~{
+   k=0 mu=9 maxMo 54 > Thm5.1 bound 45  G?Bf~{
+   k=0 mu=10 maxMo 56 > Thm5.1 bound 50  G?Bv~{
+   k=0 mu=11 maxMo 60 > Thm5.1 bound 55  G?B~~{
+k=1 count 2454  maxMo 52 (Thm3.1 bound 12) VIOLATED  G??Fv{   minMo 6 (Thm4.1 value 0) DIFFERS  G?znfW
+   k=1 mu=2 maxMo 38 > Thm5.1 bound 22  G?B@fo
+   k=1 mu=3 maxMo 38 > Thm5.1 bound 27  G?B@fw
+   k=1 mu=4 maxMo 42 > Thm5.1 bound 32  G?AFvo
+   k=1 mu=5 maxMo 52 > Thm5.1 bound 37  G??Fv{
+   k=1 mu=6 maxMo 48 > Thm5.1 bound 42  G?AFn{
+k=2 count 826  maxMo 46 (Thm3.1 bound 22) VIOLATED  G??Ff{   minMo 12 (Thm4.1 value 2) DIFFERS  G?`F?w
+   k=2 mu=2 maxMo 38 > Thm5.1 bound 32  G?ABFw
+   k=2 mu=3 maxMo 38 > Thm5.1 bound 37  G?ABF{
+   k=2 mu=4 maxMo 46 > Thm5.1 bound 42  G??Ff{
+k=3 count 267  maxMo 42 (Thm3.1 bound 30) VIOLATED  G??FF{   minMo 20 (Thm4.1 value 4) DIFFERS  G?BD`W
+k=4 count 100  maxMo 40 (Thm3.1 bound 36) VIOLATED  G??EFw   minMo 20 (Thm4.1 value 8) DIFFERS  G?`Db_
+k=5 count 44  maxMo 40 (Thm3.1 bound 40)  G??CF{   minMo 24 (Thm4.1 value 12) DIFFERS  G?`adO
+k=7 count 23  maxMo 42 (Thm3.1 bound 42)  G???F{   minMo 24 (Thm4.1 value 24)  G?`ad?
+n=9 graphs 261080 mismatches 0
+k=0 count 197442  maxMo 90 (Thm3.1 bound 0) VIOLATED  H??F~~~   minMo 0 (Thm4.1 value 0)  H?bB@_W
+   k=0 mu=2 maxMo 38 > Thm5.1 bound 12  H?BD?pw
+   k=0 mu=3 maxMo 52 > Thm5.1 bound 18  H?AB?r{
+   k=0 mu=4 maxMo 52 > Thm5.1 bound 24  H?B@prB
+   k=0 mu=5 maxMo 59 > Thm5.1 bound 30  H??E@z|
+   k=0 mu=6 maxMo 70 > Thm5.1 bound 36  H???F~}
+   k=0 mu=7 maxMo 84 > Thm5.1 bound 42  H???F~~
+   k=0 mu=8 maxMo 80 > Thm5.1 bound 48  H??CF~~
+   k=0 mu=9 maxMo 78 > Thm5.1 bound 54  H??EF~~
+   k=0 mu=10 maxMo 78 > Thm5.1 bound 60  H??FF~~
+   k=0 mu=11 maxMo 80 > Thm5.1 bound 66  H??Ff~~
+   k=0 mu=12 maxMo 84 > Thm5.1 bound 72  H??Fv~~
+   k=0 mu=13 maxMo 90 > Thm5.1 bound 78  H??F~~~
+k=1 count 48201  maxMo 76 (Thm3.1 bound 14) VIOLATED  H?AFvvz   minMo 7 (Thm4.1 value 1) DIFFERS  HCR]~r]
+   k=1 mu=2 maxMo 43 > Thm5.1 bound 26  H?AE@`{
+   k=1 mu=3 maxMo 53 > Thm5.1 bound 32  H?BE@bw
+   k=1 mu=4 maxMo 55 > Thm5.1 bound 38  H??E@r|
+   k=1 mu=5 maxMo 63 > Thm5.1 bound 44  H??CFz{
+   k=1 mu=6 maxMo 75 > Thm5.1 bound 50  H??CFz|
+   k=1 mu=7 maxMo 71 > Thm5.1 bound 56  H?AAFz|
+   k=1 mu=8 maxMo 69 > Thm5.1 bound 62  H?ABFvz
+   k=1 mu=9 maxMo 69 > Thm5.1 bound 68  H?ABfvz
+k=2 count 11383  maxMo 66 (Thm3.1 bound 26) VIOLATED  H???Fr~   minMo 14 (Thm4.1 value 2) DIFFERS  H?BffZe
+   k=2 mu=2 maxMo 54 > Thm5.1 bound 38  H??E@b{
+   k=2 mu=3 maxMo 54 > Thm5.1 bound 44  H?ACJB{
+   k=2 mu=4 maxMo 56 > Thm5.1 bound 50  H??E@{}
+   k=2 mu=5 maxMo 66 > Thm5.1 bound 56  H???Fr~
+k=3 count 2800  maxMo 60 (Thm3.1 bound 36) VIOLATED  H???Fb~   minMo 24 (Thm4.1 value 5) DIFFERS  H?AFEhM
+   k=3 mu=2 maxMo 53 > Thm5.1 bound 48  H??CBB}
+k=4 count 831  maxMo 56 (Thm3.1 bound 44) VIOLATED  H???FB~   minMo 26 (Thm4.1 value 8) DIFFERS  H?`@Eqw
+k=5 count 259  maxMo 55 (Thm3.1 bound 50) VIOLATED  H???EB}   minMo 31 (Thm4.1 value 13) DIFFERS  H?ABAqW
+k=6 count 117  maxMo 54 (Thm3.1 bound 54)  H???CB~   minMo 32 (Thm4.1 value 18) DIFFERS  H?`D@`S
+k=8 count 47  maxMo 56 (Thm3.1 bound 56)  H????B~   minMo 32 (Thm4.1 value 32)  H?`D@`O
+n=10 graphs 11716571 mismatches 0
+k=0 count 9804368  maxMo 126 (Thm3.1 bound 0) VIOLATED  I???F~~~w   minMo 0 (Thm4.1 value 0)  I?BDA_gE?
+   k=0 mu=2 maxMo 44 > Thm5.1 bound 14  I?ABAaGN?
+   k=0 mu=3 maxMo 72 > Thm5.1 bound 21  I??E@_K~?
+   k=0 mu=4 maxMo 72 > Thm5.1 bound 28  I?ACJ?W~?
+   k=0 mu=5 maxMo 72 > Thm5.1 bound 35  I??EEA{n?
+   k=0 mu=6 maxMo 82 > Thm5.1 bound 42  I???E?}~g
+   k=0 mu=7 maxMo 96 > Thm5.1 bound 49  I????B~~o
+   k=0 mu=8 maxMo 112 > Thm5.1 bound 56  I????B~~w
+   k=0 mu=9 maxMo 108 > Thm5.1 bound 63  I???CB~~w
+   k=0 mu=10 maxMo 106 > Thm5.1 bound 70  I???EB~~w
+   k=0 mu=11 maxMo 106 > Thm5.1 bound 77  I???FB~~w
+   k=0 mu=12 maxMo 108 > Thm5.1 bound 84  I???Fb~~w
+   k=0 mu=13 maxMo 112 > Thm5.1 bound 91  I???Fr~~w
+   k=0 mu=14 maxMo 118 > Thm5.1 bound 98  I???Fz~~w
+   k=0 mu=15 maxMo 126 > Thm5.1 bound 105  I???F~~~w
+   k=0 mu=16 maxMo 120 > Thm5.1 bound 112  I??CF~~~w
+k=1 count 1604016  maxMo 110 (Thm3.1 bound 16) VIOLATED  I??CFz|~W   minMo 8 (Thm4.1 value 0) DIFFERS  I?AFCpw]?
+   k=1 mu=2 maxMo 56 > Thm5.1 bound 30  I??ED?W^?
+   k=1 mu=3 maxMo 70 > Thm5.1 bound 37  I??CB?W~_
+   k=1 mu=4 maxMo 72 > Thm5.1 bound 44  I??E@owpW
+   k=1 mu=5 maxMo 76 > Thm5.1 bound 51  I???E?{~g
+   k=1 mu=6 maxMo 88 > Thm5.1 bound 58  I???CB}~_
+   k=1 mu=7 maxMo 102 > Thm5.1 bound 65  I???CB}~g
+   k=1 mu=8 maxMo 98 > Thm5.1 bound 72  I??CAB}~g
+   k=1 mu=9 maxMo 96 > Thm5.1 bound 79  I??CBB|~W
+   k=1 mu=10 maxMo 96 > Thm5.1 bound 86  I??CBb|~W
+   k=1 mu=11 maxMo 98 > Thm5.1 bound 93  I??CFb|~W
+   k=1 mu=12 maxMo 103 > Thm5.1 bound 100  I??CFr|~W
+   k=1 mu=13 maxMo 110 > Thm5.1 bound 107  I??CFz|~W
+k=2 count 251022  maxMo 94 (Thm3.1 bound 30) VIOLATED  I??E@{~Nw   minMo 16 (Thm4.1 value 2) DIFFERS  I??E@agT?
+   k=2 mu=2 maxMo 60 > Thm5.1 bound 44  I??CE?o^_
+   k=2 mu=3 maxMo 72 > Thm5.1 bound 51  I??EE?o~?
+   k=2 mu=4 maxMo 74 > Thm5.1 bound 58  I??E@bANg
+   k=2 mu=5 maxMo 80 > Thm5.1 bound 65  I???E?~No
+   k=2 mu=6 maxMo 92 > Thm5.1 bound 72  I???E?~Nw
+   k=2 mu=7 maxMo 88 > Thm5.1 bound 79  I??CBA^fw
+k=3 count 44091  maxMo 82 (Thm3.1 bound 42) VIOLATED  I????Bw~w   minMo 24 (Thm4.1 value 4) DIFFERS  I???Frs{_
+   k=3 mu=2 maxMo 72 > Thm5.1 bound 56  I???E?o~_
+   k=3 mu=3 maxMo 72 > Thm5.1 bound 63  I??CCD_~_
+   k=3 mu=4 maxMo 72 > Thm5.1 bound 70  I???FboBw
+   k=3 mu=5 maxMo 82 > Thm5.1 bound 77  I????Bw~w
+k=4 count 9518  maxMo 76 (Thm3.1 bound 52) VIOLATED  I????Bo~w   minMo 28 (Thm4.1 value 8) DIFFERS  I?`@?b_F?
+   k=4 mu=2 maxMo 70 > Thm5.1 bound 66  I???C@_~o
+k=5 count 2427  maxMo 74 (Thm3.1 bound 60) VIOLATED  I???EB@Nw   minMo 38 (Thm4.1 value 12) DIFFERS  I??CB@[f?
+k=6 count 724  maxMo 72 (Thm3.1 bound 66) VIOLATED  I????B?~o   minMo 36 (Thm4.1 value 18) DIFFERS  I??E@aKJ?
+k=7 count 299  maxMo 70 (Thm3.1 bound 70)  I????A?~w   minMo 40 (Thm4.1 value 24) DIFFERS  I?ABA_gd?
+k=9 count 106  maxMo 72 (Thm3.1 bound 72)  I??????~w   minMo 40 (Thm4.1 value 40)  I?ABA_gc?

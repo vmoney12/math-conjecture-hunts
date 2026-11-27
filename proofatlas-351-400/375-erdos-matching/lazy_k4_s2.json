@@ -1,0 +1,2 @@
+{"k": 4, "s": 2, "n": 13, "status": "Optimal", "opt": 385, "bound": 385.0, "conj": 385, "rounds": 2, "cuts": 5775, "time": 0.8, "sizeG": 285}
+{"k": 4, "s": 2, "n": 17, "status": "Optimal", "opt": 1015, "bound": 1015.0, "conj": 1015, "rounds": 1, "cuts": 5775, "time": 0.6, "sizeG": 285}

@@ -1,0 +1,4 @@
+BEATS formula: p 18 k 251 n 269 star value 4573.787704270695 formula 4573.795780779321 A diff -0.00807650862589071 hub 17 carriers 15 13
+BEATS formula: p 18 k 252 n 270 star value 4605.142295759118 formula 4605.159379416462 A diff -0.017083657344301173 hub 17 carriers 15 14
+BEATS formula: p 18 k 253 n 271 star value 4636.496887247541 formula 4636.522978053603 A diff -0.02609080606180214 hub 17 carriers 15 15
+[exited with code 0]

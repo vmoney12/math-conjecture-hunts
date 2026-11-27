@@ -1,0 +1,8 @@
+graphs 21
+max dK 1.060000000
+  DQw 1 3 1
+min dK -9.375000000
+  DQo 2 3 0
+max dlambda 1.000000000
+  DCw 1 2 0 lam=1.000000 conn=1
+  DC{ 1 2 0 lam=1.000000 conn=1

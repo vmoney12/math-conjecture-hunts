@@ -1,0 +1,31 @@
+n=8
+max_d1 45.3869716087 G?`ad?
+max_d2 24.4721359550 G?`ad?
+tree_min_d1 25.3808315196 G???F{
+tree_min_d2 11.0000000000 G???F{
+uni_min_d1 24.8735586483 G??CF{
+uni_max_d1 41.6987055305 G?`adO
+uni_min_d2 11.0000000000 G??CF{
+uni_max_d2 22.6468238768 G?`adO
+m=7 count=23 maxd1=45.3869716087 G?`ad?
+m=8 count=89 maxd1=41.6987055305 G?`adO
+m=9 count=236 maxd1=39.3676046569 GCQRD_
+m=10 count=486 maxd1=36.6460317121 GCQRDg
+m=11 count=814 maxd1=34.8857306895 GCQbRS
+m=12 count=1169 maxd1=32.9812244353 GCdcuo
+m=13 count=1454 maxd1=30.8529017575 GCdcus
+m=14 count=1579 maxd1=29.4331319884 GCdeus
+m=15 count=1515 maxd1=27.9457306539 GCZUmk
+m=16 count=1290 maxd1=26.3647335395 GQil^W
+m=17 count=970 maxd1=24.6434950253 GQil^[
+m=18 count=658 maxd1=23.4786457776 GQin^[
+m=19 count=400 maxd1=22.2865133886 GQjn^[
+m=20 count=220 maxd1=21.0581205403 GQzn^[
+m=21 count=114 maxd1=19.7791568147 GTm|~w
+m=22 count=56 maxd1=18.4244289009 GTm|~{
+m=23 count=24 maxd1=17.5825756950 GTm~~{
+m=24 count=11 maxd1=16.7720018727 GTn~~{
+m=25 count=5 maxd1=16.0000000000 GF~~~{ GT~~~{
+m=26 count=2 maxd1=15.2749172176 GV~~~{
+m=27 count=1 maxd1=14.6055512755 G^~~~{
+m=28 count=1 maxd1=14.0000000000 G~~~~{

@@ -1,0 +1,6 @@
+SUM n=9 k=1 maxgap=1.86517468137e-13 eq_ok=1406 eq_bad=0 viol=0 best_noneq=-1.3701684148
+SUM n=9 k=2 maxgap=3.19744231092e-14 eq_ok=51 eq_bad=0 viol=0 best_noneq=-1.31308230375
+SUM n=9 k=3 maxgap=7.9936057773e-15 eq_ok=5 eq_bad=0 viol=0 best_noneq=-3.18823820042
+SUM n=9 k=4 maxgap=-7.9936057773e-15 eq_ok=1 eq_bad=0 viol=0 best_noneq=-5
+SUM n=9 k=5 maxgap=-15.752033641 eq_ok=0 eq_bad=0 viol=0 best_noneq=-15.752033641
+SUM n=9 k=6 maxgap=-7 eq_ok=0 eq_bad=0 viol=0 best_noneq=-7

@@ -1,0 +1,4 @@
+DATA [1, 2, 3, 4, 6, 7, 8, 9, 12, 14, 17, 18, 19, 21, 22, 26, 27, 28, 29, 32, 34, 39, 41, 43, 44]
+n<=3000 checked 3000 primes with a positive solution: []
+composite cases that do have a positive solution: 2216
+integer solutions for prime cases n<=400: only (2a+5,2b+5) = (+-N,+-5) up to order

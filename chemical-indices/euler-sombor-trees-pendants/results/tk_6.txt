@@ -1,0 +1,4 @@
+n 6 k 2 min 15.683807467542 cnt 1 ex Eh_G
+n 6 k 3 min 17.614851784675 cnt 1 ex EkE?
+n 6 k 4 min 19.618357524563 cnt 1 ex Eia?
+n 6 k 5 min 27.838821814150 cnt 1 ex Esa?

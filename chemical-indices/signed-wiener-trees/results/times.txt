@@ -1,0 +1,9 @@
+n 13 LB 78 secs 0
+n 14 LB 93 secs 1
+n 15 LB 108 secs 0
+n 16 LB 124 secs 0
+n 17 LB 142 secs 0
+n 18 LB 161 secs 4
+n 19 LB 180 secs 2
+n 20 LB 202 secs 8
+n 21 LB 224 secs 6

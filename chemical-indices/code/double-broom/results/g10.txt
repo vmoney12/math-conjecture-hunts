@@ -1,0 +1,9 @@
+n 10 d 1 graphs 1 maxW 45 attained 1 of which trees 0 | max over trees -1 | e.g. I~~~~~~~w
+n 10 d 2 graphs 4116896 maxW 81 attained 1 of which trees 1 | max over trees 81 | e.g. I??????~w
+n 10 d 3 graphs 6959721 maxW 97 attained 1 of which trees 1 | max over trees 97 | e.g. I????BoBw
+n 10 d 4 graphs 598913 maxW 117 attained 1 of which trees 1 | max over trees 117 | e.g. I??E@_K?w
+n 10 d 5 graphs 37856 maxW 127 attained 2 of which trees 2 | max over trees 127 | e.g. I???CBoBo
+n 10 d 6 graphs 2928 maxW 139 attained 1 of which trees 1 | max over trees 139 | e.g. I???EAoR_
+n 10 d 7 graphs 239 maxW 151 attained 1 of which trees 1 | max over trees 151 | e.g. I??CE@oB_
+n 10 d 8 graphs 16 maxW 158 attained 1 of which trees 1 | max over trees 158 | e.g. I??ED@OJ?
+n 10 d 9 graphs 1 maxW 165 attained 1 of which trees 1 | max over trees 165 | e.g. I?ABA_gc?

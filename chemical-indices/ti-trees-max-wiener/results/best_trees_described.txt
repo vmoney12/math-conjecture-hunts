@@ -1,0 +1,4 @@
+n=30 W=3879 TI=True spine P_26, hanging (position on spine, size, kind): [(7, 2, 'path'), (12, 2, 'path')]
+n=32 W=4636 TI=True spine P_28, hanging (position on spine, size, kind): [(11, 1, 'path'), (14, 2, 'path'), (18, 1, 'path')]
+n=38 W=8051 TI=True spine P_34, hanging (position on spine, size, kind): [(17, 4, 'path')]
+n=44 W=12553 TI=True spine P_40, hanging (position on spine, size, kind): [(20, 3, 'path'), (20, 1, 'path')]

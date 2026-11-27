@@ -1,0 +1,5 @@
+n 12 graphs 28908
+m 13 all max 11.882089914021 cnt 1 : K???????E?^~
+m 13 all min 6.926363668333 cnt 1 : K?AA@AOEBO?w
+m 13 mindeg>=2 max 8.667159056210 cnt 1 : K?AA@AOQ@g@W
+m 13 mindeg>=2 min 6.926363668333 cnt 1 : K?AA@AOEBO?w

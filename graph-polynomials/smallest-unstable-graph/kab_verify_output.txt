@@ -1,0 +1,4 @@
+225 complete bipartite graphs K_(a,b) with a+b <= 30: Routh count 0 (no root with Re>0)
+K_(9,22), 31 vertices: Routh count 2 roots with Re>0
+K_(10,21), 31 vertices: Routh count 2 roots with Re>0
+ALL CHECKS PASSED

@@ -1,0 +1,9 @@
+count 1044
+chi=2 min_ln=-3.4641016151 ties=1: F?~v_
+chi=3 min_ln=-3.2541694719 ties=1: FFzf_
+chi=4 min_ln=-2.9518628853 ties=1: FC~vo
+chi=5 min_ln=-2.5577564875 ties=1: F]zlw
+chi=6 min_ln=-1.8944928440 ties=1: FT~~w
+chi=7 min_ln=-1.0000000000 ties=1: F~~~w
+Conj6.1 max slack 0.0000000000 at F?zf?
+lambda3=n/3-1 graphs: 0

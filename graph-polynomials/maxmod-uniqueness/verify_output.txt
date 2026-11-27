@@ -1,0 +1,9 @@
+I(G_0,x) = I(H6,x) = [1, 6, 8, 1]   degree sequences [1, 2, 2, 3, 3, 3] [2, 2, 2, 2, 3, 3]
+I(G_1,x) = I(H7,x) = [1, 7, 11, 1]   degree sequences [2, 2, 3, 3, 3, 3, 4] [2, 3, 3, 3, 3, 3, 3]
+n=6: 54 distinct independence polynomials over all 32768 labeled graphs;
+  largest root modulus 7.184210 occurs only for I(G_0) = [1, 6, 8, 1] (720 labeled graphs); next 6.032934
+  certified: only this polynomial has a root of modulus > 2313/350
+n=7: 152 distinct independence polynomials over all 2097152 labeled graphs;
+  largest root modulus 10.331851 occurs only for I(G_1) = [1, 7, 11, 1] (1890 labeled graphs); next 9.496997
+  certified: only this polynomial has a root of modulus > 4055/409
+ALL CHECKS PASSED

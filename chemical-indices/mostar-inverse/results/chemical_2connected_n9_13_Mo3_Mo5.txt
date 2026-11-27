@@ -1,0 +1,18 @@
+MO 3 HCpdQiq maxdeg 4 mindeg 3 tri 1
+TOTAL 5096 graphs, odd<=L 3, mismatches 0
+TOTAL 38669 graphs, odd<=L 0, mismatches 0
+MO 3 J?BDKpWMBK? maxdeg 4 mindeg 3 tri 1
+MO 3 J?`cjbImBQ? maxdeg 4 mindeg 3 tri 1
+MO 5 JCOfBaKFAT? maxdeg 4 mindeg 3 tri 1
+TOTAL 332812 graphs, odd<=L 13, mismatches 0
+TOTAL 3184186 graphs, odd<=L 36, mismatches 0
+MO 5 L?ABEagX?sB_Sa maxdeg 4 mindeg 3 tri 1
+MO 3 L?ABCjGJCMN?]? maxdeg 4 mindeg 3 tri 1
+MO 5 L?ABCfGU@gD_BH maxdeg 4 mindeg 3 tri 1
+MO 3 L?`D@_wTQwWoGw maxdeg 4 mindeg 3 tri 1
+TOTAL 33241706 graphs, odd<=L 105, mismatches 0
+n=9 TOTAL 5096 graphs, odd<=L 3, mismatches 0
+n=10 TOTAL 38669 graphs, odd<=L 0, mismatches 0
+n=11 TOTAL 332812 graphs, odd<=L 13, mismatches 0
+n=12 TOTAL 3184186 graphs, odd<=L 36, mismatches 0
+n=13 TOTAL 33241706 graphs, odd<=L 105, mismatches 0

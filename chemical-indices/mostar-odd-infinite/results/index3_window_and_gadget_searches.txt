@@ -1,0 +1,57 @@
+# Index-3 search with levels of up to 5 vertices (pert6), stopped at about 8:00 AM ET once the exact search found the family
+done PER=1 WA=3 WB=3 L0=31 tested=104509440 found=0
+Terminated
+(no window with Mo=3 found)
+
+# joint3 (two gadgets, two repeating blocks), target 3; scipy milp status 2 = infeasible
+gA 1 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 1 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 1 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 1 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 2 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 2 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 2 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 2 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 2 gB 2 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 2 gB 2 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 2 gB 2 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 2 gB 2 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 3 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 3 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 3 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 3 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 3 gB 2 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 3 gB 2 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 3 gB 2 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 3 gB 2 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 4 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 4 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 4 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 4 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 3 gB 3 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 3 gB 3 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 3 gB 3 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 3 gB 3 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 4 gB 2 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 4 gB 2 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 4 gB 2 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 4 gB 2 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 5 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 5 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 5 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 5 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 4 gB 3 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 4 gB 3 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 4 gB 3 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 4 gB 3 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 5 gB 2 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 5 gB 2 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 5 gB 2 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 5 gB 2 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 6 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 6 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 6 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 6 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 4 gB 4 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 4 gB 4 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 4 gB 4 P 2 d 0 A [3, 4, 5] target 3 status 1

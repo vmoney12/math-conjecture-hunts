@@ -1,0 +1,11 @@
+n 12 class spread[22] minW 115 count 30 K?AEF@[U`sRG
+n 12 class spread[31] minW 117 count 103 K?AEBaLibWDo
+n 12 class spread[332] minW 113 count 64 K?ABEahFbgYO
+n 12 class clique[22] minW 120 count 63 K?AEBawN@wPg
+n 12 class clique[31] minW 122 count 40 K?ABE`kZC[TO
+n 12 class spread[3333] minW 110 count 6 K?BDB?{UcqF_
+n 12 class spread[33] minW 109 count 14 K?`DB`Yd`wXG
+n 12 class clique[33] minW 109 count 2 K?`a`a[keQDW
+n 12 class clique[] minW 108 count 26 K?`@eVE{@wF_
+n 12 class clique[332] minW 127 count 42 K?ABEGy]DoJO
+n 12 class clique[2] minW 112 count 47 K?B@dG]qeoJG

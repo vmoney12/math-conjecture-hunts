@@ -1,0 +1,4 @@
+const num 8 const den 64
+min coeff num 2 min coeff den 1
+total degree num 7 den 7
+graph vs formula max rel err 3.701129584519566e-14

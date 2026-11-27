@@ -1,0 +1,2 @@
+graphs checked 8975 Mo >= m in all: True
+odd values <= 13 attained: {7: 1, 9: 1, 11: 1} {7: ['DEw'], 9: ['FEhf?'], 11: ['F?qb_']}

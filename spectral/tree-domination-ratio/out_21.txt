@@ -1,0 +1,9 @@
+n=21 trees=2144505 max gamma/m[0,1) = 1.285714 | 0 1 2 3 4 5 5 4 8 2 10 1 12 13 14 15 14 17 12 19 1 | 0 1 2 3 4 5 4 7 2 9 9 1 12 13 14 15 14 17 12 19 1 | 0 1 2 3 4 5 4 7 2 9 1 11 12 13 14 13 16 11 18 1 1
+  gamma=5 m=4 count=47
+  gamma=6 m=5 count=978
+  gamma=7 m=6 count=7144
+  gamma=8 m=7 count=15671
+  gamma=9 m=7 count=3
+  gamma=9 m=8 count=6397
+  gamma=10 m=9 count=178
+Fri Nov 27 01:25:09 UTC 2026

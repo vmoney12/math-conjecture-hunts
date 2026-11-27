@@ -1,0 +1,7 @@
+SUM n=10 k=1 maxgap=3.8369307731e-13 eq_ok=13588 eq_bad=0 viol=0 best_noneq=-1.20614758428
+SUM n=10 k=2 maxgap=7.1054273576e-14 eq_ok=201 eq_bad=0 viol=0 best_noneq=-1.27016653793
+SUM n=10 k=3 maxgap=1.7763568394e-14 eq_ok=14 eq_bad=0 viol=0 best_noneq=-2.98437881284
+SUM n=10 k=4 maxgap=-2.84217094304e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-2.86543021505
+SUM n=10 k=5 maxgap=-25 eq_ok=0 eq_bad=0 viol=0 best_noneq=-25
+SUM n=10 k=6 maxgap=-15 eq_ok=0 eq_bad=0 viol=0 best_noneq=-15
+SUM n=10 k=7 maxgap=-5 eq_ok=0 eq_bad=0 viol=0 best_noneq=-5

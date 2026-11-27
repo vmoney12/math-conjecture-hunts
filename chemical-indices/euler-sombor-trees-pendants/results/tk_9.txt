@@ -1,0 +1,7 @@
+n 9 k 2 min 26.076112312956 cnt 1 ex HhE?GC@
+n 9 k 3 min 27.942153994091 cnt 2 ex HhOK?C@
+n 9 k 4 min 29.815654461986 cnt 1 ex HhOK?E?
+n 9 k 5 min 31.819160201874 cnt 2 ex HhHC?E?
+n 9 k 6 min 35.752881552364 cnt 1 ex Hi_GSA?
+n 9 k 7 min 43.829034212094 cnt 1 ex HiPCCA?
+n 9 k 8 min 68.352029962540 cnt 1 ex HsaCCA?

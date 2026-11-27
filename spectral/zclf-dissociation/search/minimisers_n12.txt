@@ -1,0 +1,4 @@
+phi=8 k=4 rho=2.0000000000 count=1 K??ED@OI?g@_
+phi=9 k=3 rho=2.1520119852 count=1 K??CA?oICgHO
+phi=10 k=2 rho=2.3170168467 count=1 K?AA@?OAEGFO
+phi=11 k=1 rho=2.9268738227 count=1 K??CA?_C?O^o

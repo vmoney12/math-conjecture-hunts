@@ -1,0 +1,20 @@
+B5.txt alphas 250 negatives 0 []
+  interval (4, 5) min (4.01, 0.0228079, 'DUW')
+  interval (6, 7) min (6.01, 245.3005, 'DUW')
+  interval (8, 9) min (8.01, 11397.43, 'DUW')
+B6.txt alphas 250 negatives 0 []
+  interval (4, 5) min (4.01, 0.02095249, 'ECpo')
+  interval (6, 7) min (6.01, 270.0954, 'ECpo')
+  interval (8, 9) min (8.01, 15353.42, 'ECpo')
+B7.txt alphas 250 negatives 0 []
+  interval (4, 5) min (4.01, 0.0005708043, 'FCp`_')
+  interval (6, 7) min (6.01, 0.0221987, 'FCp`_')
+  interval (8, 9) min (8.01, 459.0698, 'FCp`_')
+B8.txt alphas 250 negatives 0 []
+  interval (4, 5) min (4.01, 0.0004852307, 'G?bB@o')
+  interval (6, 7) min (6.01, 0.02083022, 'G?bB@o')
+  interval (8, 9) min (8.01, 492.2082, 'G?bB@o')
+B9.txt alphas 250 negatives 0 []
+  interval (4, 5) min (4.01, 5.603497e-05, 'H?bB@_W')
+  interval (6, 7) min (6.01, 0.0002673877, 'H?bB@_W')
+  interval (8, 9) min (8.01, 0.02189016, 'H?bB@_W')

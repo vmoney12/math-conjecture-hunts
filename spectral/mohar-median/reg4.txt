@@ -1,0 +1,9 @@
+n=12 4-regular:
+d=4 graphs=1544 violations=0 max(R-sqrt(d-1))=-0.3178372452 e.g. K?qa``eddQJG
+n=13 4-regular:
+d=4 graphs=10778 violations=0 max(R-sqrt(d-1))=-0.7320508076 e.g. L?`@eQKibaIoLG
+n=14 4-regular:
+d=4 graphs=88168 violations=0 max(R-sqrt(d-1))=-0.3178372452 e.g. M?`D@bCUCbBoJOWc?
+n=15 4-regular:
+d=4 graphs=805491 violations=0 max(R-sqrt(d-1))=-0.7320508076 e.g. N?ABB?WEGpjOh_pOSg?
+n=16 4-regular:

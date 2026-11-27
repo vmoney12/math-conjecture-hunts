@@ -1,0 +1,4 @@
+n 5 class spread[332] minW 12 count 1 DV{
+n 5 class spread[3333] minW 12 count 1 D]{
+n 5 class spread[33] minW 11 count 1 D^{
+n 5 class clique[] minW 10 count 1 D~{

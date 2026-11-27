@@ -1,0 +1,41 @@
+# Section 4 of Alizadeh et al. (2024) lists unproved claims; checked here on the Mo = 3 and Mo = 5 graphs found in this folder (networkx, Mo from the definition).
+MILP L=13              n= 23 Mo=3 degrees={3: 3, 4: 15, 5: 5} planar=False triangles=23
+MILP L=13              n= 21 Mo=5 degrees={2: 1, 3: 9, 4: 6, 5: 5} planar=False triangles=17
+MILP L=15              n= 24 Mo=5 degrees={3: 10, 4: 8, 5: 6} planar=False triangles=28
+MILP L=17              n= 35 Mo=3 degrees={4: 5, 5: 18, 6: 12} planar=False triangles=86
+MILP L=17              n= 33 Mo=5 degrees={3: 2, 4: 14, 5: 10, 6: 7} planar=False triangles=54
+MILP L=19              n= 35 Mo=3 degrees={3: 4, 4: 13, 5: 18} planar=False triangles=50
+MILP L=19              n= 35 Mo=5 degrees={3: 5, 4: 12, 5: 11, 6: 7} planar=False triangles=63
+MILP L=21              n= 39 Mo=3 degrees={4: 25, 5: 14} planar=False triangles=49
+MILP L=21              n= 41 Mo=5 degrees={4: 14, 5: 20, 6: 7} planar=False triangles=80
+MILP L=11              n= 19 Mo=3 degrees={3: 4, 4: 9, 5: 6} planar=False triangles=24
+MILP L=9               n= 14 Mo=5 degrees={3: 6, 4: 8} planar=False triangles=12
+index-3 family t=3     n= 37 Mo=3 degrees={3: 4, 4: 27, 5: 6} planar=False triangles=36
+index-3 family t=4     n= 47 Mo=3 degrees={3: 4, 4: 37, 5: 6} planar=False triangles=50
+index-3 family t=5     n= 57 Mo=3 degrees={3: 4, 4: 47, 5: 6} planar=False triangles=64
+index-3 family t=6     n= 67 Mo=3 degrees={3: 4, 4: 57, 5: 6} planar=False triangles=78
+index-5 family L=9     n= 14 Mo=5 degrees={3: 6, 4: 8} planar=False triangles=12
+index-5 family L=15    n= 22 Mo=5 degrees={3: 14, 4: 8} planar=False triangles=16
+index-5 family L=21    n= 30 Mo=5 degrees={3: 22, 4: 8} planar=False triangles=20
+
+# Triangle-free cycle blow-ups (all levels independent): exact search, targets 3 and 5, levels up to 6 vertices
+== base 1 target 3
+phase 0 states 1 found False
+== base 1 target 5
+phase 0 states 1 found False
+== base 2K1 target 3
+phase 0 states 1 found False
+== base 2K1 target 5
+phase 0 states 1 found False
+== base 3K1 target 3
+phase 0 states 1 found False
+== base 3K1 target 5
+phase 0 states 1 found False
+== base 4K1 target 3
+phase 0 states 1 found False
+== base 4K1 target 5
+phase 0 states 1 found False
+== base 5K1 target 3
+phase 0 states 1 found False
+== base 5K1 target 5
+phase 0 states 1 found False

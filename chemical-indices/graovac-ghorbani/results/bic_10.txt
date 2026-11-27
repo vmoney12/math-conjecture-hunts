@@ -1,0 +1,5 @@
+n 10 graphs 2678
+m 11 all max 9.867716605025 cnt 1 : I????B?~w
+m 11 all min 6.315858428365 cnt 1 : I?`@C`oB_
+m 11 mindeg>=2 max 7.636753236815 cnt 1 : I?`D@POd?
+m 11 mindeg>=2 min 6.315858428365 cnt 1 : I?`@C`oB_

@@ -1,0 +1,33 @@
+18 4-regular connected W 283 claimed 283 Moore 279 nonregLB 286 PROVED girth 4 diam 3
+19 4-regular connected W 323 claimed 323 Moore 323 nonregLB 330 PROVED girth 5 diam 3
+20 4-regular connected W 370 claimed 370 Moore 370 nonregLB 377 PROVED girth 5 diam 3
+21 4-regular connected W 420 claimed 420 Moore 420 nonregLB 427 PROVED girth 5 diam 3
+22 4-regular connected W 473 claimed 473 Moore 473 nonregLB 480 PROVED girth 5 diam 3
+23 4-regular connected W 529 claimed 529 Moore 529 nonregLB 536 PROVED girth 5 diam 3
+24 4-regular connected W 588 claimed 588 Moore 588 nonregLB 595 PROVED girth 5 diam 3
+25 4-regular connected W 650 claimed 650 Moore 650 nonregLB 657 PROVED girth 5 diam 3
+26 4-regular connected W 715 claimed 715 Moore 715 nonregLB 722 PROVED girth 5 diam 3
+27 4-regular connected W 783 claimed 783 Moore 783 nonregLB 790 PROVED girth 5 diam 3
+28 4-regular connected W 854 claimed 854 Moore 854 nonregLB 861 PROVED girth 5 diam 3
+29 4-regular connected W 928 claimed 928 Moore 928 nonregLB 935 PROVED girth 5 diam 3
+30 4-regular connected W 1005 claimed 1005 Moore 1005 nonregLB 1012 PROVED girth 5 diam 3
+31 4-regular connected W 1085 claimed 1085 Moore 1085 nonregLB 1092 PROVED girth 5 diam 3
+32 4-regular connected W 1168 claimed 1168 Moore 1168 nonregLB 1175 PROVED girth 5 diam 3
+33 4-regular connected W 1254 claimed 1254 Moore 1254 nonregLB 1261 PROVED girth 5 diam 3
+34 4-regular connected W 1343 claimed 1343 Moore 1343 nonregLB 1350 PROVED girth 5 diam 3
+35 4-regular connected W 1435 claimed 1435 Moore 1435 nonregLB 1442 PROVED girth 5 diam 3
+36 4-regular connected W 1531 claimed 1531 Moore 1530 nonregLB 1537 PROVED girth 5 diam 4
+37 4-regular connected W 1630 claimed 1630 Moore 1628 nonregLB 1636 PROVED girth 5 diam 4
+38 4-regular connected W 1733 claimed 1733 Moore 1729 nonregLB 1738 PROVED girth 5 diam 4
+39 4-regular connected W 1836 claimed 1836 Moore 1833 nonregLB 1843 PROVED girth 5 diam 4
+40 4-regular connected W 1947 claimed 1947 Moore 1940 nonregLB 1951 PROVED girth 5 diam 4
+41 4-regular connected W 2062 claimed 2062 Moore 2050 nonregLB 2062 not settled girth 5 diam 4
+42 4-regular connected W 2180 claimed 2180 Moore 2163 nonregLB 2176 not settled girth 5 diam 4
+43 4-regular connected W 2297 claimed 2297 Moore 2279 nonregLB 2293 not settled girth 5 diam 4
+44 4-regular connected W 2424 claimed 2424 Moore 2398 nonregLB 2413 not settled girth 5 diam 4
+45 4-regular connected W 2553 claimed 2553 Moore 2520 nonregLB 2536 not settled girth 5 diam 4
+46 4-regular connected W 2682 claimed 2682 Moore 2645 nonregLB 2662 not settled girth 5 diam 4
+47 4-regular connected W 2811 claimed 2811 Moore 2773 nonregLB 2791 not settled girth 5 diam 4
+48 4-regular connected W 2961 claimed 2961 Moore 2904 nonregLB 2923 not settled girth 5 diam 4
+41 4-regular connected W 2056 claimed 2056 Moore 2050 nonregLB 2062 PROVED girth 4 diam 4
+42 4-regular connected W 2173 claimed 2173 Moore 2163 nonregLB 2176 PROVED girth 5 diam 4

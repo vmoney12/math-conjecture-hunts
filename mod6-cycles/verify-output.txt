@@ -1,0 +1,6 @@
+W5 subdivided: 11 vertices 15 edges, cycle lengths [5, 6, 7, 8] bad []
+same as J?AADBOQP{? : True
+k=2: n=21 e=30 1.5(n-1)=30.0 paper=27 bad=[]
+k=3: n=31 e=45 1.5(n-1)=45.0 paper=42 bad=[]
+k=5: n=51 e=75 1.5(n-1)=75.0 paper=72 bad=[]
+checker vs networkx mismatches on 600 random tests: 0

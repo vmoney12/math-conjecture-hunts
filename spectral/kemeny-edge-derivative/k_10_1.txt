@@ -1,0 +1,20 @@
+graphs 5780989
+max dK 5.082142857
+  I?BD?oXUW 2 6 1
+min dK -118.518518519
+  I?ABA_gc? 4 5 0
+max dlambda 1.000000000
+  I?AA@?WxG 3 4 0 lam=1.000000 conn=1
+  I?AA@?Wxg 3 4 0 lam=1.000000 conn=1
+  I?AA@?Wxw 3 4 0 lam=1.000000 conn=1
+  I?AA@AC}? 3 4 0 lam=1.000000 conn=1
+  I?AA@AC~? 3 4 0 lam=1.000000 conn=1
+  I?AA@AC}_ 3 4 0 lam=1.000000 conn=1
+  I?AA@AC~_ 3 4 0 lam=1.000000 conn=1
+  I?AA@AC}o 3 4 0 lam=1.000000 conn=1
+  I?AA@AC~G 3 4 0 lam=1.000000 conn=1
+  I?AA@AC~o 3 4 0 lam=1.000000 conn=1
+
+real	15m41.755s
+user	14m0.547s
+sys	0m0.448s

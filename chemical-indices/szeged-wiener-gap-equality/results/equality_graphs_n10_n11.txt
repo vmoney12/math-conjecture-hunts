@@ -1,0 +1,12 @@
+n=10: 14 graphs with eta=2n; F-family members found: [(5, 5), (6, 4), (7, 3), (8, 2)]; others: 10
+   other: I?BDA_g~w m 17 degs [2, 2, 3, 3, 3, 3, 3, 3, 3, 9]
+   other: I?`D@`S~w m 18 degs [2, 3, 3, 3, 3, 3, 3, 3, 4, 9]
+   other: I?`@dPS~w m 19 degs [3, 3, 3, 3, 3, 3, 3, 4, 4, 9]
+   other: I?aJAak~w m 20 degs [2, 3, 3, 3, 3, 4, 4, 4, 5, 9]
+   other: ICOcbQU~w m 21 degs [3, 3, 3, 3, 4, 4, 4, 4, 5, 9]
+   other: ICQRCit~w m 23 degs [2, 3, 3, 3, 5, 5, 5, 5, 6, 9]
+   other: ICQQThi~w m 23 degs [3, 4, 4, 4, 4, 4, 4, 5, 5, 9]
+   other: ICQSjQu~w m 24 degs [3, 3, 3, 4, 5, 5, 5, 5, 6, 9]
+   other: ICdcsvZ~w m 27 degs [2, 3, 3, 6, 6, 6, 6, 6, 7, 9]
+   other: IQil\^n~w m 32 degs [2, 3, 7, 7, 7, 7, 7, 7, 8, 9]
+n=11: 4 graphs with eta=2n; F-family members found: [(6, 5), (7, 4), (8, 3), (9, 2)]; others: 0

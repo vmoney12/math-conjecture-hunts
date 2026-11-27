@@ -1,0 +1,1 @@
+pool-SCIP k=4 s=5 n=26: timelimit obj=8965.0 bound=10533.131 conj=8965 t=1100s

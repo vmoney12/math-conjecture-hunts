@@ -1,0 +1,15 @@
+c1 n=12 graphs 5026 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c1 n=13 graphs 13999 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c1 n=14 graphs 39260 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c1 n=15 graphs 110381 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c1 n=16 graphs 311465 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c1 n=17 graphs 880840 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c1 n=18 graphs 2497405 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c2 n=12 graphs 28908 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c2 n=13 graphs 93569 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c2 n=14 graphs 300748 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c2 n=15 graphs 959374 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c2 n=16 graphs 3042808 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c3-4 n=12 graphs 630253 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c3-4 n=13 graphs 2669336 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0
+c3-4 n=14 graphs 10980885 skipped 0 zeros: -1:0 -3:0 -4:0 -5:0 -6:0 -7:0 -8:0

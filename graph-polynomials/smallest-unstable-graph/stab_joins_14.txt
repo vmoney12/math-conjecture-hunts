@@ -1,0 +1,17 @@
+order 2 joins tested 1 max Re of best: -0.500000 non-stable: 0
+order 3 joins tested 2 max Re of best: -0.333333 non-stable: 0
+order 4 joins tested 7 max Re of best: -0.250000 non-stable: 0
+order 5 joins tested 17 max Re of best: -0.200000 non-stable: 0
+order 6 joins tested 49 max Re of best: -0.166667 non-stable: 0
+order 7 joins tested 132 max Re of best: -0.142857 non-stable: 0
+order 8 joins tested 389 max Re of best: -0.125000 non-stable: 0
+order 9 joins tested 1180 max Re of best: -0.111111 non-stable: 0
+order 10 joins tested 3905 max Re of best: -0.100000 non-stable: 0
+order 11 joins tested 14042 max Re of best: -0.090909 non-stable: 0
+order 12 joins tested 28228 max Re of best: -0.060956 non-stable: 0
+order 13 joins tested 58361 max Re of best: -0.028812 non-stable: 0
+order 14 joins tested 128880 max Re of best: 0.013402 non-stable: 4
+   0.013402  I(G1)=[1, 6, 15, 20, 15, 6, 1]  I(G2)=[1, 8, 16]
+   0.011783  I(G1)=[1, 7, 12]  I(G2)=[1, 7, 21, 35, 35, 21, 7, 1]
+   0.001419  I(G1)=[1, 7, 11]  I(G2)=[1, 7, 21, 35, 35, 21, 7, 1]
+   0.000209  I(G1)=[1, 6, 15, 20, 15, 6, 1]  I(G2)=[1, 8, 15]

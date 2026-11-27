@@ -1,0 +1,11 @@
+MO 5 JCOfBaKFAT? maxdeg 4 mindeg 3 tri 1
+MO 5 JCOfBa[fB[? maxdeg 5 mindeg 3 tri 1
+MO 5 JCOf@rSfB[? maxdeg 5 mindeg 3 tri 1
+MO 5 JCOf@pUrDi? maxdeg 5 mindeg 3 tri 1
+MO 5 J?`ebQqfBi? maxdeg 5 mindeg 3 tri 1
+MO 5 J?`eVAwFbi? maxdeg 5 mindeg 3 tri 1
+MO 5 J?`cm_x]FW? maxdeg 5 mindeg 3 tri 1
+MO 5 J?`ciox{FW? maxdeg 5 mindeg 3 tri 1
+MO 5 J?qa`qetBe? maxdeg 5 mindeg 3 tri 1
+MO 5 JCOedPeVDi? maxdeg 5 mindeg 3 tri 1
+n=11 all 2-connected: 435068797 + 465900294 = 900969091 graphs (OEIS A002218 value); 10 with Mo 5 (one of them, JCOfBaKFAT?, has max degree 4; the other nine have max degree 5), 2 with Mo 3

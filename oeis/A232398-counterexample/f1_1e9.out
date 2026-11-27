@@ -1,0 +1,12 @@
+form 1: 29 values, 434 pair sums, n=4..1000000000 need=2
+ONE 39529
+ONE 7565047
+ONE 16705597
+ONE 132736885
+ONE 326308483
+DONE form=1 n=4..1000000000 need=2 zeros=0 odd_ones=5 max_sums_used=434 of 434 mr_tests=84
+
+real	6m45.071s
+user	4m0.339s
+sys	0m0.529s
+Thu Nov 26 23:32:07 UTC 2026

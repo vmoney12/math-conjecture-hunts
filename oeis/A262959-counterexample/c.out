@@ -1,0 +1,5 @@
+count<=20000: 144
+first 50 match page: 1
+a(138), a(139): 18084 18089
+terms not 3,4,5,9 mod 10 (index, term): [[99, 9052], [117, 11808]]
+isterm(9052)=1  isterm(11808)=1

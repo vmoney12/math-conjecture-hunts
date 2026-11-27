@@ -1,0 +1,20 @@
+pool: 6276 partitions, all valid
+pool-CPSAT k=4 s=7 n=33: OPTIMAL obj=31465 bound=31465 conj=31465 t=42.7s
+pool-CPSAT k=4 s=7 n=34: OPTIMAL obj=31465 bound=31465 conj=31465 t=215.7s
+pool-CPSAT k=4 s=7 n=36: OPTIMAL obj=35154 bound=35154 conj=35154 t=754.2s
+pool-CPSAT k=4 s=7 n=37: OPTIMAL obj=38640 bound=38640 conj=38640 t=121.5s
+pool-CPSAT k=4 s=7 n=38: OPTIMAL obj=42350 bound=42350 conj=42350 t=49.6s
+pool-CPSAT k=4 s=7 n=39: OPTIMAL obj=46291 bound=46291 conj=46291 t=37.1s
+pool-CPSAT k=4 s=7 n=40: OPTIMAL obj=50470 bound=50470 conj=50470 t=27.7s
+pool-CPSAT k=4 s=7 n=41: OPTIMAL obj=54894 bound=54894 conj=54894 t=26.3s
+pool-CPSAT k=4 s=7 n=42: OPTIMAL obj=59570 bound=59570 conj=59570 t=25.9s
+pool-CPSAT k=4 s=7 n=43: OPTIMAL obj=64505 bound=64505 conj=64505 t=23.5s
+pool-CPSAT k=4 s=7 n=44: OPTIMAL obj=69706 bound=69706 conj=69706 t=24.1s
+pool-CPSAT k=4 s=7 n=45: OPTIMAL obj=75180 bound=75180 conj=75180 t=22.7s
+pool-CPSAT k=4 s=7 n=46: OPTIMAL obj=80934 bound=80934 conj=80934 t=24.0s
+pool-CPSAT k=4 s=7 n=47: OPTIMAL obj=86975 bound=86975 conj=86975 t=22.4s
+pool-CPSAT k=4 s=7 n=48: OPTIMAL obj=93310 bound=93310 conj=93310 t=22.7s
+pool-CPSAT k=4 s=7 n=49: OPTIMAL obj=99946 bound=99946 conj=99946 t=21.9s
+pool-CPSAT k=4 s=7 n=50: OPTIMAL obj=106890 bound=106890 conj=106890 t=22.1s
+pool-CPSAT k=4 s=7 n=51: OPTIMAL obj=114149 bound=114149 conj=114149 t=22.6s
+pool-CPSAT k=4 s=7 n=52: OPTIMAL obj=121730 bound=121730 conj=121730 t=22.2s

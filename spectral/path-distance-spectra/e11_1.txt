@@ -1,0 +1,5 @@
+n=11 graphs=520183339 fullchecks=0
+
+real	10m22.444s
+user	11m9.283s
+sys	0m10.632s

@@ -1,0 +1,39 @@
+n 8 graphs 1929
+m 7 all max 6.167293034331 cnt 1 : G??F?{
+m 7 all min 5.143137261681 cnt 1 : G?`ad?
+m 8 all max 6.738406389357 cnt 1 : G?ABeS
+m 8 all min 4.898979485566 cnt 1 : G?qa`_
+m 8 mindeg>=2 max 4.898979485566 cnt 1 : G?qa`_
+m 8 mindeg>=2 min 4.898979485566 cnt 1 : G?qa`_
+m 9 all max 7.538870156393 cnt 1 : G?B@mW
+m 9 all min 5.528767216464 cnt 1 : GCOe`W
+m 9 mindeg>=2 max 6.363961030679 cnt 1 : G?b@bo
+m 9 mindeg>=2 min 5.528767216464 cnt 1 : GCOe`W
+m 10 all max 8.167764744257 cnt 1 : G?`alK
+m 10 all min 5.561036421688 cnt 1 : GCQRDg
+m 10 mindeg>=2 max 7.575182172166 cnt 1 : G?r@dc
+m 10 mindeg>=2 min 5.915322230805 cnt 1 : GCp`eO
+m 11 all max 8.881137659143 cnt 1 : G?ouPw
+m 11 all min 5.753851399080 cnt 1 : GCQRTg
+m 11 mindeg>=2 max 8.881137659143 cnt 1 : G?ouPw
+m 11 mindeg>=2 min 5.753851399080 cnt 1 : GCQRTg
+m 12 all max 9.794375961764 cnt 1 : G?ouXw
+m 12 all min 6.388722666335 cnt 2 : GCQrUo GCXmd_
+m 12 mindeg>=2 max 9.794375961764 cnt 1 : G?ouXw
+m 12 mindeg>=2 min 6.388722666335 cnt 2 : GCQrUo GCXmd_
+m 13 all max 10.017314182443 cnt 1 : GCXmeS
+m 13 all min 5.978935581695 cnt 1 : GQhTUg
+m 13 mindeg>=2 max 10.017314182443 cnt 1 : GCXmeS
+m 13 mindeg>=2 min 5.978935581695 cnt 1 : GQhTUg
+m 14 all max 10.293139313266 cnt 1 : GCZVUW
+m 14 all min 7.293127416861 cnt 1 : GCXnbW
+m 14 mindeg>=2 max 10.293139313266 cnt 1 : GCZVUW
+m 14 mindeg>=2 min 7.293127416861 cnt 1 : GCXnbW
+m 15 all max 10.978737479773 cnt 1 : GQjVRg
+m 15 all min 8.323520916159 cnt 1 : GQjRug
+m 15 mindeg>=2 max 10.978737479773 cnt 1 : GQjVRg
+m 15 mindeg>=2 min 8.323520916159 cnt 1 : GQjRug
+m 16 all max 10.990187582826 cnt 1 : GQyurg
+m 16 all min 9.797958971133 cnt 1 : G?~vf_
+m 16 mindeg>=2 max 10.990187582826 cnt 1 : GQyurg
+m 16 mindeg>=2 min 9.797958971133 cnt 1 : G?~vf_

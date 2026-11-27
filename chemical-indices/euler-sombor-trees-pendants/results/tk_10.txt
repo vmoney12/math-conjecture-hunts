@@ -1,0 +1,8 @@
+n 10 k 2 min 29.540213928093 cnt 1 ex IhCK?C@?G
+n 10 k 3 min 31.406255609229 cnt 3 ex IhC_K?@?G
+n 10 k 4 min 33.214753441128 cnt 1 ex IhOK?E??G
+n 10 k 5 min 35.218259181016 cnt 3 ex IhH?K?@_?
+n 10 k 6 min 37.221764920904 cnt 2 ex IhHC?CA_?
+n 10 k 7 min 43.134946786281 cnt 1 ex IiQ?GI?_?
+n 10 k 8 min 53.202368940485 cnt 1 ex IiPCCA?_?
+n 10 k 9 min 85.854528127525 cnt 1 ex IsaCCA?_?

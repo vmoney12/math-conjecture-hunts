@@ -1,0 +1,16 @@
+graphs=4 nonunimodal=0 nonlogconcave=0
+n=3 done 00:26
+graphs=11 nonunimodal=0 nonlogconcave=0
+n=4 done 00:26
+graphs=34 nonunimodal=0 nonlogconcave=0
+n=5 done 00:26
+graphs=156 nonunimodal=0 nonlogconcave=0
+n=6 done 00:26
+graphs=1044 nonunimodal=0 nonlogconcave=0
+n=7 done 00:26
+graphs=12346 nonunimodal=0 nonlogconcave=0
+n=8 done 00:26
+graphs=274668 nonunimodal=0 nonlogconcave=5
+n=9 done 00:26
+graphs=12005168 nonunimodal=0 nonlogconcave=89
+n=10 done 00:26

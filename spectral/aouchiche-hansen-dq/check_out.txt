@@ -1,0 +1,14 @@
+4 | max_d1=10.6056:path max_d2=4.0000:path,other(m=4) tree_min_d1=9.4641:star tree_min_d2=3.0000:star uni_min_d1=8.0000:other(m=4) uni_max_d1=8.3723:S+ uni_min_d2=3.0000:S+ uni_max_d2=4.0000:other(m=4)
+   Conj 4.4 per-m maximisers not unique or not kite: []
+5 | max_d1=17.1152:path max_d2=7.5616:path tree_min_d1=13.4244:star tree_min_d2=5.0000:star uni_min_d1=12.0000:other(m=5) uni_max_d1=14.4202:Kin_n,3 uni_min_d2=5.0000:S+ uni_max_d2=6.2290:other(m=5)
+   Conj 4.4 per-m maximisers not unique or not kite: [(7, 2, 1)]
+6 | max_d1=25.0838:path max_d2=12.1755:path tree_min_d1=17.4031:star tree_min_d2=7.0000:star uni_min_d1=16.7148:S+ uni_max_d1=22.0102:Kin_n,3 uni_min_d2=7.0000:S+ uni_max_d2=10.5753:Kin_n,3
+   Conj 4.4 per-m maximisers not unique or not kite: [(12, 2, 1)]
+7 | max_d1=34.5083:path max_d2=17.8151:path tree_min_d1=21.3899:star tree_min_d2=9.0000:star uni_min_d1=20.8062:S+ uni_max_d1=31.1081:Kin_n,3 uni_min_d2=9.0000:S+ uni_max_d2=16.0943:Kin_n,3
+   Conj 4.4 per-m maximisers not unique or not kite: [(18, 2, 1)]
+8 | max_d1=45.3870:path max_d2=24.4721:path tree_min_d1=25.3808:star tree_min_d2=11.0000:star uni_min_d1=24.8736:S+ uni_max_d1=41.6987:Kin_n,3 uni_min_d2=11.0000:S+ uni_max_d2=22.6468:Kin_n,3
+   Conj 4.4 per-m maximisers not unique or not kite: [(25, 2, 1)]
+9 | max_d1=57.7188:path max_d2=32.1426:path tree_min_d1=29.3743:star tree_min_d2=13.0000:star uni_min_d1=28.9254:S+ uni_max_d1=53.7733:Kin_n,3 uni_min_d2=13.0000:S+ uni_max_d2=30.2248:Kin_n,3
+   Conj 4.4 per-m maximisers not unique or not kite: [(33, 2, 1)]
+10 | max_d1=71.5033:path max_d2=40.8238:path tree_min_d1=33.3693:star tree_min_d2=15.0000:star uni_min_d1=32.9665:S+ uni_max_d1=67.3260:Kin_n,3 uni_min_d2=15.0000:S+ uni_max_d2=38.8227:Kin_n,3
+   Conj 4.4 per-m maximisers not unique or not kite: [(42, 2, 1)]

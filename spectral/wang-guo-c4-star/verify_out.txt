@@ -1,0 +1,15 @@
+q=3 n=13 C4free=True maxdeg=4 sizes=[4, 6, 3] equitable=True quotient_ok=True rho=3.746568246996 root=3.746568246996 p(B2) sign 1 rho-B2=-1.075e-01  p(B3) sign -1 rho-B3=+4.501e-02
+q=5 n=31 C4free=True maxdeg=6 sizes=[6, 15, 10] equitable=True quotient_ok=True rho=5.832647287969 root=5.832647287969 p(B2) sign 1 rho-B2=-7.568e-02  p(B3) sign -1 rho-B3=+1.757e-02
+q=7 n=57 C4free=True maxdeg=8 sizes=[8, 28, 21] equitable=True quotient_ok=True rho=7.874778747893 root=7.874778747893 p(B2) sign 1 rho-B2=-5.826e-02  p(B3) sign -1 rho-B3=+9.319e-03
+q=11 n=133 C4free=True maxdeg=12 sizes=[12, 66, 55] equitable=True quotient_ok=True rho=11.916621791069 root=11.916621791068 p(B2) sign 1 rho-B2=-3.982e-02  p(B3) sign -1 rho-B3=+3.910e-03
+q=13 n=183 C4free=True maxdeg=14 sizes=[14, 91, 78] equitable=True quotient_ok=True rho=13.928546991749 root=13.928546991749 p(B2) sign 1 rho-B2=-3.437e-02  p(B3) sign -1 rho-B3=+2.825e-03
+q=17 n=307 C4free=True maxdeg=18 sizes=[18, 153, 136] equitable=True quotient_ok=True rho=17.944435388925 root=17.944435388925 p(B2) sign 1 rho-B2=-2.697e-02  p(B3) sign -1 rho-B3=+1.672e-03
+q=19 n=381 C4free=True maxdeg=20 sizes=[20, 190, 171] equitable=True quotient_ok=True rho=19.949994031272 root=19.949994031272 p(B2) sign 1 rho-B2=-2.435e-02  p(B3) sign -1 rho-B3=+1.344e-03
+q=23 n=553 C4free=True maxdeg=24 sizes=[24, 276, 253] equitable=True quotient_ok=True rho=23.958330434379 root=23.958330434379 p(B2) sign 1 rho-B2=-2.038e-02  p(B3) sign -1 rho-B3=+9.222e-04
+q=29 n=871 C4free=True maxdeg=30 sizes=[30, 435, 406] equitable=True quotient_ok=True rho=29.966665470509 root=29.966665470509 p(B2) sign 1 rho-B2=-1.638e-02  p(B3) sign -1 rho-B3=+5.833e-04
+q=31 n=993 C4free=True maxdeg=32 sizes=[32, 496, 465] equitable=True quotient_ok=True rho=31.968749074266 root=31.968749074266 p(B2) sign 1 rho-B2=-1.537e-02  p(B3) sign -1 rho-B3=+5.111e-04
+q=37 n=1407 C4free=True maxdeg=38 sizes=[38, 703, 666] equitable=True quotient_ok=True rho=37.973683742898 root=37.973683742898 p(B2) sign 1 rho-B2=-1.298e-02  p(B3) sign -1 rho-B3=+3.599e-04
+q=41 n=1723 C4free=True maxdeg=42 sizes=[42, 861, 820] equitable=True quotient_ok=True rho=41.976190162110 root=41.976190162110 p(B2) sign 1 rho-B2=-1.176e-02  p(B3) sign -1 rho-B3=+2.935e-04
+q=43 n=1893 C4free=True maxdeg=44 sizes=[44, 946, 903] equitable=True quotient_ok=True rho=43.977272466259 root=43.977272466259 p(B2) sign 1 rho-B2=-1.123e-02  p(B3) sign -1 rho-B3=+2.670e-04
+q=47 n=2257 C4free=True maxdeg=48 sizes=[48, 1128, 1081] equitable=True quotient_ok=True rho=47.979166482048 root=47.979166482048 p(B2) sign 1 rho-B2=-1.031e-02  p(B3) sign -1 rho-B3=+2.238e-04
+q=53 n=2863 C4free=True maxdeg=54 sizes=[54, 1431, 1378] equitable=True quotient_ok=True rho=53.981481365974 root=53.981481365974 p(B2) sign 1 rho-B2=-9.172e-03  p(B3) sign -1 rho-B3=+1.762e-04

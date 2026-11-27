@@ -1,0 +1,6 @@
+n=15 trees 7741 simple-lambda_n violations 0 degenerate 32 (Fiedler-type vector found in eigenspace: 32 ) {'i': 7403, 'ii': 306}
+n=16 trees 19320 simple-lambda_n violations 0 degenerate 61 (Fiedler-type vector found in eigenspace: 61 ) {'i': 18754, 'ii': 505}
+n=17 trees 48629 simple-lambda_n violations 0 degenerate 94 (Fiedler-type vector found in eigenspace: 94 ) {'i': 47448, 'ii': 1087}
+n=18 trees 123867 simple-lambda_n violations 0 degenerate 158 (Fiedler-type vector found in eigenspace: 158 ) {'i': 121761, 'ii': 1948}
+n=19 trees 317955 simple-lambda_n violations 0 degenerate 299 (Fiedler-type vector found in eigenspace: 299 ) {'i': 313534, 'ii': 4122}
+n=20 trees 823065 simple-lambda_n violations 0 degenerate 509 (Fiedler-type vector found in eigenspace: 509 ) {'i': 814789, 'ii': 7767}

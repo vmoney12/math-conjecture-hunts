@@ -1,0 +1,27 @@
+== m=15
+r=1 max rho 3.834778039 graphs: N?????????????_?^~w
+r=2 max rho 4.316624790 graphs: FUZ~o
+r=3 max rho 4.425254994 graphs: FE~tw
+r=4 max rho 5.000000000 graphs: E~~w
+m=15 r=1 best S+: rho=3.834778039 s=1
+m=15 r=2 best S+: rho=3.920416755 s=2
+m=15 r=3 best S+: rho=3.920416755 s=2
+m=15 r=4 best S+: rho=3.920416755 s=2
+== m=16
+r=1 max rho 3.959272875 graphs: O???????????????O?F~~
+r=2 max rho 4.358253217 graphs: GCpU~w
+r=3 max rho 4.613537112 graphs: FU~vW
+r=4 max rho 5.034041836 graphs: FTm~w
+m=16 r=1 best S+: rho=3.959272875 s=1
+m=16 r=2 best S+: rho=3.959272875 s=1
+m=16 r=3 best S+: rho=4.114201909 s=3
+m=16 r=4 best S+: rho=4.114201909 s=3
+== m=17
+r=1 max rho 4.080352478 graphs: P?????????????????C??~~{
+r=2 max rho 4.479518188 graphs: GCpV~w
+r=3 max rho 4.650919358 graphs: GCr]vk
+r=4 max rho 5.069517992 graphs: GCe[~{
+m=17 r=1 best S+: rho=4.080352478 s=1
+m=17 r=2 best S+: rho=4.155436610 s=2
+m=17 r=3 best S+: rho=4.155436610 s=2
+m=17 r=4 best S+: rho=4.292951381 s=4

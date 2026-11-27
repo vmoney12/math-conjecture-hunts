@@ -1,0 +1,1 @@
+Harary graphs 4<=n<=40, 2<=k<=n-1: 740 cases, 0 failures

@@ -1,0 +1,20 @@
+Simple connected cubic graphs (nauty-geng -c -d3 -D3; n=22 from saved geng output). Q2 checked for n>=6.
+n=6 graphs=2 with_bridge=0 bridgeless=2 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=2 Q2_min_ratio=1.0 at EFz_
+n=8 graphs=5 with_bridge=0 bridgeless=5 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at GCXmd_
+n=10 graphs=19 with_bridge=1 bridgeless=18 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at ICQRD_kQ_
+n=12 graphs=85 with_bridge=4 bridgeless=81 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at K?`CRAWK`gGg
+n=14 graphs=509 with_bridge=29 bridgeless=480 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at M?AAD@OgPWB_E_Og?
+n=16 graphs=4060 with_bridge=186 bridgeless=3874 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at O??CAA_SD@DOB_F?AgAA_
+n=18 graphs=41301 with_bridge=1435 bridgeless=39866 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at Q???C@?gA_SAIOBO@o?k?Cg@?g?
+n=20 graphs=510489 with_bridge=12671 bridgeless=497818 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at S????A?OD?I?gAIG@c?[?@o?R??a_A?g?
+n=22 graphs=7319447 with_bridge=131820 bridgeless=7187627 sign_errors=0 Q1_violations=0 Q2_violations=0 Q2_equality_graphs=1 Q2_min_ratio=1.0 at U??????_A?S?S?g@DA?W_B_?F??F??b??Og?OA_?
+Connected loopless cubic multigraphs (geng -c -d1 -D3 | multig -T -r3 -m3). Q1 only.
+n=2 multigraphs=1 with_bridge=0 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=4 multigraphs=2 with_bridge=0 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=6 multigraphs=6 with_bridge=1 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=8 multigraphs=20 with_bridge=4 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=10 multigraphs=91 with_bridge=25 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=12 multigraphs=509 with_bridge=144 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=14 multigraphs=3608 with_bridge=1006 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=16 multigraphs=31856 with_bridge=8045 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0
+n=18 multigraphs=340416 with_bridge=75423 sign_errors=0 Q1_violations=0 Q1_min_ratio=1.0

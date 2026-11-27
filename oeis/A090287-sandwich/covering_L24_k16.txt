@@ -1,0 +1,8 @@
+k 16 L 24
+p 3 ord 1 r 1
+p 7 ord 6 r 0
+p 13 ord 6 r 2
+p 37 ord 3 r 0
+p 73 ord 8 r 69
+p 101 ord 4 r 0
+p 137 ord 8 r 120

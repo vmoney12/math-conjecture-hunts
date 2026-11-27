@@ -1,0 +1,3 @@
+VIOLATION S??????_B?J?X?h?OW?k?E_?H_?@o?B_? root 2.7772085657897275273 mult 1 factor q**8 - 24*q**7 + 260*q**6 - 1660*q**5 + 6829*q**4 - 18515*q**3 + 32235*q**2 - 32835*q + 14914 planar True bridgeless True
+VIOLATION S??????_B?Q@q?Y?Co?Y?@o?Q_?B_?`_? root 2.7329037624043538243 mult 1 factor q**8 - 24*q**7 + 260*q**6 - 1659*q**5 + 6810*q**4 - 18380*q**3 + 31773*q**2 - 32062*q + 14404 planar True bridgeless True
+VIOLATION S??????_E?M?Y?@E?q@a?D_AG_?F??R?? root 2.8188971603777600146 mult 1 factor q**8 - 24*q**7 + 260*q**6 - 1658*q**5 + 6800*q**4 - 18337*q**3 + 31668*q**2 - 31915*q + 14314 planar True bridgeless True

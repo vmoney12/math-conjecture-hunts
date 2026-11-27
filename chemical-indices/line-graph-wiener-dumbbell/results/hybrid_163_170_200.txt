@@ -1,0 +1,21 @@
+n 163 best dumbbell a b l 67 68 29 W 172736923 class-pair toggles 498
+ top (-73332, ('v',), ('B',), 'del')
+ top (-75276, ('u',), ('A',), 'del')
+ top (-75572, ('B',), ('B',), 'del')
+ top (-76614, ('p', 28), ('B',), 'add')
+ top (-76854, ('A',), ('p', 1), 'add')
+improving toggles: 0
+n 170 best dumbbell a b l 70 70 31 W 211839652 class-pair toggles 563
+ top (-83822, ('p', 30), ('B',), 'add')
+ top (-83822, ('A',), ('p', 1), 'add')
+ top (-84814, ('v',), ('B',), 'del')
+ top (-84814, ('u',), ('A',), 'del')
+ top (-87260, ('B',), ('B',), 'del')
+improving toggles: 0
+n 200 best dumbbell a b l 82 82 37 W 467061240 class-pair toggles 782
+ top (-135215, ('p', 36), ('B',), 'add')
+ top (-135215, ('A',), ('p', 1), 'add')
+ top (-136621, ('v',), ('B',), 'del')
+ top (-136621, ('u',), ('A',), 'del')
+ top (-139979, ('B',), ('B',), 'del')
+improving toggles: 0

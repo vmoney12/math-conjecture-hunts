@@ -1,0 +1,6 @@
+g(distance) decreasing tested 368 violations 16 degenerate 40
+product of edge weights tested 368 violations 0 degenerate 0
+subtree blocks tested 368 violations 165 degenerate 57
+exp(-weighted distance) tested 368 violations 0 degenerate 0
+mixture tested 368 violations 93 degenerate 9
+adjacency+few blocks tested 368 violations 95 degenerate 19

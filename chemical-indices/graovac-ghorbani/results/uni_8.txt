@@ -1,0 +1,5 @@
+n 8 graphs 89
+m 8 all max 6.957119707943 cnt 1 : G??FC{
+m 8 all min 4.898979485566 cnt 1 : G?qa`_
+m 8 mindeg>=2 max 4.898979485566 cnt 1 : G?qa`_
+m 8 mindeg>=2 min 4.898979485566 cnt 1 : G?qa`_

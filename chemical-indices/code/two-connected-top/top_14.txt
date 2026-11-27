@@ -1,0 +1,9 @@
+n 14 graphs 273879
+  rank 1 W 343 count 1 : M???EA_S@OA_A_@_?
+  rank 2 W 322 count 1 : M???EA_S@OA_A_@`?
+  rank 3 W 317 count 1 : M???CB?W@_B?B_@o?
+  rank 4 W 316 count 1 : M??CE@_K?o@_@_oO?
+  rank 5 W 313 count 1 : M???EA_S@OA_A_D_?
+  rank 6 W 307 count 2 : M???EA_S@OA_A_D`? M??CAA_S@O@_c_@P?
+  rank 7 W 306 count 1 : M???EA_E?gGOIG@a?
+  rank 8 W 305 count 1 : M??CAA_K?o@_o_@P?

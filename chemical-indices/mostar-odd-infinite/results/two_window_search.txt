@@ -1,0 +1,216 @@
+# Two changed windows at opposite points of a balanced periodic cycle blow-up (pert5.c). Args: PER WA WB L0 S LIM OFF.
+# Lines: windows whose Mo is the same odd value < LIM at L0, L0+S, L0+2S. Nov 26 2026.
+## Runs with LIM=12 (all odd values below 12)
+done PER=1 WA=3 WB=3 L0=31 tested=390721 found=48
+done PER=1 WA=3 WB=3 L0=30 tested=390625 found=0
+done PER=2 WA=3 WB=3 L0=32 tested=546875 found=0
+done PER=3 WA=3 WB=3 L0=33 tested=2267453 found=914
+done PER=1 WA=4 WB=4 L0=31 tested=9766149 found=262
+done PER=1 WA=4 WB=4 L0=30 tested=9765625 found=0
+done PER=2 WA=4 WB=4 L0=32 tested=13671875 found=0
+done PER=3 WA=4 WB=3 L0=33 tested=11331141 found=1508
+done PER=1 WA=5 WB=4 L0=31 tested=48828955 found=415
+done PER=1 WA=5 WB=4 L0=30 tested=48828125 found=0
+## Counts by value
+   1318 Mo=11
+    197 Mo=5
+    953 Mo=7
+    679 Mo=9
+## All index-5 windows found
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 | B@m-2 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 | B@m-1 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 | B@m+0 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 | B@m+1 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 | B@m+1 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 | B@m+2 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A K2 2K1 1 | B@m-2 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A K2 2K1 1 | B@m-1 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 | B@m-1 1 2K1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A K2 2K1 1 | B@m+0 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 | B@m+0 2K1 K2 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 | B@m+1 1 K2 2K1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 2K1 K2 | B@m+1 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 | B@m+2 K2 2K1 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 2K1 K2 | B@m+2 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A K2 K3 1 | B@m-1 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A K3 K2 1 | B@m+1 K2 2K1 2K1 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A 2K1 2K1 K2 | B@m+1 1 K2 K3 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A 2K1 2K1 K2 | B@m+2 K2 K3 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A 2K1 K2 1 | B@m-2 1 K3 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A 2K1 K2 1 | B@m-1 K3 1 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K2 1 1 | B@m+0 1 1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 | B@m+0 K2 1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A 2K1 K2 1 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 | B@m+1 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 | B@m+2 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K3 1 | B@m-2 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K3 1 | B@m-1 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K2 1 | B@m+0 2K1 1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 | B@m+0 K3 1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K3 1 | B@m+0 2K1 1 K2 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 | B@m+1 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 | B@m+2 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 K2 2K1 | B@m-1 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 K2 2K1 | B@m+0 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 K3 | B@m+0 1 2K1 K2 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 K2 2K1 | B@m+1 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 K3 | B@m+1 2K1 K2 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 K3 | B@m+2 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K2 1 K2 | A K3 1 K2 | B@m-2 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 K2 | B@m-1 K3 1 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 1 | B@m+0 1 1 K2 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 | B@m+0 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 K2 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 1 | B@m+1 1 K2 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 | B@m+1 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 K2 | B@m+1 1 K3 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 | B@m+2 2K1 1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A K2 2K1 2K1 | B@m-2 K2 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A K2 2K1 2K1 | B@m-1 1 K3 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A K2 2K1 2K1 | B@m+0 K3 K2 1 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A 1 K2 K3 | B@m+0 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A 1 K3 K2 | B@m+2 K2 2K1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A 2K1 2K1 1 | B@m+0 K2 1 K2 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A K2 1 K2 | B@m+0 1 2K1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A 2K1 2K1 1 | B@m+1 1 K2 K2 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 2K1 K2 | B@m-1 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 2K1 K2 | B@m+0 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 K2 1 | B@m+1 1 1 2K1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 K3 1 | B@m+1 K2 1 2K1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 2K1 K2 | B@m+1 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 K3 1 | B@m+2 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 K3 K2 | A 1 K2 K2 | B@m+0 2K1 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K3 K2 | A K2 K2 1 | B@m+1 1 2K1 2K1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 K3 | B@m-1 K2 1 2K1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 2K1 | B@m+0 1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 2K1 | B@m+0 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 K3 | B@m+0 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 2K1 | B@m+1 K2 1 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 2K1 | B@m+1 K3 1 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 K3 | B@m+1 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 2K1 | B@m+2 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K3 | B@m-1 1 K2 2K1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K3 | B@m+0 K2 2K1 1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K2 | B@m+1 2K1 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 K2 2K1 | B@m+1 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K3 | B@m+1 2K1 1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 K2 2K1 | B@m+2 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A 1 2K1 2K1 | B@m+0 K2 K2 1 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A K2 1 K2 | B@m+1 2K1 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A 1 2K1 2K1 | B@m+1 K2 1 K2 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 K2 | B@m-2 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 K2 | B@m-1 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 K2 | B@m+0 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 K2 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K2 1 K2 2K1 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 K2 2K1 | B@m+0 1 K2 K3 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 1 K2 | B@m+1 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 K2 | B@m+1 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K2 1 K2 2K1 | B@m+1 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K3 1 K2 2K1 | B@m+1 K2 K3 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K2 1 1 K3 | B@m+1 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 K3 | B@m+1 1 K3 K2 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 K2 | B@m+2 K3 1 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K2 1 K2 2K1 | B@m+2 K3 1 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A K2 1 1 K3 | B@m+2 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 1 | A 2K1 K2 1 K3 | B@m+2 K3 K2 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A K2 2K1 1 1 | B@m-2 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A K2 2K1 1 1 | B@m-1 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 1 | B@m-1 1 2K1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A K2 2K1 1 1 | B@m+0 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 1 | B@m+0 2K1 K2 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 1 | B@m+1 1 K2 2K1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 2K1 K2 1 | B@m+1 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 K3 1 1 | B@m+2 K2 2K1 1 | L0=33
+Mo=5 PER=3 base 1 K2 1 | A 1 2K1 K2 1 | B@m+2 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A K2 K3 1 K2 | B@m-1 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A K3 K2 1 K2 | B@m+1 K2 2K1 2K1 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A 2K1 2K1 K2 K2 | B@m+1 1 K2 K3 | L0=33
+Mo=5 PER=3 base K2 K2 1 | A 2K1 2K1 K2 K2 | B@m+2 K2 K3 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A 2K1 K2 1 K3 | B@m-2 1 K3 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A 2K1 K2 1 K3 | B@m-1 K3 1 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K2 1 1 K3 | B@m+0 1 1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 K3 | B@m+0 K2 1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A 2K1 K2 1 K3 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 2K1 | B@m+1 1 K2 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 K2 1 2K1 | B@m+1 1 K3 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 K3 | B@m+1 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 2K1 | B@m+2 K2 1 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 K2 1 2K1 | B@m+2 K3 1 1 | L0=33
+Mo=5 PER=3 base K3 K2 1 | A K3 1 1 K3 | B@m+2 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K3 1 K2 | B@m-2 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K3 1 K2 | B@m-1 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K2 1 K2 | B@m+0 2K1 1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 K2 | B@m+0 K3 1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A 1 K3 1 K2 | B@m+0 2K1 1 K2 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 1 | B@m+1 1 1 K2 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 K3 1 1 | B@m+1 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 K2 | B@m+1 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 1 | B@m+2 1 K2 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 K3 1 1 | B@m+2 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K3 1 | A K2 2K1 1 K2 | B@m+2 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 K2 2K1 1 | B@m-1 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 K2 2K1 1 | B@m+0 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 K3 1 | B@m+0 1 2K1 K2 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 K2 2K1 1 | B@m+1 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 K3 1 | B@m+1 2K1 K2 1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 K3 1 | B@m+2 1 K2 2K1 | L0=33
+Mo=5 PER=3 base 1 1 K2 | A 1 1 2K1 K2 | B@m+2 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 1 K2 | A K3 1 K2 K2 | B@m-2 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 1 K2 | A K2 K2 2K1 2K1 | B@m-1 K2 1 K3 | L0=33
+Mo=5 PER=3 base K2 1 K2 | A K2 K2 2K1 2K1 | B@m+0 1 K3 K2 | L0=33
+Mo=5 PER=3 base K2 1 K2 | A K2 K2 2K1 2K1 | B@m+1 K3 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 K2 | A K2 1 K2 K3 | B@m+1 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 K2 K3 | B@m-1 K3 1 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 1 K3 | B@m+0 1 1 K2 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 K3 | B@m+0 1 K2 2K1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 K2 K3 | B@m+0 1 1 K3 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 1 K3 | B@m+1 1 K2 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 K3 | B@m+1 K2 2K1 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A 2K1 1 K2 K3 | B@m+1 1 K3 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 K2 | B@m+2 2K1 1 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 K2 2K1 | B@m+2 K3 1 1 | L0=33
+Mo=5 PER=3 base K3 1 K2 | A K3 1 1 K3 | B@m+2 2K1 1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A K2 2K1 2K1 1 | B@m-2 K2 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A K2 2K1 2K1 1 | B@m-1 1 K3 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A K2 2K1 2K1 1 | B@m+0 K3 K2 1 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A 1 K2 K3 1 | B@m+0 2K1 2K1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A 1 K3 K2 1 | B@m+2 K2 2K1 2K1 | L0=33
+Mo=5 PER=3 base 1 K2 K2 | A 1 2K1 2K1 K2 | B@m+2 1 K2 K3 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A 2K1 2K1 1 K3 | B@m+0 K2 1 K2 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A K2 1 K2 K3 | B@m+0 1 2K1 2K1 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A K3 1 2K1 2K1 | B@m+1 K2 K2 1 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A 2K1 2K1 1 K3 | B@m+1 1 K2 K2 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A K3 K2 1 K2 | B@m+2 2K1 2K1 1 | L0=33
+Mo=5 PER=3 base K3 K2 K2 | A K3 1 2K1 2K1 | B@m+2 K2 1 K2 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 2K1 K2 1 | B@m-1 1 K3 1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 2K1 K2 1 | B@m+0 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 K2 1 1 | B@m+1 1 1 2K1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 K3 1 1 | B@m+1 K2 1 2K1 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 2K1 K2 1 | B@m+1 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K3 K2 | A 1 K3 1 1 | B@m+2 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 K3 K2 | A 1 K2 K2 K2 | B@m+0 2K1 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K3 K2 | A K2 2K1 2K1 1 | B@m+1 K2 1 K2 | L0=33
+Mo=5 PER=3 base K2 K3 K2 | A K2 K2 1 K2 | B@m+1 1 2K1 2K1 | L0=33
+Mo=5 PER=3 base K2 K3 K2 | A K2 2K1 2K1 1 | B@m+2 1 K2 K2 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 K3 K2 | B@m-1 K2 1 2K1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 2K1 K2 | B@m+0 1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 2K1 K2 | B@m+0 1 K3 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 K3 K2 | B@m+0 1 2K1 K2 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 2K1 K2 | B@m+1 K2 1 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 2K1 K2 | B@m+1 K3 1 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A 1 1 K3 K2 | B@m+1 2K1 K2 1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 K2 1 | B@m+2 1 1 2K1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 K3 1 | B@m+2 K2 1 2K1 | L0=33
+Mo=5 PER=3 base K2 1 K3 | A K2 1 2K1 K2 | B@m+2 1 1 K3 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K3 1 | B@m-1 1 K2 2K1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K3 1 | B@m+0 K2 2K1 1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K2 1 | B@m+1 2K1 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 K2 2K1 1 | B@m+1 K3 1 1 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 1 K3 1 | B@m+1 2K1 1 K2 | L0=33
+Mo=5 PER=3 base 1 K2 K3 | A 1 K2 2K1 1 | B@m+2 1 1 K3 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A 1 2K1 2K1 K2 | B@m+0 K2 K2 1 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A K2 1 K2 K2 | B@m+1 2K1 2K1 1 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A 1 2K1 2K1 K2 | B@m+1 K2 1 K2 | L0=33
+Mo=5 PER=3 base K2 K2 K3 | A K2 K2 K2 1 | B@m+2 1 2K1 2K1 | L0=33

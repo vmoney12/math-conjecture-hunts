@@ -1,0 +1,4 @@
+n=19 mode=min graphs=131072 cospectral classes (two roundings): [0, 0]
+n=20 mode=min graphs=262144 cospectral classes (two roundings): [0, 0]
+n=21 mode=min graphs=524288 cospectral classes (two roundings): [0, 0]
+n=22 mode=min graphs=1048576 cospectral classes (two roundings): [0, 0]

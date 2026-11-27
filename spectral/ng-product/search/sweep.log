@@ -1,0 +1,154 @@
+DONE n=12 k=2 best=1
+DONE n=12 k=3 best=1
+DONE n=12 k=4 best=1
+DONE n=12 k=5 best=0.999372999071674
+DONE n=13 k=2 best=1
+DONE n=13 k=3 best=1
+DONE n=13 k=4 best=1
+DONE n=13 k=5 best=0.988660714233879
+DONE n=13 k=6 best=0.927782277910923
+DONE n=14 k=2 best=1
+DONE n=14 k=3 best=1
+DONE n=14 k=4 best=1
+DONE n=14 k=5 best=0.981932371100375
+HIT n=14 k=6 f=1.03436465220442 MSj}WRnvw[OSacf~? shape=0
+HIT n=14 k=6 f=1.03436465220442 M~~|Sg{xAWM?~ru?? shape=0
+HIT n=14 k=6 f=1.03436465220442 MV[`pO}~G`VN^^AL? shape=0
+HIT n=14 k=6 f=1.03436465220442 M|khD[GaVVoGzZmz_ shape=0
+HIT n=14 k=6 f=1.03436465220442 MVm{Hj{eD@D?BG~h? shape=0
+HIT n=14 k=6 f=1.03436465220442 Mazmz{IPAQ?wR~^{_ shape=0
+HIT n=14 k=6 f=1.03436465220442 MO?lxkc@PA[y\xZr_ shape=0
+DONE n=14 k=6 best=1.03436465220442
+DONE n=15 k=2 best=1
+DONE n=15 k=3 best=1
+DONE n=15 k=4 best=1
+DONE n=15 k=5 best=1
+HIT n=15 k=6 f=1.01955266893918 N[gFsA}GLVttzz?bS?_ shape=0
+HIT n=15 k=6 f=1.01955266893918 NobWC{C`T^vl_P~rX|w shape=0
+HIT n=15 k=6 f=1.01955266893918 NobWC{C`T^vl_P~rX|w shape=0
+HIT n=15 k=6 f=1.01955266893918 NGpwEx@RyO@aVuRS|yW shape=0
+HIT n=15 k=6 f=1.01955266893918 NzxN^SiGrQ^yOoAP^[w shape=0
+DONE n=15 k=6 best=1.01955266893918
+DONE n=15 k=7 best=0.943507265064973
+DONE n=16 k=2 best=1
+DONE n=16 k=3 best=1
+DONE n=16 k=4 best=1
+DONE n=16 k=5 best=0.974910864872072
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 O~~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=6 f=1.00919905660283 Oz~wGR|~xHKAR?OG^uHO@ shape=0
+HIT n=16 k=7 f=1 ON\_pPG~nq~r]^MAI?r?S shape=0
+HIT n=16 k=7 f=1 OZ\Yqo_~Jp~R}^MA?Br?W shape=0
+HIT n=16 k=7 f=1 OYxzyGeYACD_A_zyNw~[v shape=0
+HIT n=16 k=7 f=1 Oh^jYXAH_SL?H_~eL{~|R shape=0
+HIT n=16 k=7 f=0.999999999999998 OzKPfrrORjK@^}OIALBj} shape=0
+HIT n=16 k=7 f=1 ONKqfdx?^zk?|ZOGkKBf} shape=0
+HIT n=16 k=7 f=1 OJDqFvxWNvAG[zGIm?Vj{ shape=0
+HIT n=16 k=7 f=0.999999999999999 OBJx?a|KBnut@@~Je~x`G shape=0
+HIT n=16 k=7 f=1 ObTQoDV]~faA{ntngSGDS shape=0
+HIT n=16 k=7 f=0.999999999999999 OTA`Fo?y[A}Zw|j\s?\^m shape=0
+HIT n=16 k=7 f=1 OoI`FQ?|sAU]m|h^cGnq} shape=0
+HIT n=16 k=7 f=1.00250966221058 OwR]NX?t]Zyz?T_RObFj{ shape=0
+HIT n=16 k=7 f=1 OuBmNyCp~JxjOB?FGIey} shape=0
+HIT n=16 k=7 f=1 OqbiEm@|]nxzPP@DW@FYz shape=0
+HIT n=16 k=7 f=1 Oz[QFlxGFfm~\^KW?Dq`C shape=0
+HIT n=16 k=7 f=1.00639583116064 Oe~KcBwAN~J?sGu}^Ni`A shape=0
+HIT n=16 k=7 f=1.01213074949586 ODEEkBye{@}]Ccc`Z}dl| shape=0
+HIT n=16 k=7 f=1 OftF{eG}mCZz~lU@HASo_ shape=0
+HIT n=16 k=7 f=1 O@gd\[I~rvcW]uI?`HRV} shape=0
+HIT n=16 k=7 f=1 O\KDjsv?Zn}\GhCoAD`~y shape=0
+HIT n=16 k=7 f=1.00394224893753 OzZmHJd~KG{}oGgH]fo@h shape=0
+DONE n=18 k=2 best=1
+DONE n=18 k=3 best=1
+DONE n=18 k=4 best=1
+DONE n=18 k=5 best=0.975742956802041
+DONE n=18 k=6 best=0.996390510298171
+DONE n=18 k=7 best=0.994245671724986
+HIT n=18 k=8 f=1.01221541706989 QOGzjknjwI?UHCl|K~WB@GgRfxo shape=0
+HIT n=18 k=8 f=1.01181748917498 QXJnh}fNwF_EHWj|M}gDb@OXf~g shape=0
+HIT n=18 k=8 f=1.01147494872304 Qcat\[Dru}oid~|}orFNu?qcARO shape=0
+HIT n=18 k=8 f=1.01164304186421 QvAwLGOlllc@nNGEU_Fw}~ueOQ? shape=0
+HIT n=18 k=8 f=1.01373711548243 Q{zISXKz]xx@`APE^rU}r@CN]]w shape=0
+HIT n=18 k=8 f=1.01111111111111 QSug?OCrg?Vbb?fn\yk]~r^]CS? shape=0
+HIT n=18 k=8 f=1.01173607926851 Q\{||vzgpb^]kG~zbWKbGahAJC? shape=0
+HIT n=18 k=8 f=1.01191516400026 QG|NWD^RwWgE@Cvl|}I|vP_DC__ shape=0
+HIT n=18 k=8 f=1.01176401343416 QcCCDwOlsaQntT?D}]uqnm|mOAO shape=0
+HIT n=18 k=8 f=1.01111111111111 QF}Y{{HfwMAiB_CsF~R}z@cH~qw shape=0
+HIT n=18 k=8 f=1.01111111111111 QD[]x{TvwEAaA?BONy[}t@_C^]w shape=0
+HIT n=18 k=8 f=1.01207979091809 QgSJWDjQITZU~h^xgCgSKux~N~G shape=0
+HIT n=18 k=8 f=1.01111111111111 Q@[dXSIir[~vGe}v^Vh\~AES_Wo shape=0
+HIT n=18 k=8 f=1.01111111111111 QY\IBvlIYP\|GWGO\]zOG^Z^zfg shape=0
+HIT n=18 k=8 f=1.01111111111111 QEf{?z}nWopAv|d?rED|{~muK_O shape=0
+HIT n=18 k=8 f=1.01144418210978 QdfwkQ~~[WP_f^CCbCV|mvm}Wo? shape=0
+HIT n=18 k=8 f=1.01184317849975 QHBpxI~zwKFvG_xlcSjN}jns?TW shape=0
+HIT n=18 k=8 f=1.01147862937851 QJJvJH}Pj~GSHa?i\vJ?@zj^fmw shape=0
+HIT n=18 k=8 f=1.01202353602996 QoReFlC@?A\jo?vVXk{G@tvZTfw shape=0
+HIT n=18 k=8 f=1.01123567328776 QjLb_`u}z@mmGH|\aCa_I}^Zwvw shape=0
+HIT n=18 k=8 f=1.01176401343416 Q?D\gg}~w`ZuCgT~}~ll~D`CEd? shape=0
+DONE n=20 k=2 best=1
+DONE n=20 k=3 best=1
+DONE n=20 k=4 best=1
+DONE n=20 k=5 best=0.981894409826703
+DONE n=20 k=6 best=0.989433381987502
+DONE n=20 k=7 best=0.990981733099863
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?KA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=8 f=1.00043062750446 SGG_@??}h?CA^tx^}ezq~w~~e^x?@jtn{ shape=0
+HIT n=20 k=9 f=1.02272727272727 S\jkXA?jwOvinVznp?oWgh?R{~fZmxWK? shape=0
+HIT n=20 k=9 f=1.02401783877774 SND`aBt[A?^F|Z[nnky@BKH?_BbvNnt^S shape=0
+HIT n=20 k=9 f=1.02272727272727 SPK|xCoAbsnz]z}jaPVs}I@cWH?oQdv^g shape=0
+HIT n=20 k=9 f=1.01911968757313 SPkHP@}ZnRvNGDIA^^vX~?NCG{BZ~h~zs shape=0
+HIT n=20 k=9 f=1.02272727272727 St{s_Q?mh?rA}Un]f?Vvum?Q~rVwnh?cK shape=0
+HIT n=20 k=9 f=1.0237424522083 SjJ~n\~OBNk~@i?pK@`BOZ~WfCA@WVN}o shape=0
+HIT n=20 k=9 f=1.01818181818182 SoB|{EEjm^yz|fb~oPW?m`D??^Fk~s}}{ shape=0
+HIT n=20 k=9 f=1.02272727272727 SD??cx^}xbaHCAN^ZnG@Q?QHpz}fvgn~[ shape=0
+HIT n=20 k=9 f=1.02272727272727 S_}?SA]qw@o?bnfmtN|rna?^wvo@cNZfk shape=0
+HIT n=20 k=9 f=1.02380534615215 S?CQzcB\sv_XcvCOu~Ufv~ukOYPu~o_dC shape=0
+HIT n=20 k=9 f=1.01818181818182 SIZY}^~Ba[X}~xAx_{qVGz~`HCIICR~{[ shape=0
+HIT n=20 k=9 f=1.02036605478744 SoyE}unaLvp~Apnz_LgDIaRBzl{VOE~}g shape=0
+HIT n=20 k=9 f=1.02272727272727 Si_CFJ??Uu[xoB~VWnmAHw~W@Gmy^]vzS shape=0
+HIT n=20 k=9 f=1.02272727272727 Sj|}wDQVgWa_PCv}`o?s_~tp^\i__I}j{ shape=0
+HIT n=20 k=9 f=1.02272727272727 S_aDgEu_Mds|ezezxT~N~?Izi~sCX??NG shape=0
+HIT n=20 k=9 f=1.02272727272727 SCel[M}BCDP?Bgr~?cE|jzl]I?F\F}~Q{ shape=0
+HIT n=20 k=9 f=1.02368655070807 Su~{Vz^QN~W_v~EWznqBPF?hSGcj?EaO? shape=0
+HIT n=20 k=9 f=1.01871598631727 SIsWA`?}?OJrADU^IAEui]d^W~Z|iw_Ao shape=0
+HIT n=20 k=9 f=1.02526261268755 STkfSR}IDD\V_hzht}l?HA_QntnvJwSBG shape=0
+DONE n=20 k=9 best=1.02526261268755
+DONE n=22 k=2 best=1
+DONE n=22 k=3 best=1

@@ -1,0 +1,8 @@
+maxsat k=6 s=2 n=27: max=118910 conj=118910 pool=590504 t=51s
+maxsat k=6 s=2 n=20: max=20196 conj=20196 pool=590504 t=80s
+maxsat k=6 s=2 n=21: max=27132 conj=27132 pool=590504 t=69s
+maxsat k=6 s=2 n=22: max=35853 conj=35853 pool=590504 t=57s
+maxsat k=6 s=2 n=23: max=46683 conj=46683 pool=590504 t=56s
+maxsat k=6 s=2 n=24: max=59983 conj=59983 pool=590504 t=58s
+maxsat k=6 s=2 n=25: max=76153 conj=76153 pool=590504 t=57s
+maxsat k=6 s=2 n=26: max=95634 conj=95634 pool=590504 t=52s

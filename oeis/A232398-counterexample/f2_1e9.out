@@ -1,0 +1,8 @@
+form 2: 30 values, 464 pair sums, n=4..1000000000 need=1
+ZERO 1361802
+DONE form=2 n=4..1000000000 need=1 zeros=1 odd_ones=0 max_sums_used=464 of 464 mr_tests=17
+
+real	5m6.874s
+user	2m52.828s
+sys	0m0.460s
+Thu Nov 26 23:37:14 UTC 2026

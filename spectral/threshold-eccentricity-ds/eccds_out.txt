@@ -1,0 +1,16 @@
+n=3 connected threshold graphs=2  cospectral classes: standard=0 survey=0
+n=4 connected threshold graphs=4  cospectral classes: standard=0 survey=0
+n=5 connected threshold graphs=8  cospectral classes: standard=0 survey=0
+n=6 connected threshold graphs=16  cospectral classes: standard=0 survey=0
+n=7 connected threshold graphs=32  cospectral classes: standard=0 survey=0
+n=8 connected threshold graphs=64  cospectral classes: standard=0 survey=0
+n=9 connected threshold graphs=128  cospectral classes: standard=0 survey=0
+n=10 connected threshold graphs=256  cospectral classes: standard=0 survey=0
+n=11 connected threshold graphs=512  cospectral classes: standard=0 survey=0
+n=12 connected threshold graphs=1024  cospectral classes: standard=0 survey=0
+n=13 connected threshold graphs=2048  cospectral classes: standard=0 survey=0
+n=14 connected threshold graphs=4096  cospectral classes: standard=0 survey=0
+n=15 connected threshold graphs=8192  cospectral classes: standard=0 survey=0
+n=16 connected threshold graphs=16384  cospectral classes: standard=0 survey=0
+n=17 connected threshold graphs=32768  cospectral classes: standard=0 survey=0
+n=18 connected threshold graphs=65536  cospectral classes: standard=0 survey=0

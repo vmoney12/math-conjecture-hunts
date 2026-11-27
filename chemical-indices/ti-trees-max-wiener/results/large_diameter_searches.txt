@@ -1,0 +1,52 @@
+== n32z25.out
+trees 547102  maxW_TI 4539  (#TI trees seen with W>=running best: 3)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 12 1 16 17 18 19 20 21 22 23 24 25 26 24 19 29 16 31
+== n32z26.out
+trees 104937  maxW_TI 4595  (#TI trees seen with W>=running best: 3)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 11 6 16 3 18 1 20 21 22 23 24 25 26 27 28 29 30 31
+== n32z27.out
+trees 16903  maxW_TI 4636  (#TI trees seen with W>=running best: 1)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 5 2 17 1 19 20 21 22 23 24 25 26 27 28 29 30 21
+== n32z28.out
+trees 2196  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n32z29.out
+trees 223  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n32z30.out
+trees 15  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n38z31.out
+trees 1660954  maxW_TI 7915  (#TI trees seen with W>=running best: 7)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 15 2 19 20 21 1 23 24 25 26 27 28 29 30 31 32 33 34 35 36 35
+== n38z32.out
+trees 264177  maxW_TI 7991  (#TI trees seen with W>=running best: 3)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 15 1 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 25 35 19 37
+== n38z33.out
+trees 35358  maxW_TI 8051  (#TI trees seen with W>=running best: 2)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 2 19 20 21 1 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37
+== n38z34.out
+trees 3823  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n38z35.out
+trees 322  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n38z36.out
+trees 18  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n44z38.out
+trees 573288  maxW_TI 12473  (#TI trees seen with W>=running best: 3)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 18 1 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 1 41 42 1
+== n44z39.out
+trees 65768  maxW_TI 12553  (#TI trees seen with W>=running best: 2)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 2 22 23 2 1 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43
+== n44z40.out
+trees 6098  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n44z41.out
+trees 439  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== n44z42.out
+trees 21  maxW_TI -1  (#TI trees seen with W>=running best: 0)  #attaining 0
+== z23.out
+trees 357750  maxW_TI 3775  (#TI trees seen with W>=running best: 3)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 11 8 15 3 17 1 19 20 21 22 23 24 25 26 27 28 27
+== z24.out
+trees 73789  maxW_TI 3827  (#TI trees seen with W>=running best: 2)  #attaining 2
+  0 1 2 3 4 5 6 7 8 9 10 11 12 11 8 15 3 17 1 19 20 21 22 23 24 25 26 27 28 29
+  0 1 2 3 4 5 6 7 8 9 10 11 12 11 1 15 16 17 18 19 20 21 22 23 24 25 20 27 15 29
+== z25.out
+trees 12764  maxW_TI 3879  (#TI trees seen with W>=running best: 1)  #attaining 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 8 15 3 17 1 19 20 21 22 23 24 25 26 27 28 29

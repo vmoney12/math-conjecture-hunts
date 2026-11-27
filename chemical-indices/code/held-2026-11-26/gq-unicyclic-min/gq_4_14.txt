@@ -1,0 +1,11 @@
+n=4 graphs=2 GQmin 3.6961345149 x1 CV
+n=5 graphs=5 GQmin 4.1608430631 x1 DC{
+n=6 graphs=13 GQmin 4.5214306159 x1 E?bw
+n=7 graphs=33 GQmin 4.8271725283 x1 F?AFw
+n=8 graphs=89 GQmin 5.0994388797 x1 G??CF{
+n=9 graphs=240 GQmin 5.3488223113 x1 H???CB~
+n=10 graphs=657 GQmin 5.5812317466 x1 I????A?~w
+n=11 graphs=1806 GQmin 5.8003006218 x1 J??????_F~_
+n=12 graphs=5026 GQmin 6.0084443685 x1 K???????C?^~
+n=13 graphs=13999 GQmin 6.2073706166 x1 L?????????O?~~
+n=14 graphs=39260 GQmin 6.3983463381 x1 M???????????_?~~_

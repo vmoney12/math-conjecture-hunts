@@ -1,0 +1,15 @@
+No. 1 reciprocal sum-connectivity      case 1: pairs 18; bound broken in 0; equality also at trees outside the stated set in 0; stated set misses bound in 0
+No. 2 Sombor                           case 1: pairs 18; bound broken in 0; equality also at trees outside the stated set in 0; stated set misses bound in 0
+No. 3 reduced Sombor                   case 1: pairs 18; bound broken in 0; equality also at trees outside the stated set in 0; stated set misses bound in 0
+No. 4 Euler Sombor                     case 1: pairs 18; bound broken in 0; equality also at trees outside the stated set in 0; stated set misses bound in 0
+No. 5 third Sombor                     case 1: pairs 18; bound broken in 0; equality also at trees outside the stated set in 0; stated set misses bound in 0
+No. 6 fourth Sombor                    case 1: pairs 18; bound broken in 0; equality also at trees outside the stated set in 0; stated set misses bound in 0
+No. 7 first Zagreb                     case 2: pairs 18; bound broken in 0; equality also at trees outside the stated set in 18 (first n=7 k=3 tree FhI?G); stated set misses bound in 0
+No. 8 forgotten                        case 2: pairs 18; bound broken in 0; equality also at trees outside the stated set in 18 (first n=7 k=3 tree FhI?G); stated set misses bound in 0
+No. 9 modified first Zagreb            case 2: pairs 18; bound broken in 0; equality also at trees outside the stated set in 18 (first n=7 k=3 tree FhI?G); stated set misses bound in 0
+No.10 reciprocal Randic                case 3: pairs 18; bound broken in 18 (first n=7 k=3 bound 11.591110 true min 11.327805 tree FhI?G); equality also at trees outside the stated set in 0; stated set misses bound in 0
+No.11 first hyper-Zagreb               case 3: pairs 18; bound broken in 18 (first n=7 k=3 bound 102.000000 true min 98.000000 tree FhI?G); equality also at trees outside the stated set in 9 (first n=10 k=4 tree IhOK?C@_?); stated set misses bound in 0
+No.12 first Gourava                    case 3: pairs 18; bound broken in 18 (first n=7 k=3 bound 48.000000 true min 46.000000 tree FhI?G); equality also at trees outside the stated set in 9 (first n=10 k=4 tree IhCOc?@?G); stated set misses bound in 0
+No.13 product-connectivity Gourava     case 3: pairs 18; bound broken in 18 (first n=7 k=3 bound 23.780146 true min 22.854919 tree FhI?G); equality also at trees outside the stated set in 0; stated set misses bound in 0
+No.14 exp reciprocal sum-connectivity  case 3: pairs 18; bound broken in 18 (first n=7 k=3 bound 45.026108 true min 44.564927 tree FhI?G); equality also at trees outside the stated set in 0; stated set misses bound in 0
+No.15 exp inverse degree               case 3: pairs 18; bound broken in 18 (first n=7 k=3 bound 14.775798 true min 14.298172 tree FhI?G); equality also at trees outside the stated set in 0; stated set misses bound in 0

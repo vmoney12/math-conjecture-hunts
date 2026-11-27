@@ -1,0 +1,24 @@
+4
+  max dK 0.444444444 -> path; pair (0,2) edge=1 degs (2,1); python 0.444444444
+  min dK -3.555555556 -> path; pair (1,2) edge=0 degs (1,1); python -3.555555556
+  | lollipop far edge 0.156250000, path end non-edge -3.555555556
+5
+  max dK 1.060000000 -> lollipop L3; pair (1,3) edge=1 degs (2,1); python 1.060000000
+  min dK -9.375000000 -> path; pair (2,3) edge=0 degs (1,1); python -9.375000000
+  | lollipop far edge 1.060000000, path end non-edge -9.375000000
+6
+  max dK 1.847222222 -> lollipop L3; pair (2,4) edge=1 degs (1,2); python 1.847222222
+  min dK -19.200000000 -> path; pair (2,3) edge=0 degs (1,1); python -19.200000000
+  | lollipop far edge 1.847222222, path end non-edge -19.200000000
+7
+  max dK 2.581632653 -> lollipop L3; pair (0,3) edge=1 degs (2,1); python 2.581632653
+  min dK -34.027777778 -> path; pair (3,4) edge=0 degs (1,1); python -34.027777778
+  | lollipop far edge 2.581632653, path end non-edge -34.027777778
+8
+  max dK 3.505000000 -> other deg=[1, 2, 2, 2, 3, 3, 3, 4] m=10; pair (1,4) edge=1 degs (2,1); python 3.505000000
+  min dK -54.857142857 -> path; pair (3,4) edge=0 degs (1,1); python -54.857142857
+  | lollipop far edge 3.289062500, path end non-edge -54.857142857
+9
+  max dK 4.384297521 -> other deg=[1, 2, 2, 2, 2, 3, 3, 3, 4] m=11; pair (3,7) edge=1 degs (1,2); python 4.384297521
+  min dK -82.687500000 -> path; pair (4,5) edge=0 degs (1,1); python -82.687500000
+  | lollipop far edge 3.981481481, path end non-edge -82.687500000

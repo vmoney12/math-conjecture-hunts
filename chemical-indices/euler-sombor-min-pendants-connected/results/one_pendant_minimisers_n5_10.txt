@@ -1,0 +1,6 @@
+n=5 one-pendant graphs=5 at value=1 below=0 (expected n-4=1)
+n=6 one-pendant graphs=29 at value=2 below=0 (expected n-4=2)
+n=7 one-pendant graphs=224 at value=3 below=0 (expected n-4=3)
+n=8 one-pendant graphs=2666 at value=4 below=0 (expected n-4=4)
+n=9 one-pendant graphs=50779 at value=5 below=0 (expected n-4=5)
+n=10 one-pendant graphs=1653431 at value=6 below=0 (expected n-4=6)

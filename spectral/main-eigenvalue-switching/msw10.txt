@@ -1,0 +1,2 @@
+graphs=11716571 fails=0 maxtries=355 min_group_gap=4.573e-05 (I?qevHs}?) min_proj_of_found_s=1.000e-08 (I?qtfJLmw)
+tries histogram (log2 buckets): 5917497 4657884 1010932 121863 8172 216 4 3

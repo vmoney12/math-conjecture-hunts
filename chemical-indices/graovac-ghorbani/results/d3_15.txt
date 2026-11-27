@@ -1,0 +1,35 @@
+n 15 graphs 1016740
+m 14 all max 11.244244674528 cnt 1 : N??????_B?B?@o`G?`_
+m 14 all min 8.595161601159 cnt 1 : N???C@?g@_B?B?@_GO?
+m 15 all max 11.945154451812 cnt 1 : N??????o@_@__cOWG@_
+m 15 all min 7.423074889581 cnt 1 : N???CB?W@_B?B?@_?W?
+m 15 mindeg>=2 max 7.423074889581 cnt 1 : N???CB?W@_B?B?@_?W?
+m 15 mindeg>=2 min 7.423074889581 cnt 1 : N???CB?W@_B?B?@_?W?
+m 16 all max 12.467902030833 cnt 1 : N????A?OD?IAR?CoQ@?
+m 16 all min 7.708992893275 cnt 1 : N????B?gA_D?D?Ao?w?
+m 16 mindeg>=2 max 10.035802589169 cnt 1 : N???C@?K@OO_O_DO@S?
+m 16 mindeg>=2 min 7.708992893275 cnt 1 : N????B?gA_D?D?Ao?w?
+m 17 all max 13.138902253286 cnt 1 : N???C@?G?oOHPGGc[??
+m 17 all min 7.761231307178 cnt 1 : N???EA_S@OA_A_@_WG?
+m 17 mindeg>=2 max 11.462856145835 cnt 1 : N??CAA_G_oB?P?@OY??
+m 17 mindeg>=2 min 7.761231307178 cnt 1 : N???EA_S@OA_A_@_WG?
+m 18 all max 13.621023950306 cnt 1 : N??CA?_CCOGgWGKCQ@?
+m 18 all min 8.281239377052 cnt 1 : N??CA?_c?o@_X??wQA?
+m 18 mindeg>=2 max 12.601151632318 cnt 1 : N??CA?__a_@_b?KOCS?
+m 18 mindeg>=2 min 8.281239377052 cnt 1 : N??CA?_c?o@_X??wQA?
+m 19 all max 14.111316022613 cnt 1 : N??CA?___oA`SOgGKO?
+m 19 all min 8.581764772329 cnt 1 : N??CAA_K?o@_POOoCE?
+m 19 mindeg>=2 max 13.598281361667 cnt 1 : N?AA@?O`ACD?cGQOAo?
+m 19 mindeg>=2 min 8.581764772329 cnt 1 : N??CAA_K?o@_POOoCE?
+m 20 all max 14.409120457013 cnt 1 : N?AA@?O`AOSGJ?CIIO?
+m 20 all min 8.777093832740 cnt 4 : N???C@_SCQSGB_D_IA? N???C@_SCQSGB_D_GE? N??CA?_cAaKGB_BGOQ? N??CA?__eCB_EOHGCE?
+m 20 mindeg>=2 max 14.409120457013 cnt 1 : N?AA@?O`AOSGJ?CIIO?
+m 20 mindeg>=2 min 8.777093832740 cnt 4 : N???C@_SCQSGB_D_IA? N???C@_SCQSGB_D_GE? N??CA?_cAaKGB_BGOQ? N??CA?__eCB_EOHGCE?
+m 21 all max 14.840715021250 cnt 1 : N?AA@?OaCWHAGoCgM??
+m 21 all min 8.829332246643 cnt 2 : N??CA?oICKQOPOQOCE? N?AA@ACS?oP_GWGoIA?
+m 21 mindeg>=2 max 14.840715021250 cnt 1 : N?AA@?OaCWHAGoCgM??
+m 21 mindeg>=2 min 8.829332246643 cnt 2 : N??CA?oICKQOPOQOCE? N?AA@ACS?oP_GWGoIA?
+m 22 all max 14.537692435843 cnt 1 : N?AA@AOEBCKGEG@oPA?
+m 22 all min 9.896983028934 cnt 1 : N??CA?oJ@WPOc_POIG?
+m 22 mindeg>=2 max 14.537692435843 cnt 1 : N?AA@AOEBCKGEG@oPA?
+m 22 mindeg>=2 min 9.896983028934 cnt 1 : N??CA?oJ@WPOc_POIG?

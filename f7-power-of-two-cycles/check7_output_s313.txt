@@ -1,0 +1,5 @@
+n 1277666, phi automorphism ok, 4082 orbits, orientation ok
+cycles of length 30 through reps: 4408560
+cycles of length 32 through reps: 17242368
+violations 0, min slack 0
+PASS

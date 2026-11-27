@@ -1,0 +1,14 @@
+pool-HiGHS k=4 s=5 n=25: Optimal bound=8855.000 conj=8855 t=158s
+pool-HiGHS k=4 s=5 n=26: Time limit reached bound=9684.000 conj=8965 t=939s
+pool-HiGHS k=4 s=5 n=27: Optimal bound=10235.000 conj=10235 t=456s
+pool-HiGHS k=4 s=5 n=28: Optimal bound=11620.000 conj=11620 t=154s
+pool-HiGHS k=4 s=5 n=29: Optimal bound=13125.000 conj=13125 t=186s
+pool-HiGHS k=4 s=5 n=30: Optimal bound=14755.000 conj=14755 t=142s
+pool-HiGHS k=4 s=5 n=31: Optimal bound=16515.000 conj=16515 t=151s
+pool-HiGHS k=4 s=5 n=32: Optimal bound=18410.000 conj=18410 t=141s
+pool-HiGHS k=4 s=5 n=33: Optimal bound=20445.000 conj=20445 t=136s
+pool-HiGHS k=4 s=5 n=34: Optimal bound=22625.000 conj=22625 t=133s
+pool-HiGHS k=4 s=5 n=35: Optimal bound=24955.000 conj=24955 t=132s
+pool-HiGHS k=4 s=5 n=36: Optimal bound=27440.000 conj=27440 t=156s
+pool-HiGHS k=4 s=5 n=37: Optimal bound=30085.000 conj=30085 t=111s
+pool-HiGHS k=4 s=5 n=38: Optimal bound=32895.000 conj=32895 t=149s

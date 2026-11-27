@@ -1,0 +1,21 @@
+# eta(G) and graph6 for every unexceptional 2-connected graph with eta <= 2n, n = 10 and n = 11 (exhaustive)
+## n = 10
+20 I?BDA_g~w
+20 I?`D@`S~w
+20 I?`@dPS~w
+20 I?aJAak~w
+20 ICOcbQU~w
+20 ICQRCit~w
+20 ICQQThivw
+20 ICQQThi~w
+20 ICQSjQuvw
+20 ICQSjQu~w
+20 ICdcsvZnw
+20 ICdcsvZ~w
+20 IQil\^nnw
+20 IQil\^n~w
+## n = 11
+22 JCQQShilU~_
+22 JCQSjQUlm~_
+22 JCdcsuZu|~_
+22 JQil\]nz|~_

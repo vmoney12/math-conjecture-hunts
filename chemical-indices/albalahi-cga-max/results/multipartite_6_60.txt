@@ -1,0 +1,55 @@
+6 conj 7.56862697 best multipartite 7.56862697 (3, 2, 1) 
+7 conj 10.96964321 best multipartite 10.96964321 (4, 2, 1) 
+8 conj 14.58837741 best multipartite 14.58837741 (4, 2, 1, 1) 
+9 conj 18.80326378 best multipartite 18.80326378 (5, 2, 1, 1) 
+10 conj 23.02717587 best multipartite 23.02717587 (5, 2, 1, 1, 1) 
+11 conj 28.18154967 best multipartite 28.18154967 (6, 2, 1, 1, 1) 
+12 conj 33.04815205 best multipartite 33.67757133 (6, 3, 1, 1, 1) BEATS by 0.629419
+13 conj 39.17989799 best multipartite 39.96147067 (7, 3, 1, 1, 1) BEATS by 0.781573
+14 conj 44.71016701 best multipartite 46.5015444 (7, 3, 2, 1, 1) BEATS by 1.791377
+15 conj 51.83495501 best multipartite 53.71517637 (8, 3, 2, 1, 1) BEATS by 1.880221
+16 conj 58.04200888 best multipartite 61.22057779 (8, 3, 2, 1, 1, 1) BEATS by 3.178569
+17 conj 66.16748813 best multipartite 69.36566155 (9, 3, 2, 1, 1, 1) BEATS by 3.198173
+18 conj 73.0601628 best multipartite 78.07146455 (9, 4, 2, 1, 1, 1) BEATS by 5.011302
+19 conj 82.19047377 best multipartite 87.31804429 (10, 4, 2, 1, 1, 1) BEATS by 5.127571
+20 conj 89.77504913 best multipartite 96.7213027 (10, 4, 2, 1, 1, 1, 1) BEATS by 6.946254
+21 conj 99.91259589 best multipartite 106.89310444 (11, 4, 2, 1, 1, 1, 1) BEATS by 6.980509
+22 conj 108.19372118 best multipartite 117.23743865 (11, 5, 2, 1, 1, 1, 1) BEATS by 9.043717
+23 conj 119.33997066 best multipartite 128.54046109 (12, 5, 2, 1, 1, 1, 1) BEATS by 9.200490
+24 conj 128.32120029 best multipartite 139.86669901 (12, 5, 2, 1, 1, 1, 1, 1) BEATS by 11.545499
+25 conj 140.47708011 best multipartite 152.08635724 (13, 5, 2, 1, 1, 1, 1, 1) BEATS by 11.609277
+26 conj 150.16120296 best multipartite 164.40776189 (13, 5, 3, 2, 1, 1, 1) BEATS by 14.246559
+27 conj 163.3273146 best multipartite 177.59448195 (14, 5, 3, 2, 1, 1, 1) BEATS by 14.267167
+28 conj 173.71656623 best multipartite 191.16807532 (14, 5, 3, 2, 1, 1, 1, 1) BEATS by 17.451509
+29 conj 187.8933062 best multipartite 205.44088678 (15, 6, 3, 2, 1, 1, 1) BEATS by 17.547581
+30 conj 198.9895111 best multipartite 220.30551113 (15, 6, 3, 2, 1, 1, 1, 1) BEATS by 21.316000
+31 conj 214.17714295 best multipartite 235.51624213 (16, 6, 3, 2, 1, 1, 1, 1) BEATS by 21.339099
+32 conj 225.98181304 best multipartite 250.9460273 (16, 6, 3, 2, 1, 1, 1, 1, 1) BEATS by 24.964214
+33 conj 242.18051191 best multipartite 267.09195418 (17, 6, 3, 2, 1, 1, 1, 1, 1) BEATS by 24.911442
+34 conj 254.69491668 best multipartite 283.7867291 (17, 7, 3, 2, 1, 1, 1, 1, 1) BEATS by 29.091812
+35 conj 271.90479775 best multipartite 301.03843561 (18, 7, 3, 2, 1, 1, 1, 1, 1) BEATS by 29.133638
+36 conj 285.13001539 best multipartite 318.34933893 (18, 7, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 33.219324
+37 conj 303.35115245 best multipartite 336.53183822 (19, 7, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 33.180686
+38 conj 317.2881079 best multipartite 354.911727 (19, 8, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 37.623619
+39 conj 336.52054589 best multipartite 374.21494474 (20, 8, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 37.694399
+40 conj 351.17003974 best multipartite 393.66839616 (20, 8, 4, 2, 1, 1, 1, 1, 1, 1) BEATS by 42.498356
+41 conj 371.41380324 best multipartite 413.91704544 (21, 8, 4, 2, 1, 1, 1, 1, 1, 1) BEATS by 42.503242
+42 conj 386.77653389 best multipartite 434.23217494 (21, 8, 4, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 47.455641
+43 conj 408.03163309 best multipartite 455.41372664 (22, 8, 4, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 47.382094
+44 conj 424.1082142 best multipartite 476.98107959 (22, 9, 4, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 52.872865
+45 conj 446.37464902 best multipartite 499.27328699 (23, 9, 4, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 52.898638
+46 conj 463.1656232 best multipartite 521.83822138 (23, 9, 4, 2, 2, 1, 1, 1, 1, 1, 1) BEATS by 58.672598
+47 conj 486.44338633 best multipartite 545.0577348 (24, 9, 4, 2, 2, 1, 1, 1, 1, 1, 1) BEATS by 58.614348
+48 conj 503.94923617 best multipartite 568.38974309 (24, 9, 4, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 64.440507
+49 conj 528.23831516 best multipartite 592.62980899 (25, 10, 4, 2, 2, 1, 1, 1, 1, 1, 1) BEATS by 64.391494
+50 conj 546.45947213 best multipartite 617.25127796 (25, 10, 4, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 70.791806
+51 conj 571.759851 best multipartite 642.51926154 (26, 10, 4, 3, 2, 1, 1, 1, 1, 1, 1) BEATS by 70.759411
+52 conj 590.69670275 best multipartite 667.98485509 (26, 10, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 77.288152
+53 conj 617.00836307 best multipartite 694.18302852 (27, 10, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 77.174665
+54 conj 636.66125941 best multipartite 720.643291 (27, 10, 5, 3, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 83.982032
+55 conj 663.98418117 best multipartite 747.89318045 (28, 11, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 83.908999
+56 conj 684.35343906 best multipartite 775.67201307 (28, 11, 5, 3, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 91.318574
+57 conj 712.68760129 best multipartite 803.92912001 (29, 11, 5, 3, 2, 1, 1, 1, 1, 1, 1, 1) BEATS by 91.241519
+58 conj 733.77350899 best multipartite 832.35362875 (29, 11, 5, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1) BEATS by 98.580120
+59 conj 763.1188902 best multipartite 861.54325541 (30, 11, 5, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1) BEATS by 98.424365
+60 conj 784.9217108 best multipartite 891.11202996 (30, 12, 5, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1) BEATS by 106.190319

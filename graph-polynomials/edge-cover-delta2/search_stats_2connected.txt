@@ -1,0 +1,14 @@
+graphs=9743542 printed=77512
+checked 77512 realrooted 1
+graphs=3 printed=1
+checked 1 realrooted 0
+graphs=10 printed=3
+checked 3 realrooted 0
+graphs=56 printed=11
+checked 11 realrooted 0
+graphs=468 printed=31
+checked 31 realrooted 0
+graphs=7123 printed=661
+checked 661 realrooted 0
+graphs=194066 printed=2448
+checked 2448 realrooted 3

@@ -1,0 +1,15 @@
+C-graphs C(1^(2k-1),2) (Cor 4.3 family): largest eccentricity eigenvalue <= -1-sqrt2
+  k=  2 n=  5 max=-2.828427125  gap to -1-sqrt2=4.142e-01  gap*n^2=10.3553
+  k=  3 n=  7 max=-2.542660741  gap to -1-sqrt2=1.284e-01  gap*n^2=6.2939
+  k=  4 n=  9 max=-2.478853273  gap to -1-sqrt2=6.464e-02  gap*n^2=5.2358
+  k=  5 n= 11 max=-2.453503219  gap to -1-sqrt2=3.929e-02  gap*n^2=4.7540
+  k=  8 n= 17 max=-2.428673765  gap to -1-sqrt2=1.446e-02  gap*n^2=4.1790
+  k= 10 n= 21 max=-2.423324885  gap to -1-sqrt2=9.111e-03  gap*n^2=4.0181
+  k= 20 n= 41 max=-2.416434317  gap to -1-sqrt2=2.221e-03  gap*n^2=3.7331
+  k= 40 n= 81 max=-2.414763264  gap to -1-sqrt2=5.497e-04  gap*n^2=3.6066
+  k= 80 n=161 max=-2.414350397  gap to -1-sqrt2=1.368e-04  gap*n^2=3.5469
+  k=120 n=241 max=-2.414274297  gap to -1-sqrt2=6.073e-05  gap*n^2=3.5275
+8-vertex cograph (K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v K1))))) degrees [1, 2, 3, 3, 3, 3, 6, 7] ecc charpoly x**2*(x + 4)*(x**5 - 4*x**4 - 47*x**3 - 60*x**2 + 64*x + 64) eigs [-4.       -3.471085 -2.369976 -0.756945  0.        0.        1.079823
+  9.518183]
+8-vertex cograph (K1 v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1))) degrees [1, 2, 2, 2, 2, 2, 2, 7] ecc charpoly x**3*(x + 4)**2*(x**3 - 8*x**2 - 31*x - 16) eigs [-4.       -4.       -2.336594 -0.624705 -0.        0.        0.
+ 10.961299]

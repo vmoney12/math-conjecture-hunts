@@ -1,0 +1,12 @@
+n=2 closest adjacency eigenvalue below -1: -1000000000.000000000 at -
+n=3 closest adjacency eigenvalue below -1: -1.414213562 at (K1 v (K1 + K1))
+n=4 closest adjacency eigenvalue below -1: -1.481194304 at (K1 v (K1 + (K1 v K1)))
+n=5 closest adjacency eigenvalue below -1: -1.236067977 at (K1 v (K1 + K1) v (K1 + K1))
+n=6 closest adjacency eigenvalue below -1: -1.244636432 at (K1 v (K1 + K1) v (K1 + (K1 v K1)))
+n=7 closest adjacency eigenvalue below -1: -1.162277660 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1))
+n=8 closest adjacency eigenvalue below -1: -1.164812443 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + (K1 v K1)))
+n=9 closest adjacency eigenvalue below -1: -1.123105626 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1))
+n=10 closest adjacency eigenvalue below -1: -1.124164502 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + (K1 v K1)))
+n=11 closest adjacency eigenvalue below -1: -1.099019514 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1))
+n=12 closest adjacency eigenvalue below -1: -1.099556477 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + (K1 v K1)))
+n=13 closest adjacency eigenvalue below -1: -1.082762530 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1))

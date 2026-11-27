@@ -1,0 +1,6 @@
+n=20 signings=2097152 eig_computed=2 min_rho_among_unpruned=2.742288646613 rho_minus=2.742288646613 diff=6.661e-15 count_at_min=2 below_rho_minus=0 witness_code=-1
+n=22 signings=8388608 eig_computed=7 min_rho_among_unpruned=2.757080523469 rho_minus=2.757080523469 diff=3.109e-15 count_at_min=2 below_rho_minus=0 witness_code=-1
+n=24 signings=33554432 eig_computed=24 min_rho_among_unpruned=2.768375418932 rho_minus=2.768375418932 diff=3.553e-15 count_at_min=2 below_rho_minus=0 witness_code=-1
+n=26 signings=134217728 eig_computed=103 min_rho_among_unpruned=2.777192050644 rho_minus=2.777192050644 diff=1.288e-14 count_at_min=2 below_rho_minus=0 witness_code=-1
+n=28 signings=536870912 eig_computed=219 min_rho_among_unpruned=2.784204295695 rho_minus=2.784204295695 diff=1.066e-14 count_at_min=2 below_rho_minus=0 witness_code=-1
+n=30 signings=2147483648 eig_computed=553 min_rho_among_unpruned=2.789872061001 rho_minus=2.789872061001 diff=4.441e-15 count_at_min=2 below_rho_minus=0 witness_code=-1

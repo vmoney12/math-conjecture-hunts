@@ -1,0 +1,38 @@
+# extreme diameters, all trees with those diameters (gentreeg -Z)
+## out40_Z3-5.txt
+n=40 trees=2571839
+d=3 maxW=1882 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=4 maxW=2592 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=5 maxW=2926 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+## out40_Z31-39.txt
+n=40 trees=82247310
+d=31 maxW=9960 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=32 maxW=10096 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=33 maxW=10232 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=34 maxW=10337 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=35 maxW=10442 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=36 maxW=10514 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=37 maxW=10586 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=38 maxW=10623 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=39 maxW=10660 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+## out50_Z3-5.txt
+n=50 trees=31683379
+d=3 maxW=2977 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=4 maxW=4165 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=5 maxW=4699 maximisers=2 centre-median-disjoint=0 not-all-on-diametral-path=0
+## out50_Z45-49.txt
+n=50 trees=122127
+d=45 maxW=20547 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=46 maxW=20639 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=47 maxW=20731 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=48 maxW=20778 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=49 maxW=20825 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+## n=60 Z3:4 and Z56:59
+n=60 trees=831790
+d=3 maxW=4322 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=4 maxW=6112 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+n=60 trees=17023
+d=56 maxW=35764 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=57 maxW=35876 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=58 maxW=35933 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=59 maxW=35990 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0

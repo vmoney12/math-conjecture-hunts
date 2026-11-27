@@ -1,0 +1,18 @@
+first 40 match page: 1
+(m,r)=(2,-1): largest failure n <= 60000 is 2
+(m,r)=(1,-1): largest failure n <= 60000 is 12782
+(m,r)=(1,1): largest failure n <= 60000 is 15372
+(m,r)=(2,1): largest failure n <= 60000 is 488
+(m,r)=(3,-1): largest failure n <= 60000 is 5948
+(m,r)=(3,1): largest failure n <= 60000 is 2558
+(m,r)=(4,-1): largest failure n <= 60000 is 92
+(m,r)=(4,1): largest failure n <= 60000 is 822
+(m,r)=(5,-1): largest failure n <= 60000 is 21702
+(m,r)=(5,1): largest failure n <= 60000 is 6164
+(m,r)=(6,-1): largest failure n <= 60000 is 777
+(m,r)=(6,1): largest failure n <= 60000 is 952
+x<=y refinement: largest failure n in [3,60000]: 0
+
+real	0m1.410s
+user	0m1.389s
+sys	0m0.000s

@@ -1,0 +1,16 @@
+graphs 261080
+max dK 4.384297521
+  H?aJAak 3 7 1
+min dK -82.687500000
+  H?`D@`O 4 5 0
+max dlambda 1.000000000
+  H?AA@Bw 3 4 0 lam=1.000000 conn=1
+  H?AA@B{ 3 4 0 lam=1.000000 conn=1
+  H?AA@B} 3 4 0 lam=1.000000 conn=1
+  H?AA@B~ 3 4 0 lam=1.000000 conn=1
+  H?AADBW 3 4 0 lam=1.000000 conn=1
+  H?AAD@w 3 4 0 lam=1.000000 conn=1
+  H?AADBw 3 4 0 lam=1.000000 conn=1
+  H?AADB[ 3 4 0 lam=1.000000 conn=1
+  H?AAD@{ 3 4 0 lam=1.000000 conn=1
+  H?AADBY 3 4 0 lam=1.000000 conn=1

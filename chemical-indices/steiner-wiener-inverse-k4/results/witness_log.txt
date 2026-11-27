@@ -1,0 +1,14 @@
+80164 n = 22 brute force SW_4 = 80164 OK
+80165 n = 22 brute force SW_4 = 80165 OK
+99999 n = 24 brute force SW_4 = 99999 OK
+121800 n = 24 brute force SW_4 = 121800 OK
+250001 n = 28 brute force SW_4 = 250001 OK
+500000 n = 31 brute force SW_4 = 500000 OK
+777777 n = 34 brute force SW_4 = 777777 OK
+999999 n = 36 brute force SW_4 = 999999 OK
+221055 n = 28 brute force SW_4 = 221055 OK
+677017 n = 33 brute force SW_4 = 677017 OK
+968762 n = 35 brute force SW_4 = 968762 OK
+921399 n = 36 brute force SW_4 = 921399 OK
+881039 n = 36 brute force SW_4 = 881039 OK
+146336 n = 25 brute force SW_4 = 146336 OK

@@ -1,0 +1,16 @@
+graphs 11117
+max dK 3.505000000
+  GCQRDg 1 4 1
+min dK -54.857142857
+  G?`ad? 3 4 0
+max dlambda 1.000000000
+  G?`@eS 2 3 0 lam=1.000000 conn=1
+  G?`@e[ 2 3 0 lam=1.000000 conn=1
+  G?`CV_ 2 3 0 lam=1.000000 conn=1
+  G?`CVo 2 3 0 lam=1.000000 conn=1
+  G?`CVg 2 3 0 lam=1.000000 conn=1
+  G?`CVw 2 3 0 lam=1.000000 conn=1
+  G?`CVs 2 3 0 lam=1.000000 conn=1
+  G?`CV{ 2 3 0 lam=1.000000 conn=1
+  G?`DaW 2 3 0 lam=1.000000 conn=1
+  G?`DeW 2 3 0 lam=1.000000 conn=1

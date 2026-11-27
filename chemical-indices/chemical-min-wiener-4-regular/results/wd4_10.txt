@@ -1,0 +1,11 @@
+n 10 class clique[22] minW 78 count 13 I?bB`tw]?
+n 10 class spread[22] minW 73 count 4 I?`F`xw]?
+n 10 class spread[31] minW 77 count 87 I?B@~bo{?
+n 10 class clique[31] minW 78 count 5 I?B@|qwm?
+n 10 class spread[3333] minW 72 count 61 I?bBbqsq_
+n 10 class spread[332] minW 73 count 51 I?bBbqsw_
+n 10 class spread[33] minW 71 count 63 I?bF`xw{?
+n 10 class clique[33] minW 71 count 24 I?bF`xw]?
+n 10 class clique[] minW 70 count 24 I?bc~`w]?
+n 10 class clique[2] minW 72 count 14 I?bFbpsl?
+n 10 class clique[332] minW 81 count 2 I?bLb`p[_

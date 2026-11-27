@@ -1,0 +1,33 @@
+Exhaustive search, all connected graphs on 11 vertices (nauty geng -c 11, split res/mod 3), cGA in floating point (code/cga.c, top 8 per part)
+--- part 0/3
+total 365789355
+27.745923502614 J?B@~~}~~~_
+27.610934578455 J?`Ff~}~~~_
+27.468444485328 J??Fvj~~~~_
+27.448899502918 J?Bvvz~~~~_
+27.440903535802 J?AF~z~~~~_
+27.413512897134 J??Fvj~~v~_
+27.367296925662 J?BDn~}~~~_
+27.347895368695 J?AFvj~~~~_
+--- part 1/3
+total 306387888
+27.948663366501 J??Fvz}~~~_
+27.811629077613 J??Ff~}~~~_
+27.803923418694 J??Fvz~~~~_
+27.587444893123 J??FF~}~~~_
+27.525759462852 J?Bev~}~~~_
+27.510104598843 J?Bf~z~~~~_
+27.494365787462 J??Ffz}~~~_
+27.372427804153 J??Fv~}~~~_
+--- part 2/3
+total 334523322
+28.181549665641 J??F~z~~~~_
+28.043550341810 J??F~z{~~~_
+27.997365953026 J??F~z}~~~_
+27.794178964882 J?AFvz}~~~_
+27.737511454102 J?AFvz~~~~_
+27.711281828034 J?AFf~}~~~_
+27.699788434366 J?B@v~}~~~_
+27.614613318763 J?Bcv~}~~~_
+Total connected graphs: 1006700565 (OEIS A001349(11) = 1006700565)
+Maximum 28.181549665641 at J??F~z~~~~_ , isomorphic to K^-_5 joined with an edgeless graph on 6 vertices (checked with networkx); next best 28.043550341810, so the maximizer is unique.

@@ -1,0 +1,5 @@
+12 conj 33.048152048606910499 triangle 33.677571329935356320 diff 0.62941928132844582057 exact diff -48/5 - 6*sqrt(85)/11 - 8*sqrt(21)/11 + 18*sqrt(10)/11 + 6*sqrt(5)
+13 conj 39.179897994424315350 triangle 39.961470665006311356 diff 0.78157267058199600586 exact diff -14*sqrt(85)/11 - 7*sqrt(3)/2 - 2*sqrt(23)/3 + 3*sqrt(11)/2 + 84/5
+100 conj 2171.0311807347245392 triangle 2184.9962629062949188 diff 13.965082171570379668 exact diff 
+200 conj 8665.0275315940460665 triangle 8685.9565366764289071 diff 20.929005082382840573 exact diff 
+(run stopped after n = 200 to save time; every n from 12 to 200 passed its assertion, since the script asserts each n in order)

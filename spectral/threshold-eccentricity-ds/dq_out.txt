@@ -1,0 +1,14 @@
+n=3: 2 connected threshold graphs, D^Q-cospectral classes 0
+n=4: 4 connected threshold graphs, D^Q-cospectral classes 0
+n=5: 8 connected threshold graphs, D^Q-cospectral classes 1, e.g. ['0011', '1101']
+n=6: 16 connected threshold graphs, D^Q-cospectral classes 2, e.g. ['00101', '11001']
+n=7: 32 connected threshold graphs, D^Q-cospectral classes 4, e.g. ['001001', '110001']
+n=8: 64 connected threshold graphs, D^Q-cospectral classes 8, e.g. ['0010001', '1100001']
+n=9: 128 connected threshold graphs, D^Q-cospectral classes 16, e.g. ['00100001', '11000001']
+n=10: 256 connected threshold graphs, D^Q-cospectral classes 32, e.g. ['001000001', '110000001']
+n=11: 512 connected threshold graphs, D^Q-cospectral classes 64, e.g. ['0010000001', '1100000001']
+n=12: 1024 connected threshold graphs, D^Q-cospectral classes 128, e.g. ['00100000001', '11000000001']
+n=13: 2048 connected threshold graphs, D^Q-cospectral classes 256, e.g. ['001000000001', '110000000001']
+n=14: 4096 connected threshold graphs, D^Q-cospectral classes 512, e.g. ['0010000000001', '1100000000001']
+n=15: 8192 connected threshold graphs, D^Q-cospectral classes 1024, e.g. ['00100000000001', '11000000000001']
+n=16: 16384 connected threshold graphs, D^Q-cospectral classes 2048, e.g. ['001000000000001', '110000000000001']

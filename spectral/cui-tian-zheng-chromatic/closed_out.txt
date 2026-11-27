@@ -1,0 +1,4 @@
+closed form agrees (rel err 2.254392545528697e-15 ) except 143 cases
+all failures have s=0 and alpha>1-1/n: True
+in those cases matrix value equals n+d-2: True
+[(6, 3, 0, np.float64(0.8492), np.float64(6.094900000000001), np.float64(5.999999999999998)), (6, 3, 0, np.float64(0.8658), np.float64(6.194800000000001), np.float64(6.000000000000002)), (6, 3, 0, np.float64(0.8824), np.float64(6.294700000000001), np.float64(6.000000000000001))]

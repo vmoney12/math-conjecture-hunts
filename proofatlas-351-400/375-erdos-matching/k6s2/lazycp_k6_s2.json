@@ -1,0 +1,9 @@
+{"k": 6, "s": 2, "n": 19, "status": "OPTIMAL", "opt": 14756, "bound": 14756, "conj": 14756, "rounds": 13, "cuts": 590504, "time": 680.1, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 20, "status": "OPTIMAL", "opt": 20196, "bound": 20196, "conj": 20196, "rounds": 1, "cuts": 590504, "time": 34.0, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 21, "status": "OPTIMAL", "opt": 27132, "bound": 27132, "conj": 27132, "rounds": 1, "cuts": 590504, "time": 23.5, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 22, "status": "OPTIMAL", "opt": 35853, "bound": 35853, "conj": 35853, "rounds": 1, "cuts": 590504, "time": 20.8, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 23, "status": "OPTIMAL", "opt": 46683, "bound": 46683, "conj": 46683, "rounds": 1, "cuts": 590504, "time": 20.5, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 24, "status": "OPTIMAL", "opt": 59983, "bound": 59983, "conj": 59983, "rounds": 1, "cuts": 590504, "time": 18.2, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 25, "status": "OPTIMAL", "opt": 76153, "bound": 76153, "conj": 76153, "rounds": 1, "cuts": 590504, "time": 18.6, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 26, "status": "OPTIMAL", "opt": 95634, "bound": 95634, "conj": 95634, "rounds": 1, "cuts": 590504, "time": 19.0, "sizeG": 10556}
+{"k": 6, "s": 2, "n": 27, "status": "OPTIMAL", "opt": 118910, "bound": 118910, "conj": 118910, "rounds": 1, "cuts": 590504, "time": 18.5, "sizeG": 10556}

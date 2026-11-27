@@ -1,0 +1,22 @@
+na=151002 nb=213549 first A 1 3 5 B 0 2 3
+first30: 1 0 2 1 3 1 3 2 3 3 3 4 3 4 2 5 4 2 7 2 4 5 2 7 2 5 4 4 5 3
+ZERO n=2
+ONE n=4
+ONE n=6
+ONE n=51156
+ONE n=502078
+ONE n=889506
+ONE n=1648167
+progress to 134217728 ones=6 zeros=1
+ONE n=217073438
+progress to 268435456 ones=7 zeros=1
+progress to 402653184 ones=7 zeros=1
+progress to 536870912 ones=7 zeros=1
+progress to 671088640 ones=7 zeros=1
+progress to 805306368 ones=7 zeros=1
+progress to 939524096 ones=7 zeros=1
+DONE O T [1,1000000000] ones=7 zeros=1
+
+real	2m57.287s
+user	2m53.526s
+sys	0m2.221s

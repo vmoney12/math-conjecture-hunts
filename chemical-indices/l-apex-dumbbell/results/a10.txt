@@ -1,0 +1,7 @@
+n 10 l 0 maxW 165 count 1 : I?ABA_gc?
+n 10 l 1 maxW 157 count 1 : I?ABA_gd?
+n 10 l 2 maxW 149 count 1 : I?`@C`SI_
+n 10 l 3 maxW 135 count 1 : I?`CP`ce_
+n 10 l 4 maxW 121 count 2 : I?`CR?ogO ICOcaQqRO
+n 10 l 5 maxW 105 count 2 : I?`@CpSKo I?`CP`di_
+n 10 l 6 maxW 91 count 1 : ICOcaQcqW

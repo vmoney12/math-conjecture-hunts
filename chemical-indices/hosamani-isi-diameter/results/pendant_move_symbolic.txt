@@ -1,0 +1,11 @@
+d>=4 gain = (19*D**3 - 43*D**2 - 22*D + 80)/(20*D*(D + 1)*(D + 2))
+  numerator at D=E+4 has coefficients [19, 185, 546, 520]  (all >=0 and not all 0 => positive for every D>=4)
+  limit as D->oo: 19/20  values D=4..8: [13/60, 127/420, 313/840, 271/630, 43/90]
+d=3 gain = (D - 3)*(5*D**2 - 8)/(6*D*(D + 1)*(D + 2))
+  numerator at D=E+4 has coefficients [5, 45, 112, 72]  (all >=0 and not all 0 => positive for every D>=4)
+  limit as D->oo: 5/6  values D=4..8: [1/10, 13/70, 43/168, 79/252, 13/36]
+unicyclic d=3 gain = (D - 3)*(21*D**3 + 89*D**2 - 22*D - 120)/(20*D*(D + 1)*(D + 2)*(D + 3))
+  numerator at D=E+4 coefficients [21, 362, 2039, 4258, 2560] ; limit 21/20 ; D=4..8: [16/105, 11/40, 13/35, 1129/2520, 673/1320]
+unicyclic d>=4, n>=d+3 gain = (3*D - 4)*(7*D**2 - 3*D - 30)/(20*D*(D + 1)*(D + 2))
+  numerator at D=E+4 coefficients [21, 215, 634, 560] ; limit 21/20 ; D=4..8: [7/30, 143/420, 17/40, 1241/2520, 197/360]
+networkx/fractions cross-check: moved graph has larger ISI in all 1674 cases built

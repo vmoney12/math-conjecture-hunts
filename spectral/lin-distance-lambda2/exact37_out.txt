@@ -1,0 +1,4 @@
+n = 37 diameter 4 charpoly degree 37 time 0.1s
+factorization: (1, [(x, 4), (x + 2, 22), (x**2 + 18*x + 12, 2), (x**3 - 264*x - 200, 1), (x**4 - 80*x**3 - 1220*x**2 + 5000*x + 4464, 1)])
+number of eigenvalues >= n/2-2 = 33/2 : 2 (root exactly at n/2-2? False )
+numeric eigenvalues (numpy): [92.587798 16.614384  4.009565]

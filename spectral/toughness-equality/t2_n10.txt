@@ -1,0 +1,2 @@
+haemers: viol0=0 eq0=97 mismatch0=0
+graphs=11716570 viol1=0 viol2=0 viol3=0 eq1=97 eq2=97 char=97 mismatch1=0 mismatch2=0

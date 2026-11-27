@@ -1,0 +1,5 @@
+n 13 graphs 93569
+m 14 all max 12.886666008722 cnt 1 : L?????????W?~~
+m 14 all min 7.164728420068 cnt 1 : L???EA_S@OAoB_
+m 14 mindeg>=2 max 9.143409291474 cnt 1 : L??CAA_S?WDODO
+m 14 mindeg>=2 min 7.164728420068 cnt 1 : L???EA_S@OAoB_

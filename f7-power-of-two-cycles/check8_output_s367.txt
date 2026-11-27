@@ -1,0 +1,7 @@
+n 1029802, 2 generators are automorphisms preserving the orientation, 46 orbits
+cycles of length 29 through reps: 16008
+cycles of length 30 through reps: 33120
+cycles of length 31 through reps: 85560
+cycles of length 32 through reps: 141312
+violations 0, min slack 0
+PASS

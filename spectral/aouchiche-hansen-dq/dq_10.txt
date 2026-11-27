@@ -1,0 +1,46 @@
+n=10
+max_d1 71.5033482718 I?ABA_gc?
+max_d2 40.8237854864 I?ABA_gc?
+tree_min_d1 33.3693168769 I??????~w
+tree_min_d2 15.0000000000 I??????~w
+uni_min_d1 32.9664940314 I????A?~w
+uni_max_d1 67.3260378057 I?ABA_gd?
+uni_min_d2 15.0000000000 I????A?~w
+uni_max_d2 38.8226988571 I?ABA_gd?
+m=9 count=106 maxd1=71.5033482718 I?ABA_gc?
+m=10 count=657 maxd1=67.3260378057 I?ABA_gd?
+m=11 count=2678 maxd1=64.5786286598 I?`CR?oe?
+m=12 count=8548 maxd1=61.4458716675 I?`CR?oe_
+m=13 count=22950 maxd1=59.3396603416 I?`D@`STG
+m=14 count=53863 maxd1=57.0763597185 I?aJAaKj?
+m=15 count=112618 maxd1=54.5915886912 I?aJAaKjG
+m=16 count=211866 maxd1=52.8693774680 I?aJAakjG
+m=17 count=361342 maxd1=51.0662970683 I?`adQhiW
+m=18 count=561106 maxd1=49.1597778338 ICQRCiTlO
+m=19 count=795630 maxd1=47.1148651084 ICQRCiTlW
+m=20 count=1032754 maxd1=45.6545678189 ICQRCitlW
+m=21 count=1229228 maxd1=44.1479099246 ICQRDitlW
+m=22 count=1343120 maxd1=42.5844893850 ICQbRTjYw
+m=23 count=1348674 maxd1=40.9496298015 ICdcsuZuo
+m=24 count=1245369 maxd1=39.2214758856 ICdcsuZuw
+m=25 count=1057896 maxd1=37.9579327827 ICdcsvZuw
+m=26 count=827086 maxd1=36.6674059955 ICdcuvZuw
+m=27 count=595418 maxd1=35.3443452995 ICdeuvZuw
+m=28 count=394820 maxd1=33.9812240542 ICZUmnVtw
+m=29 count=241428 maxd1=32.5674214518 IQil\]nzo
+m=30 count=136370 maxd1=31.0871422470 IQil\]nzw
+m=31 count=71293 maxd1=30.0014536499 IQil\^nzw
+m=32 count=34652 maxd1=28.9058837108 IQil^^nzw
+m=33 count=15767 maxd1=27.7984256039 IQin^^nzw
+m=34 count=6757 maxd1=26.6764290747 IQjn^^nzw
+m=35 count=2768 maxd1=25.5362930592 IQzn^^nzw
+m=36 count=1102 maxd1=24.3729463796 ITm||}~~o
+m=37 count=428 maxd1=23.1789083458 ITm||}~~w
+m=38 count=165 maxd1=22.3851648071 ITm||~~~w
+m=39 count=66 maxd1=21.6234753830 ITm|~~~~w
+m=40 count=26 maxd1=20.8989794856 ITm~~~~~w
+m=41 count=11 maxd1=20.2169905660 ITn~~~~~w
+m=42 count=5 maxd1=19.5825756950 IF~~~~~~w IT~~~~~~w
+m=43 count=2 maxd1=19.0000000000 IV~~~~~~w
+m=44 count=1 maxd1=18.4721359550 I^~~~~~~w
+m=45 count=1 maxd1=18.0000000000 I~~~~~~~w

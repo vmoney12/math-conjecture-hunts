@@ -1,0 +1,31 @@
+n 13 graphs 69322
+m 12 all max 9.737453063659 cnt 1 : L????B?K?WOW_E
+m 12 all min 7.718010995918 cnt 1 : L??CAA_K?o@_P?
+m 13 all max 10.433375919569 cnt 1 : L???C@_E?KOK_E
+m 13 all min 6.851601597031 cnt 1 : L??CE@_K?o@_@_
+m 13 mindeg>=2 max 6.851601597031 cnt 1 : L??CE@_K?o@_@_
+m 13 mindeg>=2 min 6.851601597031 cnt 1 : L??CE@_K?o@_@_
+m 14 all max 10.954058036062 cnt 1 : L???CB?K@OaocG
+m 14 all min 7.164728420068 cnt 1 : L???EA_S@OAoB_
+m 14 mindeg>=2 max 9.143409291474 cnt 1 : L??CAA_S?WDODO
+m 14 mindeg>=2 min 7.164728420068 cnt 1 : L???EA_S@OAoB_
+m 15 all max 11.620471888074 cnt 1 : L??CA?oBCDWGQC
+m 15 all min 7.225848263971 cnt 1 : L??ED@OI?g@_o_
+m 15 mindeg>=2 max 10.472664795081 cnt 1 : L?AA@AODAODOgO
+m 15 mindeg>=2 min 7.225848263971 cnt 1 : L??ED@OI?g@_o_
+m 16 all max 12.118849014596 cnt 1 : L?AA@ACEACsGX?
+m 16 all min 7.792795624942 cnt 1 : L??CB@OBCSE_o_
+m 16 mindeg>=2 max 11.351395474893 cnt 1 : L?AA@?WECgKOoO
+m 16 mindeg>=2 min 7.792795624942 cnt 1 : L??CB@OBCSE_o_
+m 17 all max 12.507431859045 cnt 1 : L?AA@?WcIKCgw?
+m 17 all min 8.112456958525 cnt 1 : L?AAD?oEASGogO
+m 17 mindeg>=2 max 12.341669444849 cnt 1 : L?AACGoI?pWOX?
+m 17 mindeg>=2 min 8.112456958525 cnt 1 : L?AAD?oEASGogO
+m 18 all max 12.985393154915 cnt 1 : L?`@?aGXBCQGF?
+m 18 all min 8.310500739311 cnt 2 : L??CB@`U?wOog_ L?AACH_h?qBOOg
+m 18 mindeg>=2 max 12.985393154915 cnt 1 : L?`@?aGXBCQGF?
+m 18 mindeg>=2 min 8.310500739311 cnt 2 : L??CB@`U?wOog_ L?AACH_h?qBOOg
+m 19 all max 13.059870379068 cnt 1 : L?`@?bGp@WAWK_
+m 19 all min 8.371620583213 cnt 1 : L?`@CPOe@ECoSG
+m 19 mindeg>=2 max 13.059870379068 cnt 1 : L?`@?bGp@WAWK_
+m 19 mindeg>=2 min 8.371620583213 cnt 1 : L?`@CPOe@ECoSG

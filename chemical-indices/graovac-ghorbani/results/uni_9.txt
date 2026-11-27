@@ -1,0 +1,5 @@
+n 9 graphs 240
+m 9 all max 7.956909323426 cnt 1 : H???FaN
+m 9 all min 5.511351921262 cnt 1 : H?bB@_W
+m 9 mindeg>=2 max 5.511351921262 cnt 1 : H?bB@_W
+m 9 mindeg>=2 min 5.511351921262 cnt 1 : H?bB@_W

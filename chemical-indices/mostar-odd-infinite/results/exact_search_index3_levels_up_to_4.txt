@@ -1,0 +1,113 @@
+== base: 1
+== base: K2
+== base: 2K1
+== base: K3
+== base: 3K1
+== base: K4
+== base: C4
+== base: 2K2
+== base: 4K1
+== base: K5
+== base: C5
+== base: 5K1
+== base: 1 1 K2
+== base: 1 1 K3
+phase 0 states 140 found True
+ A: 1^ K2 2K1 2K1 K2 1 K2 R3.2 1 1
+ B: 2K1 2K1 K2 1 K2 2K1 2K1 K2 1v R3.2
+ start phase 0 len 10
+== base: 1 1 K4
+== base: 1 1 K5
+== base: 1 K2 K2
+== base: 1 K2 K3
+== base: 1 K2 K4
+== base: 1 K2 K5
+== base: 1 K3 K3
+phase 0 states 243 found True
+ A: 1v R3.2 K2 1 K2 2K1 2K1 K2 1 R3.2
+ B: 2K1 1 K2^ 2K1 2K1 K2 1 K2 2K1 R3.2
+ start phase 0 len 10
+== base: 1 K3 K4
+== base: 1 K3 K5
+== base: 1 K4 K4
+== base: 1 K4 K5
+== base: 1 K5 K5
+== base: K2 K2 K3
+phase 0 states 229 found True
+ A: 1 1v R3.2 K2 1 K2 2K1 2K1 K2 K2
+ B: 2K1 2K1 1 K2^ 2K1 2K1 K2 1 K2 R3.2
+ start phase 0 len 10
+== base: K2 K2 K4
+== base: K2 K2 K5
+== base: K2 K3 K3
+== base: K2 K3 K4
+== base: K2 K3 K5
+== base: K2 K4 K4
+== base: K2 K4 K5
+== base: K2 K5 K5
+== base: 2K1 2K1 C4
+== base: 2K1 C4 C4
+== base: K3 K3 K4
+== base: K3 K3 K5
+== base: K3 K4 K4
+== base: K3 K4 K5
+== base: K3 K5 K5
+== base: 3K1 3K1 2K2
+== base: 3K1 3K1 C5
+== base: 3K1 2K2 2K2
+== base: 3K1 2K2 C5
+== base: 3K1 C5 C5
+== base: K4 K4 K5
+== base: K4 K5 K5
+== base: 2K2 2K2 C5
+== base: 2K2 C5 C5
+== base: 1 K2 2K1 2K1 K2
+phase 0 states 336 found True
+ A: 1v R3.2 1 1 R3.2 1 1 R3.2 K2 1
+ B: 2K1 1 1 R3.2 1 1 R3.2 1 K2^ 2K1
+ start phase 0 len 10
+== base: 1 K3 3K1 3K1 K3
+== base: 1 K4 4K1 4K1 K4
+== base: 1 K5 5K1 5K1 K5
+== base: K2 K2 K3 2K1 K3
+== base: K2 K2 3K1 4K1 3K1
+== base: K2 2K1 3K1 3K1 2K1
+== base: K2 K3 C4 3K1 K4
+== base: K2 K3 2K2 4K1 C4
+== base: K2 K3 4K1 5K1 2K2
+== base: K2 K4 2K2 2K2 K4
+== base: K2 K4 C5 4K1 K5
+== base: K2 C4 5K1 5K1 C4
+== base: 2K1 K3 K3 2K1 K4
+== base: 2K1 K3 3K1 4K1 2K2
+== base: 2K1 K4 3K1 2K2 C4
+== base: 2K1 K4 C4 3K1 K5
+== base: 2K1 K4 4K1 5K1 C5
+== base: 2K1 C4 4K1 4K1 C4
+== base: 2K1 K5 2K2 2K2 K5
+== base: K3 K3 3K1 C5 3K1
+== base: K3 K3 C4 2K2 C4
+== base: K3 K3 K5 3K1 K5
+phase 0 states 721 found True
+ A: 2K1 R4.1 R4.1 1 1^ R4.2 R4.1 2K1 K2 R4.3 R4.2 R3.0 R4.2 R4.3 R3.2 R3.2
+ B: R3.0 R4.3 1 2K1v R4.0 R3.0 K2 2K1 R4.1 R3.0 R4.3 R3.2 R3.2 R4.3 R4.2 R3.0
+ start phase 0 len 16
+== base: K3 K3 C5 5K1 C5
+== base: K3 3K1 5K1 5K1 3K1
+== base: K3 K4 C4 C4 K4
+phase 0 states 441 found True
+ A: R3.2 2K1 R4.1 R4.1 1 1^ R4.2 R4.1 2K1 K2 R4.3 R4.2
+ B: R3.0 R3.0 R4.3 1 2K1v R4.0 R3.0 K2 2K1 R4.1 R3.0 R4.3
+ start phase 0 len 12
+== base: K3 K4 2K2 C5 C4
+== base: K3 K5 C5 C5 K5
+== base: 3K1 C4 3K1 2K2 2K2
+== base: 3K1 C4 2K2 4K1 C5
+== base: 3K1 2K2 4K1 4K1 2K2
+== base: 3K1 K5 3K1 C5 C5
+== base: 3K1 C5 5K1 5K1 C5
+== base: K4 K4 K5 C4 K5
+== base: K4 C4 C5 C5 C4
+== base: C4 C4 2K2 C5 2K2
+== base: 2K2 2K2 C5 4K1 C5
+== base: 2K2 4K1 5K1 5K1 4K1

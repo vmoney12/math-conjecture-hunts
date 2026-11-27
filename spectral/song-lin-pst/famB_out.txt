@@ -1,0 +1,13 @@
+base charpoly x*(x**2 - 3)
+H^3-3H = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+U(tau) = Matrix([[0, 0, -I], [-I, 0, 0], [0, -1, 0]])
+U(2tau)= Matrix([[0, I, 0], [0, 0, -1], [I, 0, 0]])
+|U(s)_{1,0}|^2 = (2*cos(sqrt(3)*s + pi/3) - 1)**2/9
+j=1 (36 vertices) x=0: H[u,v]=1+0j, |U(tau)[v,u]|=1.000000000000000, |U(tau)[u,v]|=0.000, |U(2tau)[u,v]|=0.999999999999999; grid max u->v 0.999996 first near t/tau=0.001; v->u first near t/tau=0.001
+j=1 (36 vertices) x=11: H[u,v]=1+0j, |U(tau)[v,u]|=0.999999999999999, |U(tau)[u,v]|=0.000, |U(2tau)[u,v]|=0.999999999999999; grid max u->v 0.999998 first near t/tau=0.001; v->u first near t/tau=0.001
+  distinct eigenvalues [-6.92820323 -5.19615242 -3.46410162 -1.73205081 -0.          1.73205081
+  3.46410162  5.19615242  6.92820323]
+j=2 (72 vertices) x=0: H[u,v]=1+0j, |U(tau)[v,u]|=1.000000000000000, |U(tau)[u,v]|=0.000, |U(2tau)[u,v]|=1.000000000000000; grid max u->v 0.999994 first near t/tau=0.001; v->u first near t/tau=0.001
+j=2 (72 vertices) x=23: H[u,v]=1+0j, |U(tau)[v,u]|=1.000000000000000, |U(tau)[u,v]|=0.000, |U(2tau)[u,v]|=1.000000000000003; grid max u->v 0.999997 first near t/tau=0.001; v->u first near t/tau=0.001
+  distinct eigenvalues [-12.12435565 -10.39230485  -8.66025404  -1.73205081   0.
+   1.73205081   8.66025404  10.39230485  12.12435565]

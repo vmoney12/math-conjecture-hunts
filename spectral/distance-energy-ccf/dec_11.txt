@@ -1,0 +1,16 @@
+n=11 complements read 17395341, connected 17393531
+conj5 minslack=0.1951219512 (complement JCOcaOccaQ?)
+conj6 minslack=-0.0000000000 (complement J??????????)
+  e=11 conj5 minslack 0.577518
+  e=12 conj5 minslack 0.522041
+  e=13 conj5 minslack 0.681234
+  e=14 conj5 minslack 0.499042
+  e=15 conj5 minslack 0.195122
+  e=16 conj5 minslack 0.563407
+  e=17 conj5 minslack 0.686969
+  e=18 conj5 minslack 0.591955
+  e=19 conj5 minslack 0.744232
+
+real	2m22.528s
+user	2m21.467s
+sys	0m0.448s

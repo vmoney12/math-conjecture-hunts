@@ -1,0 +1,13 @@
+Example 1: m=4, n=5, G* outdegrees [2, 3, 2, 1], v1 candidates [1], star of 1 leaves at w=0
+  alpha=1/10: rho(G) in [2.006654465734205, 2.006654465734205]  rho(G''_v1=1) in [1.993129161113772, 1.993129161113772]  mp gap 0.0135253046204  violation(exact)=True violation(mp)=True
+  alpha=1/5: rho(G) in [2.068564754805898, 2.068564754805898]  rho(G''_v1=1) in [2.047998523779182, 2.047998523779182]  mp gap 0.0205662310267  violation(exact)=True violation(mp)=True
+  alpha=1/4: rho(G) in [2.101790971930117, 2.101790971930117]  rho(G''_v1=1) in [2.081707948885108, 2.081707948885108]  mp gap 0.020083023045  violation(exact)=True violation(mp)=True
+Example 1, proved range: m=4, n=5, G* outdegrees [2, 3, 2, 1], v1 candidates [1], star of 1 leaves at w=0
+  alpha=3/4: rho(G) in [2.580452653239234, 2.580452653239234]  rho(G''_v1=1) in [3.053313541120814, 3.053313541120814]  mp gap -0.472860887882  violation(exact)=False violation(mp)=False
+  alpha=9/10: rho(G) in [2.812845479991422, 2.812845479991422]  rho(G''_v1=1) in [3.606078686162338, 3.606078686162338]  mp gap -0.793233206171  violation(exact)=False violation(mp)=False
+Example 2: m=5, n=9, G* outdegrees [2, 2, 1, 2, 3], v1 candidates [4], star of 4 leaves at w=3
+  alpha=6/25: rho(G) in [2.402435293026804, 2.402435293026804]  rho(G''_v1=4) in [2.215171577202835, 2.215171577202835]  mp gap 0.187263715824  violation(exact)=True violation(mp)=True
+  alpha=3/10: rho(G) in [2.563049275436316, 2.563049275436316]  rho(G''_v1=4) in [2.401829127374812, 2.401829127374812]  mp gap 0.161220148062  violation(exact)=True violation(mp)=True
+Example 3: m=7, n=10, G* outdegrees [4, 4, 5, 1, 4, 2, 3], v1 candidates [2], star of 3 leaves at w=0
+  alpha=2/5: rho(G) in [3.756370598437773, 3.756370598437773]  rho(G''_v1=2) in [3.570076559220711, 3.570076559220711]  mp gap 0.186294039217  violation(exact)=True violation(mp)=True
+ALL CONFIRMED

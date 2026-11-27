@@ -1,0 +1,9 @@
+DATA a(1..100) mismatches: 0
+zeros:
+a(n)=1 not on the list: 3013 12052 48208 192832 771328
+N=1000000 zeros=0 ones=158 extra=5 listed-but-not-1=0
+
+real	8m17.447s
+user	8m41.699s
+sys	0m0.076s
+Fri Nov 27 02:43:49 UTC 2026

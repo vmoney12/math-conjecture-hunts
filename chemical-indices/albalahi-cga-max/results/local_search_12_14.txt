@@ -1,0 +1,5 @@
+Simulated annealing over connected graphs (code/ls.py, edge flips), 8 restarts x 120000 steps each, floating point.
+12 conj 33.048152049 search best 33.67757133 diff 0.629419281 degrees [11, 11, 11, 9, 9, 9, 6, 6, 6, 6, 6, 6] KveR{f~^[d~~
+13 conj 39.179897994 search best 39.961470665 diff 0.781572671 degrees [12, 12, 12, 10, 10, 10, 6, 6, 6, 6, 6, 6, 6] LreR^}R~{eqY~~
+14 conj 44.710167012 search best 46.5015444 diff 1.791377389 degrees [13, 13, 12, 12, 11, 11, 11, 7, 7, 7, 7, 7, 7, 7] M|idF}`~~|n~gV~l_
+The best graph found equals the best complete multipartite graph in each case (results/multipartite_6_60.txt).

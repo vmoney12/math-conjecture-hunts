@@ -1,0 +1,33 @@
+n=  7 k= 3 reciprocal Randic sqrt(xy)     tree=sqrt(2) + sqrt(6) + 2*sqrt(3) + 4  claimed bound=3*sqrt(2) + 3*sqrt(6)  bound - tree = -4 - 2*sqrt(3) + 2*sqrt(2) + 2*sqrt(6) = 0.263304995174792
+n=  7 k= 3 first hyper-Zagreb (x+y)^2     tree=98  claimed bound=102  bound - tree = 4 = 4.00000000000000
+n=  7 k= 3 first Gourava x+y+xy           tree=46  claimed bound=48  bound - tree = 2 = 2.00000000000000
+n= 10 k= 3 reciprocal Randic sqrt(xy)     tree=sqrt(2) + sqrt(6) + 2*sqrt(3) + 10  claimed bound=3*sqrt(2) + 6 + 3*sqrt(6)  bound - tree = -4 - 2*sqrt(3) + 2*sqrt(2) + 2*sqrt(6) = 0.263304995174792
+n= 10 k= 3 first hyper-Zagreb (x+y)^2     tree=146  claimed bound=150  bound - tree = 4 = 4.00000000000000
+n= 10 k= 3 first Gourava x+y+xy           tree=70  claimed bound=72  bound - tree = 2 = 2.00000000000000
+n= 10 k= 4 reciprocal Randic sqrt(xy)     tree=2*sqrt(6) + 6 + 4*sqrt(3)  claimed bound=-2 + 4*sqrt(2) + 6*sqrt(6)  bound - tree = -8 - 4*sqrt(3) + 4*sqrt(2) + 4*sqrt(6) = 0.526609990349583
+n= 10 k= 4 first hyper-Zagreb (x+y)^2     tree=162  claimed bound=170  bound - tree = 8 = 8.00000000000000
+n= 10 k= 4 first Gourava x+y+xy           tree=74  claimed bound=78  bound - tree = 4 = 4.00000000000000
+n= 13 k= 5 reciprocal Randic sqrt(xy)     tree=6 + 5*sqrt(3) + 4*sqrt(6)  claimed bound=-4 + 5*sqrt(2) + 9*sqrt(6)  bound - tree = -10 - 5*sqrt(3) + 5*sqrt(2) + 5*sqrt(6) = 0.658262487936979
+n= 13 k= 5 first hyper-Zagreb (x+y)^2     tree=228  claimed bound=238  bound - tree = 10 = 10.0000000000000
+n= 13 k= 5 first Gourava x+y+xy           tree=103  claimed bound=108  bound - tree = 5 = 5.00000000000000
+n= 16 k= 6 reciprocal Randic sqrt(xy)     tree=6 + 6*sqrt(3) + 6*sqrt(6)  claimed bound=-6 + 6*sqrt(2) + 12*sqrt(6)  bound - tree = -12 - 6*sqrt(3) + 6*sqrt(2) + 6*sqrt(6) = 0.789914985524375
+n= 16 k= 6 first hyper-Zagreb (x+y)^2     tree=294  claimed bound=306  bound - tree = 12 = 12.0000000000000
+n= 16 k= 6 first Gourava x+y+xy           tree=132  claimed bound=138  bound - tree = 6 = 6.00000000000000
+n= 20 k= 5 reciprocal Randic sqrt(xy)     tree=5*sqrt(3) + 4*sqrt(6) + 20  claimed bound=5*sqrt(2) + 10 + 9*sqrt(6)  bound - tree = -10 - 5*sqrt(3) + 5*sqrt(2) + 5*sqrt(6) = 0.658262487936979
+n= 20 k= 5 first hyper-Zagreb (x+y)^2     tree=340  claimed bound=350  bound - tree = 10 = 10.0000000000000
+n= 20 k= 5 first Gourava x+y+xy           tree=159  claimed bound=164  bound - tree = 5 = 5.00000000000000
+n= 28 k=10 reciprocal Randic sqrt(xy)     tree=6 + 10*sqrt(3) + 14*sqrt(6)  claimed bound=-14 + 10*sqrt(2) + 24*sqrt(6)  bound - tree = -20 - 10*sqrt(3) + 10*sqrt(2) + 10*sqrt(6) = 1.31652497587396
+n= 28 k=10 first hyper-Zagreb (x+y)^2     tree=558  claimed bound=578  bound - tree = 20 = 20.0000000000000
+n= 28 k=10 first Gourava x+y+xy           tree=248  claimed bound=258  bound - tree = 10 = 10.0000000000000
+n= 58 k=20 reciprocal Randic sqrt(xy)     tree=6 + 20*sqrt(3) + 34*sqrt(6)  claimed bound=-34 + 20*sqrt(2) + 54*sqrt(6)  bound - tree = -40 - 20*sqrt(3) + 20*sqrt(2) + 20*sqrt(6) = 2.63304995174792
+n= 58 k=20 first hyper-Zagreb (x+y)^2     tree=1218  claimed bound=1258  bound - tree = 40 = 40.0000000000000
+n= 58 k=20 first Gourava x+y+xy           tree=538  claimed bound=558  bound - tree = 20 = 20.0000000000000
+n=100 k=20 reciprocal Randic sqrt(xy)     tree=20*sqrt(3) + 34*sqrt(6) + 90  claimed bound=20*sqrt(2) + 50 + 54*sqrt(6)  bound - tree = -40 - 20*sqrt(3) + 20*sqrt(2) + 20*sqrt(6) = 2.63304995174792
+n=100 k=20 first hyper-Zagreb (x+y)^2     tree=1890  claimed bound=1930  bound - tree = 40 = 40.0000000000000
+n=100 k=20 first Gourava x+y+xy           tree=874  claimed bound=894  bound - tree = 20 = 20.0000000000000
+n=118 k=40 reciprocal Randic sqrt(xy)     tree=6 + 40*sqrt(3) + 74*sqrt(6)  claimed bound=-74 + 40*sqrt(2) + 114*sqrt(6)  bound - tree = -80 - 40*sqrt(3) + 40*sqrt(2) + 40*sqrt(6) = 5.26609990349583
+n=118 k=40 first hyper-Zagreb (x+y)^2     tree=2538  claimed bound=2618  bound - tree = 80 = 80.0000000000000
+n=118 k=40 first Gourava x+y+xy           tree=1118  claimed bound=1158  bound - tree = 40 = 40.0000000000000
+n=300 k=60 reciprocal Randic sqrt(xy)     tree=60*sqrt(3) + 250 + 114*sqrt(6)  claimed bound=60*sqrt(2) + 130 + 174*sqrt(6)  bound - tree = -120 - 60*sqrt(3) + 60*sqrt(2) + 60*sqrt(6) = 7.89914985524375
+n=300 k=60 first hyper-Zagreb (x+y)^2     tree=5810  claimed bound=5930  bound - tree = 120 = 120.000000000000
+n=300 k=60 first Gourava x+y+xy           tree=2674  claimed bound=2734  bound - tree = 60 = 60.0000000000000

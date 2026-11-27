@@ -1,0 +1,1 @@
+graphs 169918771 stems tested 19987583 violations 0 equalities 12 (in open case 0, outside the stated equality case 0) closest open-case gap -0.166667 at J??CE?oBC@_

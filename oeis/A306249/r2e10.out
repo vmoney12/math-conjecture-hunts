@@ -1,0 +1,10 @@
+a(0..39): 1 1 1 2 2 2 3 2 2 2 3 2 1 2 3 4 2 3 3 3 4 2 2 1 4 3 1 1 5 4 3 3 3 4 4 3 1 3 3 5
+conj1: |{x(2x-1)+y(3y-1)} <= N| = 4256528959
+conj1: DONE n=0..20000000000 fails=0 fallback=65536 max_shift_index=116 (shift 13398)
+conj2: |{x(x-1)+y(2y-1)} <= N| = 5400913877
+conj2: DONE n=0..20000000000 fails=0 fallback=65536 max_shift_index=75 (shift 315)
+
+real	11m4.268s
+user	13m11.735s
+sys	0m3.700s
+Fri Nov 27 01:19:23 UTC 2026

@@ -1,0 +1,30 @@
+t=3 s=2 k=2 n= 9 Dilworth=2  mult of eigenvalue 0 = 2  attains bound: True
+t=3 s=2 k=3 n=11 Dilworth=3  mult of eigenvalue 0 = 3  attains bound: True
+t=3 s=2 k=4 n=13 Dilworth=4  mult of eigenvalue 0 = 4  attains bound: True
+t=3 s=2 k=5 n=15 Dilworth=5  mult of eigenvalue 0 = 5  attains bound: True
+t=3 s=2 k=6 n=17 Dilworth=6  mult of eigenvalue 0 = 6  attains bound: True
+t=3 s=2 k=8 n=21 Dilworth=8  mult of eigenvalue 0 = 8  attains bound: True
+t=4 s=1 k=2 n= 9 Dilworth=2  mult of eigenvalue 0 = 2  attains bound: True
+t=4 s=1 k=3 n=11 Dilworth=3  mult of eigenvalue 0 = 3  attains bound: True
+t=4 s=1 k=4 n=13 Dilworth=4  mult of eigenvalue 0 = 4  attains bound: True
+t=4 s=1 k=5 n=15 Dilworth=5  mult of eigenvalue 0 = 5  attains bound: True
+t=4 s=1 k=6 n=17 Dilworth=6  mult of eigenvalue 0 = 6  attains bound: True
+t=4 s=1 k=8 n=21 Dilworth=8  mult of eigenvalue 0 = 8  attains bound: True
+t=2 s=1 k=2 n= 7 Dilworth=2  mult of eigenvalue 0 = 1  attains bound: False
+t=2 s=1 k=3 n= 9 Dilworth=3  mult of eigenvalue 0 = 2  attains bound: False
+t=2 s=1 k=4 n=11 Dilworth=4  mult of eigenvalue 0 = 3  attains bound: False
+t=2 s=1 k=5 n=13 Dilworth=5  mult of eigenvalue 0 = 4  attains bound: False
+t=2 s=1 k=6 n=15 Dilworth=6  mult of eigenvalue 0 = 5  attains bound: False
+t=2 s=1 k=8 n=19 Dilworth=8  mult of eigenvalue 0 = 7  attains bound: False
+t=5 s=1 k=2 n=10 Dilworth=2  mult of eigenvalue 0 = 1  attains bound: False
+t=5 s=1 k=3 n=12 Dilworth=3  mult of eigenvalue 0 = 2  attains bound: False
+t=5 s=1 k=4 n=14 Dilworth=4  mult of eigenvalue 0 = 3  attains bound: False
+t=5 s=1 k=5 n=16 Dilworth=5  mult of eigenvalue 0 = 4  attains bound: False
+t=5 s=1 k=6 n=18 Dilworth=6  mult of eigenvalue 0 = 5  attains bound: False
+t=5 s=1 k=8 n=22 Dilworth=8  mult of eigenvalue 0 = 7  attains bound: False
+t=3 s=1 k=2 n= 8 Dilworth=2  mult of eigenvalue 0 = 1  attains bound: False
+t=3 s=1 k=3 n=10 Dilworth=3  mult of eigenvalue 0 = 2  attains bound: False
+t=3 s=1 k=4 n=12 Dilworth=4  mult of eigenvalue 0 = 3  attains bound: False
+t=3 s=1 k=5 n=14 Dilworth=5  mult of eigenvalue 0 = 4  attains bound: False
+t=3 s=1 k=6 n=16 Dilworth=6  mult of eigenvalue 0 = 5  attains bound: False
+t=3 s=1 k=8 n=20 Dilworth=8  mult of eigenvalue 0 = 7  attains bound: False

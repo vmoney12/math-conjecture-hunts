@@ -1,0 +1,38 @@
+1. G_m, standard (min) definition: charpoly = x^m (x+4)^(m-1) c_m(x)
+  m=1: x*(x**3 - 11*x - 8)   matches=True
+  m=2: x**2*(x + 4)*(x**3 - 4*x**2 - 21*x - 12)   matches=True
+  m=3: x**3*(x + 4)**2*(x**3 - 8*x**2 - 31*x - 16)   matches=True
+  m=4: x**4*(x + 4)**3*(x**3 - 12*x**2 - 41*x - 20)   matches=True
+  m=5: x**5*(x + 4)**4*(x**3 - 16*x**2 - 51*x - 24)   matches=True
+  m=6: x**6*(x + 4)**5*(x**3 - 20*x**2 - 61*x - 28)   matches=True
+  m=7: x**7*(x + 4)**6*(x**3 - 24*x**2 - 71*x - 32)   matches=True
+  root in (-2-2/m,-2-1/m) for m=3..500, exceptions: []
+  m=1: root below -2 = -2.8648851541  inside (-1-sqrt2,-2): False
+  m=2: root below -2 = -2.4929253391  inside (-1-sqrt2,-2): False
+  m=3: root below -2 = -2.3365942687  inside (-1-sqrt2,-2): True
+  m=4: root below -2 = -2.2538703000  inside (-1-sqrt2,-2): True
+  m=10: root below -2 = -2.1012444347  inside (-1-sqrt2,-2): True
+  m=100: root below -2 = -2.0100162492  inside (-1-sqrt2,-2): True
+2. K_t v (K1 + pK2), survey (max) definition: charpoly = (x-t+1)(x+1)^(t-1) x^p (x+4)^(p-1) (x^2-(4p-4)x-8p)
+  t=1 p=1: matches=True
+  t=1 p=2: matches=True
+  t=1 p=3: matches=True
+  t=1 p=4: matches=True
+  t=1 p=5: matches=True
+  t=2 p=1: matches=True
+  t=2 p=2: matches=True
+  t=2 p=3: matches=True
+  t=2 p=4: matches=True
+  t=2 p=5: matches=True
+  t=3 p=1: matches=True
+  t=3 p=2: matches=True
+  t=3 p=3: matches=True
+  t=3 p=4: matches=True
+  t=3 p=5: matches=True
+  p=1: 2(p-1)-2sqrt(p^2+1) = -2.8284271247  inside: False
+  p=2: 2(p-1)-2sqrt(p^2+1) = -2.4721359550  inside: False
+  p=3: 2(p-1)-2sqrt(p^2+1) = -2.3245553203  inside: True
+  p=4: 2(p-1)-2sqrt(p^2+1) = -2.2462112512  inside: True
+  p=10: 2(p-1)-2sqrt(p^2+1) = -2.0997512422  inside: True
+  p=100: 2(p-1)-2sqrt(p^2+1) = -2.0099997500  inside: True
+  p=1000: 2(p-1)-2sqrt(p^2+1) = -2.0009999998  inside: True

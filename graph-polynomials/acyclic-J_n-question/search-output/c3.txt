@@ -1,0 +1,9 @@
+graphs 2 distinct A 2
+smallest real roots:
+ -1.0000065781 | 1 3 3 1 | BW
+largest moduli:
+ 1.0000065781 | 1 3 3 1 | BW
+ 0.5773502692 | 1 3 3 | Bw
+largest real parts:
+ -0.5000000000 | 1 3 3 | Bw
+ -0.9999967110 | 1 3 3 1 | BW

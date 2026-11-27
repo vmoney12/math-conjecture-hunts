@@ -1,0 +1,8 @@
+n 6 class spread[3333] minW 20 count 3 EFzo
+n 6 class spread[332] minW 20 count 3 EFzW
+n 6 class spread[22] minW 21 count 1 ETzg
+n 6 class spread[31] minW 21 count 1 ETno
+n 6 class spread[33] minW 19 count 1 E]zo
+n 6 class clique[2] minW 19 count 1 E]zg
+n 6 class clique[33] minW 19 count 1 E]yw
+n 6 class clique[] minW 18 count 1 E]~o

@@ -1,0 +1,9 @@
+graphs 112
+max dK 1.847222222
+  ECZO 2 4 1
+min dK -19.200000000
+  ECZ? 2 3 0
+max dlambda 1.000000000
+  ECYW 1 2 0 lam=1.000000 conn=1
+  ECfo 1 2 0 lam=1.000000 conn=1
+  ECfw 1 2 0 lam=1.000000 conn=1

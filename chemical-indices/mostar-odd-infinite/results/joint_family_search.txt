@@ -1,0 +1,157 @@
+# Joint gadget MILPs for Mostar index 3 and 5 (status 2 = proved infeasible, 1 = time limit, 0 = found). Nov 26 2026.
+## One gadget of g levels + block of P levels repeated a times (jointmilp.py, jointbatch.sh)
+### target 3
+g 5 P 1 A [11, 12, 13] target 3 status 2
+g 5 P 1 A [11, 13, 15] target 3 status 2
+g 6 P 1 A [10, 11, 12] target 3 status 2
+g 6 P 1 A [10, 12, 14] target 3 status 2
+g 7 P 1 A [9, 10, 11] target 3 status 2
+g 7 P 1 A [9, 11, 13] target 3 status 2
+g 8 P 1 A [8, 9, 10] target 3 status 2
+g 8 P 1 A [8, 10, 12] target 3 status 2
+g 9 P 1 A [7, 8, 9] target 3 status 2
+g 9 P 1 A [7, 9, 11] target 3 status 2
+g 5 P 2 A [6, 7, 8] target 3 status 2
+g 5 P 2 A [6, 8, 10] target 3 status 2
+g 6 P 2 A [5, 6, 7] target 3 status 2
+g 6 P 2 A [5, 7, 9] target 3 status 2
+g 7 P 2 A [5, 6, 7] target 3 status 2
+g 7 P 2 A [5, 7, 9] target 3 status 2
+g 8 P 2 A [4, 5, 6] target 3 status 2
+g 8 P 2 A [4, 6, 8] target 3 status 2
+g 9 P 2 A [4, 5, 6] target 3 status 2
+g 9 P 2 A [4, 6, 8] target 3 status 2
+g 5 P 3 A [4, 5, 6] target 3 status 2
+g 5 P 3 A [4, 6, 8] target 3 status 2
+g 6 P 3 A [4, 5, 6] target 3 status 2
+g 6 P 3 A [4, 6, 8] target 3 status 2
+g 7 P 3 A [3, 4, 5] target 3 status 2
+g 7 P 3 A [3, 5, 7] target 3 status 2
+g 8 P 3 A [3, 4, 5] target 3 status 2
+g 8 P 3 A [3, 5, 7] target 3 status 2
+g 9 P 3 A [3, 4, 5] target 3 status 2
+g 9 P 3 A [3, 5, 7] target 3 status 2
+batch done
+### target 5
+g 5 P 1 A [11, 12, 13] target 5 status 2
+g 5 P 1 A [11, 13, 15] target 5 status 2
+g 6 P 1 A [10, 11, 12] target 5 status 2
+g 6 P 1 A [10, 12, 14] target 5 status 2
+g 7 P 1 A [9, 10, 11] target 5 status 2
+g 7 P 1 A [9, 11, 13] target 5 status 2
+g 8 P 1 A [8, 9, 10] target 5 status 2
+g 8 P 1 A [8, 10, 12] target 5 status 2
+g 9 P 1 A [7, 8, 9] target 5 status 2
+g 9 P 1 A [7, 9, 11] target 5 status 2
+g 5 P 2 A [6, 7, 8] target 5 status 2
+g 5 P 2 A [6, 8, 10] target 5 status 2
+g 6 P 2 A [5, 6, 7] target 5 status 2
+g 6 P 2 A [5, 7, 9] target 5 status 2
+g 7 P 2 A [5, 6, 7] target 5 status 2
+g 7 P 2 A [5, 7, 9] target 5 status 2
+g 8 P 2 A [4, 5, 6] target 5 status 2
+g 8 P 2 A [4, 6, 8] target 5 status 2
+g 9 P 2 A [4, 5, 6] target 5 status 2
+g 9 P 2 A [4, 6, 8] target 5 status 2
+g 5 P 3 A [4, 5, 6] target 5 status 2
+g 5 P 3 A [4, 6, 8] target 5 status 2
+g 6 P 3 A [4, 5, 6] target 5 status 2
+g 6 P 3 A [4, 6, 8] target 5 status 2
+g 7 P 3 A [3, 4, 5] target 5 status 2
+g 7 P 3 A [3, 5, 7] target 5 status 2
+g 8 P 3 A [3, 4, 5] target 5 status 2
+g 8 P 3 A [3, 5, 7] target 5 status 2
+g 9 P 3 A [3, 4, 5] target 5 status 2
+g 9 P 3 A [3, 5, 7] target 5 status 2
+batch done
+## Two gadgets, same block on both arcs (joint2.py, joint2batch.sh; stopped early, superseded by joint3)
+### target 3
+g 3 P 1 A [5, 6, 7] target 3 status 2
+g 4 P 1 A [5, 6, 7] target 3 status 2
+g 4 P 1 A [5, 6, 7] target 3 status 2
+g 5 P 1 A [5, 6, 7] target 3 status 2
+g 6 P 1 A [5, 6, 7] target 3 status 2
+g 5 P 1 A [5, 6, 7] target 3 status 2
+g 6 P 1 A [5, 6, 7] target 3 status 2
+g 7 P 1 A [5, 6, 7] target 3 status 2
+g 8 P 1 A [5, 6, 7] target 3 status 2
+g 6 P 1 A [5, 6, 7] target 3 status 2
+g 7 P 1 A [5, 6, 7] target 3 status 2
+g 8 P 1 A [5, 6, 7] target 3 status 2
+g 9 P 1 A [5, 6, 7] target 3 status 2
+g 10 P 1 A [5, 6, 7] target 3 status 1
+g 3 P 2 A [3, 4, 5] target 3 status 2
+g 4 P 2 A [3, 4, 5] target 3 status 2
+g 4 P 2 A [3, 4, 5] target 3 status 2
+g 5 P 2 A [3, 4, 5] target 3 status 2
+g 6 P 2 A [3, 4, 5] target 3 status 2
+g 5 P 2 A [3, 4, 5] target 3 status 2
+g 6 P 2 A [3, 4, 5] target 3 status 2
+g 7 P 2 A [3, 4, 5] target 3 status 2
+g 8 P 2 A [3, 4, 5] target 3 status 1
+g 6 P 2 A [3, 4, 5] target 3 status 2
+g 7 P 2 A [3, 4, 5] target 3 status 2
+g 8 P 2 A [3, 4, 5] target 3 status 1
+### target 5
+g 3 P 1 A [5, 6, 7] target 5 status 2
+g 4 P 1 A [5, 6, 7] target 5 status 2
+g 4 P 1 A [5, 6, 7] target 5 status 2
+g 5 P 1 A [5, 6, 7] target 5 status 2
+g 6 P 1 A [5, 6, 7] target 5 status 2
+g 5 P 1 A [5, 6, 7] target 5 status 2
+g 6 P 1 A [5, 6, 7] target 5 status 2
+g 7 P 1 A [5, 6, 7] target 5 status 2
+g 8 P 1 A [5, 6, 7] target 5 status 1
+g 6 P 1 A [5, 6, 7] target 5 status 2
+g 7 P 1 A [5, 6, 7] target 5 status 2
+g 8 P 1 A [5, 6, 7] target 5 status 2
+g 9 P 1 A [5, 6, 7] target 5 status 2
+g 10 P 1 A [5, 6, 7] target 5 status 1
+g 3 P 2 A [3, 4, 5] target 5 status 2
+g 4 P 2 A [3, 4, 5] target 5 status 2
+g 4 P 2 A [3, 4, 5] target 5 status 2
+g 5 P 2 A [3, 4, 5] target 5 status 2
+g 6 P 2 A [3, 4, 5] target 5 status 1
+g 5 P 2 A [3, 4, 5] target 5 status 2
+g 6 P 2 A [3, 4, 5] target 5 status 1
+g 7 P 2 A [3, 4, 5] target 5 status 2
+## Two gadgets, different blocks X and Y on the two arcs (joint3.py, joint3batch.sh; running at 7:46 AM ET)
+### target 3
+gA 1 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 1 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 1 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 1 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 2 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 2 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 2 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 2 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 2 gB 2 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 2 gB 2 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 2 gB 2 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 2 gB 2 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 3 gB 1 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 3 gB 1 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 3 gB 1 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 3 gB 1 P 2 d 1 A [3, 4, 5] target 3 status 2
+gA 3 gB 2 P 1 d 0 A [5, 6, 7] target 3 status 2
+gA 3 gB 2 P 1 d 1 A [5, 6, 7] target 3 status 2
+gA 3 gB 2 P 2 d 0 A [3, 4, 5] target 3 status 2
+gA 3 gB 2 P 2 d 1 A [3, 4, 5] target 3 status 2
+### target 5
+gA 1 gB 1 P 1 d 0 A [5, 6, 7] target 5 status 2
+gA 1 gB 1 P 1 d 1 A [5, 6, 7] target 5 status 2
+gA 1 gB 1 P 2 d 0 A [3, 4, 5] target 5 status 2
+gA 1 gB 1 P 2 d 1 A [3, 4, 5] target 5 status 2
+gA 2 gB 1 P 1 d 0 A [5, 6, 7] target 5 status 2
+gA 2 gB 1 P 1 d 1 A [5, 6, 7] target 5 status 2
+gA 2 gB 1 P 2 d 0 A [3, 4, 5] target 5 status 2
+gA 2 gB 1 P 2 d 1 A [3, 4, 5] target 5 status 2
+gA 2 gB 2 P 1 d 0 A [5, 6, 7] target 5 status 2
+gA 2 gB 2 P 1 d 1 A [5, 6, 7] target 5 status 2
+gA 2 gB 2 P 2 d 0 A [3, 4, 5] target 5 status 2
+gA 2 gB 2 P 2 d 1 A [3, 4, 5] target 5 status 2
+gA 3 gB 1 P 1 d 0 A [5, 6, 7] target 5 status 2
+gA 3 gB 1 P 1 d 1 A [5, 6, 7] target 5 status 2
+gA 3 gB 1 P 2 d 0 A [3, 4, 5] target 5 status 1
+gA 3 gB 1 P 2 d 1 A [3, 4, 5] target 5 status 2
+gA 3 gB 2 P 1 d 0 A [5, 6, 7] target 5 status 2

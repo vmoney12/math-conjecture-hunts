@@ -1,0 +1,20 @@
+n=7 maxED=33.2507646031 FCQb?
+conj3 minslack=0.0000000000 F~~~w
+conj5 minslack=-2.5833332848 FCZUg
+conj6 minslack=0.0000000000 F~~~w
+m=6 count=11 maxED=33.2507646031 FCQb?
+m=7 count=33 maxED=30.1130772733 FCQbO
+m=8 count=67 maxED=27.8841763623 FCde_
+m=9 count=107 maxED=25.4556167010 FCdeo
+m=10 count=132 maxED=23.8247125951 FCZUg
+m=11 count=138 maxED=22.0916973742 FQinO
+m=12 count=126 maxED=20.2379094426 FQinW
+m=13 count=95 maxED=19.0830876329 FQjnW
+m=14 count=64 maxED=18.2065510128 FFzfo
+m=15 count=40 maxED=17.5440037453 FFzfw
+m=16 count=21 maxED=16.3823004936 FFzvw
+m=17 count=10 maxED=15.3160849903 FFz~w
+m=18 count=5 maxED=14.1712381193 F]z~w
+m=19 count=2 maxED=13.2955271216 FV~~w
+m=20 count=1 maxED=12.6332495807 F^~~w
+m=21 count=1 maxED=12.0000000000 F~~~w

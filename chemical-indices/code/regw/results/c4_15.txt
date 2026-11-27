@@ -1,0 +1,5 @@
+diam 2 count 1 minW 180 NQKOOPAOPHqK`c@o[?G maxW 180 NQKOOPAOPHqK`c@o[?G
+diam 3 count 722252 minW 183 NYKOOOAOPHqK`c@oWCG maxW 219 NI`qGQPaL_`O?P?PcOW
+diam 4 count 82726 minW 195 NOKoKCPQe_KC_KOB`w? maxW 255 N^}??KF@y??O?B?B_@w
+diam 5 count 493 minW 224 Nb?GOKKgA`?ZgK{?@w? maxW 276 NN{??KD?z?O@_B@`_u?
+diam 6 count 19 minW 266 NMk??KE?^?OP@d]??m? maxW 296 N^{??KF@w??@@B?bw@_

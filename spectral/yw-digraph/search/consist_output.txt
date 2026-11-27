@@ -1,0 +1,4 @@
+strong digraphs 5136 violating (alpha,t,w) triples 201010 distinct G* with a violation 1410
+max alpha/threshold over violations 0.9333333333333335
+
+[exited with code 0]

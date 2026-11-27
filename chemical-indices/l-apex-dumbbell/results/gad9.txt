@@ -1,0 +1,8 @@
+apex 0 mincost 0 (clique 0) pairs 2 e.g. H?`D@`O root 4
+apex 1 mincost 1 (clique 1) pairs 1 e.g. H?`D@`S root 4
+apex 2 mincost 3 (clique 3) pairs 1 e.g. H?aJAak root 3
+apex 3 mincost 6 (clique 6) pairs 1 e.g. HCQRCit root 4
+apex 4 mincost 10 (clique 10) pairs 1 e.g. HCdcsvZ root 2
+apex 5 mincost 15 (clique 15) pairs 1 e.g. HQil\^n root 3
+apex 6 mincost 21 (clique 21) pairs 1 e.g. HTm||~~ root 1
+apex 7 mincost 28 (clique 28) pairs 9 e.g. H~~~~~~ root 0

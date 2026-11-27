@@ -1,0 +1,47 @@
+n=12 phi=8 Thm3 G1* k=4 r=0: predicted min 2.0000000000, search min 2.0000000000 (ties 1)  -> MATCH
+n=12 phi=9 Thm3 G2* k=3 r=1: predicted min 2.1520119852, search min 2.1520119852 (ties 1)  -> MATCH
+n=12 phi=10 Thm2(ii): predicted min 2.3429230828, search min 2.3170168467 (ties 1)  -> THEOREM GRAPH BEATEN
+n=12 phi=11 Thm2(i) any split: predicted min 2.9268738227, search min 2.9268738227 (ties 1)  -> MATCH
+n=13 phi=8 Thm3 G1* k=5 r=4: formula gives no valid graph of this order and phi (malformed here); search min 2.0000000000
+n=13 phi=9 Thm3 G2* k=4 r=0: predicted min 2.0684326456, search min 2.0684326456 (ties 1)  -> MATCH
+n=13 phi=10 Thm3 G1* k=3 r=2: predicted min 2.1700864866, search min 2.1700864866 (ties 1)  -> MATCH
+n=13 phi=11 Thm2(ii): predicted min 2.3982351994, search min 2.3982351994 (ties 1)  -> MATCH
+n=13 phi=12 Thm2(i) any split: predicted min 2.9459952022, search min 2.9459952022 (ties 1)  -> MATCH
+n=14 phi=9 Thm3 G2* k=5 r=4: formula gives no valid graph of this order and phi (malformed here); search min 2.0000000000
+n=14 phi=10 Thm3 G1* k=4 r=1: predicted min 2.1010029896, search min 2.1010029896 (ties 2)  -> MATCH
+n=14 phi=11 Thm3 G2* k=3 r=2: predicted min 2.2014309446, search min 2.2014309446 (ties 1)  -> MATCH
+n=14 phi=12 Thm2(ii): predicted min 2.4142135624, search min 2.4142135624 (ties 1)  -> MATCH
+n=14 phi=13 Thm2(i) any split: predicted min 3.0891166204, search min 3.0891166204 (ties 1)  -> MATCH
+n=15 phi=10 Thm3 G1* k=5 r=0: predicted min 2.0000000000, search min 2.0000000000 (ties 1)  -> MATCH
+n=15 phi=11 Thm3 G2* k=4 r=1: predicted min 2.1215775270, search min 2.1215775270 (ties 1)  -> MATCH
+n=15 phi=12 Thm3 G1* k=3 r=0: predicted min 2.2143197434, search min 2.2143197434 (ties 1)  -> MATCH
+n=15 phi=13 Thm2(ii): predicted min 2.5141369293, search min 2.4943699964 (ties 1)  -> THEOREM GRAPH BEATEN
+n=15 phi=14 Thm2(i) any split: predicted min 3.1054826165, search min 3.1054826165 (ties 1)  -> MATCH
+n=16 phi=10 Thm3 G1* k=6 r=5: formula gives no valid graph of this order and phi (malformed here); search min 2.0000000000
+n=16 phi=11 Thm3 G2* k=5 r=0: predicted min 2.0634032059, search min 2.0634032059 (ties 1)  -> MATCH
+n=16 phi=12 Thm3 G1* k=4 r=2: predicted min 2.1357792051, search min 2.1357792051 (ties 1)  -> MATCH
+n=16 phi=13 Thm3 G2* k=3 r=0: predicted min 2.2949861606, search min 2.2749936451 (ties 1)  -> THEOREM GRAPH BEATEN
+n=16 phi=14 Thm2(ii): predicted min 2.5364669581, search min 2.5117870178 (ties 1)  -> THEOREM GRAPH BEATEN
+n=16 phi=15 Thm2(i) any split: predicted min 3.2436920635, search min 3.2436920635 (ties 1)  -> MATCH
+n=17 phi=11 Thm3 G2* k=6 r=5: formula gives no valid graph of this order and phi (malformed here); search min 2.0000000000
+n=17 phi=12 Thm3 G1* k=5 r=1: predicted min 2.0966853077, search min 2.0892644258 (ties 1)  -> THEOREM GRAPH BEATEN
+n=17 phi=13 Thm3 G2* k=4 r=2: predicted min 2.1700864866, search min 2.1700864866 (ties 1)  -> MATCH
+n=17 phi=14 Thm3 G1* k=3 r=1: predicted min 2.3211773026, search min 2.2919389153 (ties 1)  -> THEOREM GRAPH BEATEN
+n=17 phi=15 Thm2(ii): predicted min 2.5887375531, search min 2.5887375531 (ties 1)  -> MATCH
+n=17 phi=16 Thm2(i) any split: predicted min 3.2578970130, search min 3.2578970130 (ties 1)  -> MATCH
+n=18 phi=12 Thm3 G1* k=6 r=0: predicted min 2.0000000000, search min 2.0000000000 (ties 1)  -> MATCH
+n=18 phi=13 Thm3 G2* k=5 r=1: predicted min 2.1103987665, search min 2.1103987665 (ties 1)  -> MATCH
+n=18 phi=14 Thm3 G1* k=4 r=3: predicted min 2.1853404439, search min 2.1853404439 (ties 1)  -> MATCH
+n=18 phi=15 Thm3 G2* k=3 r=1: predicted min 2.3601002113, search min 2.3410551231 (ties 1)  -> THEOREM GRAPH BEATEN
+n=18 phi=16 Thm2(ii): predicted min 2.6016791319, search min 2.6016791319 (ties 1)  -> MATCH
+n=18 phi=17 Thm2(i) any split: predicted min 3.3915721108, search min 3.3915721108 (ties 1)  -> MATCH
+n=19 phi=12 Thm3 G1* k=7 r=6: formula gives no valid graph of this order and phi (malformed here); search min 2.0000000000
+n=19 phi=13 Thm3 G2* k=6 r=0: predicted min 2.0608201289, search min 2.0608201289 (ties 1)  -> MATCH
+n=19 phi=14 Thm3 G1* k=5 r=2: predicted min 2.1232223610, search min 2.1232223610 (ties 1)  -> MATCH
+n=19 phi=15 Thm3 G2* k=4 r=3: predicted min 2.2050475186, search min 2.2050475186 (ties 1)  -> MATCH
+n=19 phi=16 Thm3 G1* k=3 r=2: predicted min 2.3743979743, search min 2.3593992046 (ties 1) [degree-capped search] -> THEOREM GRAPH BEATEN
+n=20 phi=13 Thm3 G2* k=7 r=6: formula gives no valid graph of this order and phi (malformed here); search min 2.0000000000
+n=20 phi=14 Thm3 G1* k=6 r=1: predicted min 2.0948477790, search min 2.0785159495 (ties 1)  -> THEOREM GRAPH BEATEN
+n=20 phi=15 Thm3 G2* k=5 r=2: predicted min 2.1470697232, search min 2.1470697232 (ties 1)  -> MATCH
+n=20 phi=16 Thm3 G1* k=4 r=0: predicted min 2.2143197434, search min 2.2143197434 (ties 1)  -> MATCH
+n=20 phi=17 Thm3 G2* k=3 r=2: predicted min 2.4040252708, search min 2.4040252708 (ties 1) [degree-capped search] -> MATCH

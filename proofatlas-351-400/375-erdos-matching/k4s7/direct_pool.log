@@ -1,0 +1,3 @@
+direct-pool k=4 s=7 n=33: OPTIMAL obj=31465 bound=31465 conj=31465 vars=40920 t=28.1s
+direct-pool k=4 s=7 n=34: OPTIMAL obj=31465 bound=31465 conj=31465 vars=46376 t=210.1s
+direct-pool k=4 s=7 n=52: OPTIMAL obj=121730 bound=121730 conj=121730 vars=270725 t=88.3s

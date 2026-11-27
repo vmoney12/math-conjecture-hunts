@@ -1,0 +1,14 @@
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+C34 all-graphs n=4 ex=3
+C34 all-graphs n=5 ex=5
+C34 all-graphs n=6 ex=6
+C34 all-graphs n=7 ex=8
+C34 all-graphs n=8 ex=10
+C34 all-graphs n=9 ex=11
+C34 all-graphs n=10 ex=13
+C34 all-graphs n=11 ex=15

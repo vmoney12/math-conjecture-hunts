@@ -1,0 +1,40 @@
+p= 2 n= 13 eig closest below -2 = -2.063347009878  (2+lam)*p^2=0.25339  cubic root=-2.063347009878  sign f(-2-1/p^2)=-1 sign f(-2)=1 cograph=True
+p= 3 n= 19 eig closest below -2 = -2.033095710599  (2+lam)*p^2=0.29786  cubic root=-2.033095710599  sign f(-2-1/p^2)=-1 sign f(-2)=1 cograph=True
+p= 4 n= 25 eig closest below -2 = -2.020544539552  (2+lam)*p^2=0.32871  cubic root=-2.020544539552  sign f(-2-1/p^2)=-1 sign f(-2)=1 cograph=True
+p= 5 n= 31 eig closest below -2 = -2.014055281984  (2+lam)*p^2=0.35138  cubic root=-2.014055281984  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p= 6 n= 37 eig closest below -2 = -2.010242956455  (2+lam)*p^2=0.36875  cubic root=-2.010242956455  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p= 7 n= 43 eig closest below -2 = -2.007805597145  (2+lam)*p^2=0.38247  cubic root=-2.007805597145  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p= 8 n= 49 eig closest below -2 = -2.006150005351  (2+lam)*p^2=0.39360  cubic root=-2.006150005351  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p= 9 n= 55 eig closest below -2 = -2.004972848153  (2+lam)*p^2=0.40280  cubic root=-2.004972848153  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=10 n= 61 eig closest below -2 = -2.004105357193  (2+lam)*p^2=0.41054  cubic root=-2.004105357193  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=11 n= 67 eig closest below -2 = -2.003447353773  (2+lam)*p^2=0.41713  cubic root=-2.003447353773  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=12 n= 73 eig closest below -2 = -2.002936237202  (2+lam)*p^2=0.42282  cubic root=-2.002936237202  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=13 n= 79 eig closest below -2 = -2.002531215719  (2+lam)*p^2=0.42778  cubic root=-2.002531215719  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=14 n= 85 eig closest below -2 = -2.002204766172  (2+lam)*p^2=0.43213  cubic root=-2.002204766172  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=15 n= 91 eig closest below -2 = -2.001937762545  (2+lam)*p^2=0.43600  cubic root=-2.001937762545  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=16 n= 97 eig closest below -2 = -2.001716573791  (2+lam)*p^2=0.43944  cubic root=-2.001716573791  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=17 n=103 eig closest below -2 = -2.001531269684  (2+lam)*p^2=0.44254  cubic root=-2.001531269684  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=18 n=109 eig closest below -2 = -2.001374475662  (2+lam)*p^2=0.44533  cubic root=-2.001374475662  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=19 n=115 eig closest below -2 = -2.001240621269  (2+lam)*p^2=0.44786  cubic root=-2.001240621269  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=20 n=121 eig closest below -2 = -2.001125434668  (2+lam)*p^2=0.45017  cubic root=-2.001125434668  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=21 n=127 eig closest below -2 = -2.001025595176  (2+lam)*p^2=0.45229  cubic root=-2.001025595176  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=22 n=133 eig closest below -2 = -2.000938489729  (2+lam)*p^2=0.45423  cubic root=-2.000938489729  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=23 n=139 eig closest below -2 = -2.000862039177  (2+lam)*p^2=0.45602  cubic root=-2.000862039177  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=24 n=145 eig closest below -2 = -2.000794572411  (2+lam)*p^2=0.45767  cubic root=-2.000794572411  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=25 n=151 eig closest below -2 = -2.000734733827  (2+lam)*p^2=0.45921  cubic root=-2.000734733827  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=26 n=157 eig closest below -2 = -2.000681414394  (2+lam)*p^2=0.46064  cubic root=-2.000681414394  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=27 n=163 eig closest below -2 = -2.000633699692  (2+lam)*p^2=0.46197  cubic root=-2.000633699692  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=28 n=169 eig closest below -2 = -2.000590830297  (2+lam)*p^2=0.46321  cubic root=-2.000590830297  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=29 n=175 eig closest below -2 = -2.000552171267  (2+lam)*p^2=0.46438  cubic root=-2.000552171267  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=30 n=181 eig closest below -2 = -2.000517188424  (2+lam)*p^2=0.46547  cubic root=-2.000517188424  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=31 n=187 eig closest below -2 = -2.000485429744  (2+lam)*p^2=0.46650  cubic root=-2.000485429744  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=32 n=193 eig closest below -2 = -2.000456510641  (2+lam)*p^2=0.46747  cubic root=-2.000456510641  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=33 n=199 eig closest below -2 = -2.000430102236  (2+lam)*p^2=0.46838  cubic root=-2.000430102236  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=34 n=205 eig closest below -2 = -2.000405921946  (2+lam)*p^2=0.46925  cubic root=-2.000405921946  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=35 n=211 eig closest below -2 = -2.000383725871  (2+lam)*p^2=0.47006  cubic root=-2.000383725871  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=36 n=217 eig closest below -2 = -2.000363302609  (2+lam)*p^2=0.47084  cubic root=-2.000363302609  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=37 n=223 eig closest below -2 = -2.000344468192  (2+lam)*p^2=0.47158  cubic root=-2.000344468192  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=38 n=229 eig closest below -2 = -2.000327061919  (2+lam)*p^2=0.47228  cubic root=-2.000327061919  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=39 n=235 eig closest below -2 = -2.000310942914  (2+lam)*p^2=0.47294  cubic root=-2.000310942914  sign f(-2-1/p^2)=-1 sign f(-2)=1
+p=40 n=241 eig closest below -2 = -2.000295987257  (2+lam)*p^2=0.47358  cubic root=-2.000295987257  sign f(-2-1/p^2)=-1 sign f(-2)=1
+cubic: L**3 - 8*L**2*p + 4*L**2 + 8*L*p**2 - 14*L*p - 2*L + 16*p**2 + 4*p - 8

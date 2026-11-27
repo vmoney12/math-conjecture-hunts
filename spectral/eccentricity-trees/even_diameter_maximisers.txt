@@ -1,0 +1,79 @@
+n=8 rho=14.624232 d=4 v1:1(depth1) v2:2(depth2)   gap2=1.08e+00
+n=8 rho=14.634550 d=6 v1:1(depth1)   gap2=1.63e+00
+n=9 rho=17.532563 d=4 v2:4(depth2)   gap2=9.17e-03
+n=9 rho=18.409674 d=6 v1:1(depth1) v5:1(depth1)   gap2=1.01e+00
+n=10 rho=20.649111 d=4 v1:1(depth1) v2:3(depth2) v3:1(depth1)   gap2=1.52e-01
+n=10 rho=21.559952 d=6 v1:2(depth1) v5:1(depth1)   gap2=4.93e-01
+n=10 rho=21.499510 d=8 v1:1(depth1)   gap2=3.08e+00
+n=11 rho=23.650958 d=4 v1:1(depth1) v2:4(depth2) v3:1(depth1)   gap2=4.11e-01
+n=11 rho=25.432479 d=6 v1:1(depth1) v3:3(depth3)   gap2=3.70e-01
+n=11 rho=26.654758 d=8 v1:1(depth1) v7:1(depth1)   gap2=1.07e+00
+n=12 rho=26.957085 d=4 v1:1(depth1) v2:5(depth2) v3:1(depth1)   gap2=6.59e-01
+n=12 rho=30.066125 d=6 v1:1(depth1) v3:3(depth3) v5:1(depth1)   gap2=1.01e+00
+n=12 rho=31.087519 d=8 v1:2(depth1) v7:1(depth1)   gap2=1.92e+00
+n=12 rho=29.109277 d=10 v1:1(depth1)   gap2=4.69e+00
+n=13 rho=30.384776 d=4 v1:1(depth1) v2:6(depth2) v3:1(depth1)   gap2=6.28e-01
+n=13 rho=34.934690 d=6 v1:1(depth1) v3:4(depth3) v5:1(depth1)   gap2=9.82e-01
+n=13 rho=35.874673 d=8 v1:2(depth1) v7:2(depth1)   gap2=8.82e-01
+n=13 rho=35.690465 d=10 v1:1(depth1) v9:1(depth1)   gap2=1.01e+00
+n=14 rho=33.312283 d=4 v1:2(depth1) v2:6(depth2) v3:1(depth1)   gap2=2.63e-01
+n=14 rho=39.055538 d=6 v1:2(depth1) v3:4(depth3) v5:1(depth1)   gap2=9.64e-01
+n=14 rho=40.126623 d=8 v1:3(depth1) v7:2(depth1)   gap2=1.29e+00
+n=14 rho=41.509216 d=10 v1:2(depth1) v9:1(depth1)   gap2=2.01e+00
+n=14 rho=37.391181 d=12 v1:1(depth1)   gap2=6.47e+00
+n=15 rho=36.572187 d=4 v1:1(depth1) v2:8(depth2) v3:1(depth1)   gap2=2.05e-01
+n=15 rho=43.401569 d=6 v1:2(depth1) v3:4(depth3) v5:2(depth1)   gap2=7.11e-01
+n=15 rho=44.705400 d=8 v1:3(depth1) v7:3(depth1)   gap2=3.45e-01
+n=15 rho=47.634338 d=10 v1:2(depth1) v9:2(depth1)   gap2=9.52e-01
+n=15 rho=45.436507 d=12 v1:1(depth1) v11:1(depth1)   gap2=8.35e-01
+n=16 rho=40.166092 d=4 v1:1(depth1) v2:9(depth2) v3:1(depth1)   gap2=5.36e-01
+n=16 rho=47.949958 d=6 v1:2(depth1) v3:5(depth3) v5:2(depth1)   gap2=7.01e-01
+n=16 rho=51.099858 d=8 v1:1(depth1) v4:5(depth4) v7:1(depth1)   gap2=1.17e+00
+n=16 rho=53.143891 d=10 v1:3(depth1) v9:2(depth1)   gap2=1.78e+00
+n=16 rho=52.738067 d=12 v1:2(depth1) v11:1(depth1)   gap2=1.88e+00
+n=16 rho=46.291132 d=14 v1:1(depth1)   gap2=8.40e+00
+n=17 rho=43.308331 d=4 v1:2(depth1) v2:9(depth2) v3:1(depth1)   gap2=5.09e-01
+n=17 rho=51.990522 d=6 v1:3(depth1) v3:5(depth3) v5:2(depth1)   gap2=3.16e-01
+n=17 rho=56.893793 d=8 v1:2(depth1) v4:5(depth4) v7:1(depth1)   gap2=1.15e+00
+n=17 rho=58.987177 d=10 v1:3(depth1) v9:3(depth1)   gap2=8.20e-01
+n=17 rho=60.249260 d=12 v1:2(depth1) v11:2(depth1)   gap2=9.66e-01
+n=17 rho=55.833001 d=14 v1:1(depth1) v13:1(depth1)   gap2=5.46e-01
+n=18 rho=46.541017 d=4 v1:2(depth1) v2:9(depth2) v3:2(depth1)   gap2=2.73e-01
+n=18 rho=56.326431 d=6 v1:2(depth1) v3:8(depth3) v5:1(depth1)   gap2=1.13e-01
+n=18 rho=62.922422 d=8 v1:2(depth1) v4:5(depth4) v7:2(depth1)   gap2=8.77e-01
+n=18 rho=64.337119 d=10 v1:4(depth1) v9:3(depth1)   gap2=1.53e+00
+n=18 rho=67.087108 d=12 v1:3(depth1) v11:2(depth1)   gap2=1.86e+00
+n=18 rho=64.708786 d=14 v1:2(depth1) v13:1(depth1)   gap2=1.61e+00
+n=18 rho=55.766751 d=16 v1:1(depth1)   gap2=1.05e+01
+n=19 rho=49.966648 d=4 v1:1(depth1) v2:12(depth2) v3:1(depth1)   gap2=1.13e-01
+n=19 rho=61.123986 d=6 v1:2(depth1) v3:8(depth3) v5:2(depth1)   gap2=5.18e-01
+n=19 rho=69.166359 d=8 v1:2(depth1) v4:6(depth4) v7:2(depth1)   gap2=8.62e-01
+n=19 rho=70.000000 d=10 v1:4(depth1) v9:4(depth1)   gap2=7.09e-01
+n=19 rho=74.239427 d=12 v1:3(depth1) v11:3(depth1)   gap2=8.82e-01
+n=19 rho=73.649786 d=14 v1:2(depth1) v13:2(depth1)   gap2=9.25e-01
+n=19 rho=66.833060 d=16 v1:1(depth1) v15:1(depth1)   gap2=1.51e-01
+n=20 rho=53.258405 d=4 v1:2(depth1) v2:12(depth2) v3:1(depth1)   gap2=2.23e-02
+n=20 rho=66.050634 d=6 v1:2(depth1) v3:9(depth3) v5:2(depth1)   gap2=6.16e-01
+n=20 rho=74.760550 d=8 v1:3(depth1) v4:6(depth4) v7:2(depth1)   gap2=8.52e-01
+n=20 rho=76.482847 d=10 v1:2(depth1) v5:6(depth5) v9:1(depth1)   gap2=1.23e+00
+n=20 rho=80.834155 d=12 v1:4(depth1) v11:3(depth1)   gap2=1.67e+00
+n=20 rho=81.882979 d=14 v1:3(depth1) v13:2(depth1)   gap2=1.86e+00
+n=20 rho=77.370029 d=16 v1:2(depth1) v15:1(depth1)   gap2=1.21e+00
+n=20 rho=65.783611 d=18 v1:1(depth1)   gap2=1.27e+01
+n=21 rho=56.680269 d=4 v1:2(depth1) v2:12(depth2) v3:2(depth1)   gap2=6.32e-02
+n=21 rho=71.090815 d=6 v1:2(depth1) v3:10(depth3) v5:2(depth1)   gap2=5.98e-01
+n=21 rho=80.560883 d=8 v1:3(depth1) v4:6(depth4) v7:3(depth1)   gap2=6.90e-01
+n=21 rho=84.300543 d=10 v1:2(depth1) v5:6(depth5) v9:2(depth1)   gap2=1.02e+00
+n=21 rho=87.749459 d=12 v1:4(depth1) v11:4(depth1)   gap2=7.83e-01
+n=21 rho=90.385896 d=14 v1:3(depth1) v13:3(depth1)   gap2=9.13e-01
+n=21 rho=87.780875 d=16 v1:2(depth1) v15:2(depth1)   gap2=8.30e-01
+n=21 rho=78.746389 d=18 v1:2(depth1)   gap2=3.48e-01
+n=22 rho=60.035253 d=4 v1:2(depth1) v2:13(depth2) v3:2(depth1)   gap2=2.17e-01
+n=22 rho=75.650454 d=6 v1:3(depth1) v3:10(depth3) v5:2(depth1)   gap2=5.85e-01
+n=22 rho=86.552727 d=8 v1:3(depth1) v4:7(depth4) v7:3(depth1)   gap2=6.83e-01
+n=22 rho=92.329768 d=10 v1:2(depth1) v5:7(depth5) v9:2(depth1)   gap2=1.00e+00
+n=22 rho=94.195717 d=12 v1:5(depth1) v11:4(depth1)   gap2=1.48e+00
+n=22 rho=98.278994 d=14 v1:4(depth1) v13:3(depth1)   gap2=1.76e+00
+n=22 rho=97.473340 d=16 v1:3(depth1) v15:2(depth1)   gap2=1.78e+00
+n=22 rho=90.680036 d=18 v1:2(depth1) v17:1(depth1)   gap2=6.83e-01
+n=22 rho=76.312996 d=20 v1:1(depth1)   gap2=1.51e+01

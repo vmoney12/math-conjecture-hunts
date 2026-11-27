@@ -1,0 +1,55 @@
+5 2 ESO 86.8095781587 86.80957815870265 True SO 17.7782985584 17.480127494482442 False
+6 2 ESO 97.4092467906 97.40924679062682 True SO 20.4576401512 20.30855461922863 False
+pairs with n>=2l: 86 mismatches: 2 bound violations anywhere: 0 n range 5 19
+(7, 1) graphs 4 ESO minimizers 1 SO minimizers 3
+(7, 2) graphs 13 ESO minimizers 2 SO minimizers 1
+(7, 3) graphs 11 ESO minimizers 2 SO minimizers 1
+(8, 1) graphs 5 ESO minimizers 1 SO minimizers 4
+(8, 2) graphs 24 ESO minimizers 4 SO minimizers 3
+(8, 3) graphs 33 ESO minimizers 3 SO minimizers 1
+(8, 4) graphs 21 ESO minimizers 2 SO minimizers 2
+(9, 1) graphs 6 ESO minimizers 1 SO minimizers 5
+(9, 2) graphs 39 ESO minimizers 5 SO minimizers 6
+(9, 3) graphs 80 ESO minimizers 2 SO minimizers 1
+(9, 4) graphs 75 ESO minimizers 6 SO minimizers 3
+(10, 1) graphs 7 ESO minimizers 1 SO minimizers 6
+(10, 2) graphs 60 ESO minimizers 7 SO minimizers 10
+(10, 3) graphs 167 ESO minimizers 4 SO minimizers 1
+(10, 4) graphs 221 ESO minimizers 11 SO minimizers 5
+(10, 5) graphs 143 ESO minimizers 4 SO minimizers 4
+(11, 1) graphs 8 ESO minimizers 1 SO minimizers 7
+(11, 2) graphs 86 ESO minimizers 8 SO minimizers 15
+(11, 3) graphs 317 ESO minimizers 9 SO minimizers 2
+(11, 4) graphs 560 ESO minimizers 9 SO minimizers 3
+(11, 5) graphs 500 ESO minimizers 14 SO minimizers 9
+(12, 1) graphs 9 ESO minimizers 1 SO minimizers 8
+(12, 2) graphs 120 ESO minimizers 10 SO minimizers 21
+(12, 3) graphs 561 ESO minimizers 15 SO minimizers 3
+(12, 4) graphs 1275 ESO minimizers 4 SO minimizers 2
+(12, 5) graphs 1504 ESO minimizers 32 SO minimizers 15
+(12, 6) graphs 1031 ESO minimizers 9 SO minimizers 9
+(13, 1) graphs 10 ESO minimizers 1 SO minimizers 9
+(13, 2) graphs 160 ESO minimizers 11 SO minimizers 28
+(13, 3) graphs 931 ESO minimizers 23 SO minimizers 4
+(13, 4) graphs 2653 ESO minimizers 11 SO minimizers 3
+(13, 5) graphs 4001 ESO minimizers 37 SO minimizers 15
+(13, 6) graphs 3543 ESO minimizers 38 SO minimizers 23
+(14, 1) graphs 11 ESO minimizers 1 SO minimizers 10
+(14, 2) graphs 210 ESO minimizers 13 SO minimizers 36
+(14, 3) graphs 1477 ESO minimizers 32 SO minimizers 5
+(14, 4) graphs 5162 ESO minimizers 29 SO minimizers 8
+(14, 5) graphs 9681 ESO minimizers 22 SO minimizers 9
+(14, 6) graphs 10777 ESO minimizers 100 SO minimizers 49
+(14, 7) graphs 7456 ESO minimizers 17 SO minimizers 17
+(15, 1) graphs 12 ESO minimizers 1 SO minimizers 11
+(15, 2) graphs 267 ESO minimizers 14 SO minimizers 45
+(15, 3) graphs 2253 ESO minimizers 44 SO minimizers 7
+(15, 4) graphs 9466 ESO minimizers 55 SO minimizers 12
+(15, 5) graphs 21645 ESO minimizers 7 SO minimizers 4
+(15, 6) graphs 29613 ESO minimizers 145 SO minimizers 56
+(15, 7) graphs 25530 ESO minimizers 93 SO minimizers 61
+mismatches 0
+n=16 (16, 8) graphs 55148 ESO minimizers 38 SO minimizers 38
+n=16 mismatches 0
+n=17 (17, 8) graphs 188181 ESO minimizers 241 SO minimizers 154
+n=17 mismatches 0

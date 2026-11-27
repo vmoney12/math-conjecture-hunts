@@ -1,0 +1,6 @@
+reg n=18 k=3: graphs=41301 fails=0 maxtries=36 min_group_gap=6.909e-05 (Q???C@?GE_[?IOB_@o?k?CK?@o?) min_proj_of_found_s=1.000e-06 (Q???C@?GCoW_WOKGAc?E_Ac?M??) tries histogram (log2 buckets): 0 33960 6313 932 95 1 0 0  (17 s)
+reg n=20 k=3: graphs=510489 fails=0 maxtries=45 min_group_gap=6.872e-06 (S????A?O@_@__aaOD_?BGCg@S??E_B?_?) min_proj_of_found_s=1.001e-06 (S????A?OD?B?h?GaG_aa?E_?Co?F??Q_?) tries histogram (log2 buckets): 0 431322 69338 9081 718 30 0 0  (300 s)
+reg n=15 k=4: graphs=805491 fails=0 maxtries=32 min_group_gap=1.393e-05 (N?AA@ag[DCwoV?BoBK?) min_proj_of_found_s=1.000e-06 (N??E@_id@hXAy?PoBg?) tries histogram (log2 buckets): 0 762679 39656 3008 147 1 0 0  (128 s)
+reg n=14 k=5: graphs=3459383 fails=0 maxtries=63 min_group_gap=2.799e-05 (M?AFCrSZDXFa[oUo?) min_proj_of_found_s=1.000e-06 (M?b@f?wV?jqsYoy_?) tries histogram (log2 buckets): 0 3018080 403733 35576 1934 60 0 0  (474 s)
+reg n=16 k=4: graphs=8037418 fails=0 maxtries=57 min_group_gap=5.603e-06 (O???CB_SZWMOM_FOPoCM?) min_proj_of_found_s=1.000e-06 (O???EAobCFKWU_Z?Bo@g_) tries histogram (log2 buckets): 0 7199258 774313 60408 3355 84 0 0  (1905 s)
+reg n=22 k=3: 

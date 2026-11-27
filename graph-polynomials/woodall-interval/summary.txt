@@ -1,0 +1,7 @@
+n=10 checked 1 violations 0 largest root in (8/3,3): (2.6778146453739144071, 'I?bFB_wF?', 'equal_t', 1)
+n=12 checked 3 violations 0 largest root in (8/3,3): (2.6778146453739144071, 'K?ABCfCY?wF?', 'equal_t', 1)
+n=14 checked 16 violations 0 largest root in (8/3,3): (2.6778146453739144071, 'M??CBAWs?w@oX?Go?', 'equal_t', 1)
+n=16 checked 102 violations 0 largest root in (8/3,3): (2.6778146453739144071, 'O???C@_eCgBOAoPOKO@H?', 'equal_t', 1)
+n=18 checked 755 violations 0 largest root in (8/3,3): (2.6778146453739144071, 'Q????A?WAoY?EGIGCoCI?@o?BO?', 'equal_t', 1)
+n=20 checked 6072 violations 3 largest root in (8/3,3): (2.8188971603777600146, 'S??????_E?M?Y?@E?q@a?D_AG_?F??R??', 'above_t', 1)
+n=22 checked 50567 violations 37 largest root in (8/3,3): (2.8908343482836408564, 'U???????C?K?U?T?R?@S?Go?@c?EO?@o?Co?`C??', 'above_t', 1)

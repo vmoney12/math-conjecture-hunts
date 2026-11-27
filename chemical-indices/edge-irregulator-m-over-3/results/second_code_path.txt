@@ -1,0 +1,1 @@
+# ie.c vs brute.py (itertools enumeration of deletion sets): all connected graphs n <= 7 and n = 8 with <= 16 edges, 9650 graphs: identical output

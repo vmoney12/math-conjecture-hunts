@@ -1,0 +1,8 @@
+N=10 target=2.8405360940949524 thresholds: 7:-0.4659298069448239 8:1.2003084990052557 9:2.136443650363046 10:2.8405360940949524 
+level 7 kept 172
+level 8 kept 692 0s
+level 9 kept 233 0s
+final level 10: graphs with lambda2 >= target: 1 1s
+graphs=1
+2.840536194095 count=1 e.g. I@GSQIiTO
+done

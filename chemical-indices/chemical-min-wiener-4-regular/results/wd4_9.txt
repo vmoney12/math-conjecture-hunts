@@ -1,0 +1,11 @@
+n 9 class spread[332] minW 56 count 11 H?o~FJQ
+n 9 class spread[22] minW 56 count 1 HCQbuZK
+n 9 class spread[31] minW 60 count 32 H?bfRrg
+n 9 class clique[31] minW 61 count 2 H?o~FFg
+n 9 class clique[2] minW 55 count 5 H?bvbro
+n 9 class spread[3333] minW 56 count 65 H?rF`zo
+n 9 class clique[22] minW 60 count 4 H?qrdiq
+n 9 class spread[33] minW 55 count 43 H?qvbrc
+n 9 class clique[33] minW 55 count 17 H?o~fbo
+n 9 class clique[] minW 54 count 16 H?zVf_{
+n 9 class clique[332] minW 62 count 1 HCpdbXk

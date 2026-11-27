@@ -1,0 +1,11 @@
+p(-2) = 3   p(-2-t) = -4*m*t**2 - 6*m*t - t**3 - 3*t**2 + t + 3
+m=  1 n=  4 charpoly=(x+3)^(m-1)(x+1)^m p(x): True  root below -2: -2.383184672  numpy closest below -2: -2.383184672  in (-2-1/(2m),-2): True
+m=  2 n=  6 charpoly=(x+3)^(m-1)(x+1)^m p(x): True  root below -2: -2.222307753  numpy closest below -2: -2.222307753  in (-2-1/(2m),-2): True
+m=  3 n=  8 charpoly=(x+3)^(m-1)(x+1)^m p(x): True  root below -2: -2.155041483  numpy closest below -2: -2.155041483  in (-2-1/(2m),-2): True
+m=  4 n= 10 charpoly=(x+3)^(m-1)(x+1)^m p(x): True  root below -2: -2.118718998  numpy closest below -2: -2.118718998  in (-2-1/(2m),-2): True
+m=  5 n= 12 charpoly=(x+3)^(m-1)(x+1)^m p(x): True  root below -2: -2.096094100  numpy closest below -2: -2.096094100  in (-2-1/(2m),-2): True
+m=  6 n= 14 charpoly=(x+3)^(m-1)(x+1)^m p(x): True  root below -2: -2.080678089  numpy closest below -2: -2.080678089  in (-2-1/(2m),-2): True
+m= 10 n= 22 charpoly=(x+3)^(m-1)(x+1)^m p(x): (numpy only)  root below -2: -2.049089195  numpy closest below -2: -2.049089195  in (-2-1/(2m),-2): True
+m= 20 n= 42 charpoly=(x+3)^(m-1)(x+1)^m p(x): (numpy only)  root below -2: -2.024781614  numpy closest below -2: -2.024781614  in (-2-1/(2m),-2): True
+m= 50 n=102 charpoly=(x+3)^(m-1)(x+1)^m p(x): (numpy only)  root below -2: -2.009966009  numpy closest below -2: -2.009966009  in (-2-1/(2m),-2): True
+m=100 n=202 charpoly=(x+3)^(m-1)(x+1)^m p(x): (numpy only)  root below -2: -2.004991584  numpy closest below -2: -2.004991584  in (-2-1/(2m),-2): True

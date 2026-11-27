@@ -1,0 +1,277 @@
+== base: 1
+phase 0 states 8 found False
+exit 0
+== base: K2
+base degree too high
+exit 0
+== base: 2K1
+phase 0 states 1 found False
+exit 0
+== base: K3
+base degree too high
+exit 0
+== base: 3K1
+base degree too high
+exit 0
+== base: K4
+base degree too high
+exit 0
+== base: C4
+base degree too high
+exit 0
+== base: 2K2
+base degree too high
+exit 0
+== base: 4K1
+base degree too high
+exit 0
+== base: K5
+base degree too high
+exit 0
+== base: C5
+base degree too high
+exit 0
+== base: 5K1
+base degree too high
+exit 0
+== base: 1 1 K2
+phase 0 states 13 found False
+phase 1 states 13 found False
+phase 2 states 13 found False
+exit 0
+== base: 1 1 K3
+phase 0 states 43 found False
+phase 1 states 43 found False
+phase 2 states 43 found False
+exit 0
+== base: 1 1 K4
+base degree too high
+exit 0
+== base: 1 1 K5
+base degree too high
+exit 0
+== base: 1 K2 K2
+phase 0 states 55 found False
+phase 1 states 55 found False
+phase 2 states 55 found False
+exit 0
+== base: 1 K2 K3
+base degree too high
+exit 0
+== base: 1 K2 K4
+base degree too high
+exit 0
+== base: 1 K2 K5
+base degree too high
+exit 0
+== base: 1 K3 K3
+base degree too high
+exit 0
+== base: 1 K3 K4
+base degree too high
+exit 0
+== base: 1 K3 K5
+base degree too high
+exit 0
+== base: 1 K4 K4
+base degree too high
+exit 0
+== base: 1 K4 K5
+base degree too high
+exit 0
+== base: 1 K5 K5
+base degree too high
+exit 0
+== base: K2 K2 K3
+base degree too high
+exit 0
+== base: K2 K2 K4
+base degree too high
+exit 0
+== base: K2 K2 K5
+base degree too high
+exit 0
+== base: K2 K3 K3
+base degree too high
+exit 0
+== base: K2 K3 K4
+base degree too high
+exit 0
+== base: K2 K3 K5
+base degree too high
+exit 0
+== base: K2 K4 K4
+base degree too high
+exit 0
+== base: K2 K4 K5
+base degree too high
+exit 0
+== base: K2 K5 K5
+base degree too high
+exit 0
+== base: 2K1 2K1 C4
+base degree too high
+exit 0
+== base: 2K1 C4 C4
+base degree too high
+exit 0
+== base: K3 K3 K4
+base degree too high
+exit 0
+== base: K3 K3 K5
+base degree too high
+exit 0
+== base: K3 K4 K4
+base degree too high
+exit 0
+== base: K3 K4 K5
+base degree too high
+exit 0
+== base: K3 K5 K5
+base degree too high
+exit 0
+== base: 3K1 3K1 2K2
+base degree too high
+exit 0
+== base: 3K1 3K1 C5
+base degree too high
+exit 0
+== base: 3K1 2K2 2K2
+base degree too high
+exit 0
+== base: 3K1 2K2 C5
+base degree too high
+exit 0
+== base: 3K1 C5 C5
+base degree too high
+exit 0
+== base: K4 K4 K5
+base degree too high
+exit 0
+== base: K4 K5 K5
+base degree too high
+exit 0
+== base: 2K2 2K2 C5
+base degree too high
+exit 0
+== base: 2K2 C5 C5
+base degree too high
+exit 0
+== base: 1 K2 2K1 2K1 K2
+phase 0 states 49 found False
+phase 1 states 49 found False
+phase 2 states 49 found False
+phase 3 states 49 found False
+phase 4 states 49 found False
+exit 0
+== base: 1 K3 3K1 3K1 K3
+base degree too high
+exit 0
+== base: 1 K4 4K1 4K1 K4
+base degree too high
+exit 0
+== base: 1 K5 5K1 5K1 K5
+base degree too high
+exit 0
+== base: K2 K2 K3 2K1 K3
+base degree too high
+exit 0
+== base: K2 K2 3K1 4K1 3K1
+base degree too high
+exit 0
+== base: K2 2K1 3K1 3K1 2K1
+base degree too high
+exit 0
+== base: K2 K3 C4 3K1 K4
+base degree too high
+exit 0
+== base: K2 K3 2K2 4K1 C4
+base degree too high
+exit 0
+== base: K2 K3 4K1 5K1 2K2
+base degree too high
+exit 0
+== base: K2 K4 2K2 2K2 K4
+base degree too high
+exit 0
+== base: K2 K4 C5 4K1 K5
+base degree too high
+exit 0
+== base: K2 C4 5K1 5K1 C4
+base degree too high
+exit 0
+== base: 2K1 K3 K3 2K1 K4
+base degree too high
+exit 0
+== base: 2K1 K3 3K1 4K1 2K2
+base degree too high
+exit 0
+== base: 2K1 K4 3K1 2K2 C4
+base degree too high
+exit 0
+== base: 2K1 K4 C4 3K1 K5
+base degree too high
+exit 0
+== base: 2K1 K4 4K1 5K1 C5
+base degree too high
+exit 0
+== base: 2K1 C4 4K1 4K1 C4
+base degree too high
+exit 0
+== base: 2K1 K5 2K2 2K2 K5
+base degree too high
+exit 0
+== base: K3 K3 3K1 C5 3K1
+base degree too high
+exit 0
+== base: K3 K3 C4 2K2 C4
+base degree too high
+exit 0
+== base: K3 K3 K5 3K1 K5
+base degree too high
+exit 0
+== base: K3 K3 C5 5K1 C5
+base degree too high
+exit 0
+== base: K3 3K1 5K1 5K1 3K1
+base degree too high
+exit 0
+== base: K3 K4 C4 C4 K4
+base degree too high
+exit 0
+== base: K3 K4 2K2 C5 C4
+base degree too high
+exit 0
+== base: K3 K5 C5 C5 K5
+base degree too high
+exit 0
+== base: 3K1 C4 3K1 2K2 2K2
+base degree too high
+exit 0
+== base: 3K1 C4 2K2 4K1 C5
+base degree too high
+exit 0
+== base: 3K1 2K2 4K1 4K1 2K2
+base degree too high
+exit 0
+== base: 3K1 K5 3K1 C5 C5
+base degree too high
+exit 0
+== base: 3K1 C5 5K1 5K1 C5
+base degree too high
+exit 0
+== base: K4 K4 K5 C4 K5
+base degree too high
+exit 0
+== base: K4 C4 C5 C5 C4
+base degree too high
+exit 0
+== base: C4 C4 2K2 C5 2K2
+base degree too high
+exit 0
+== base: 2K2 2K2 C5 4K1 C5
+base degree too high
+exit 0
+== base: 2K2 4K1 5K1 5K1 4K1
+base degree too high
+exit 0

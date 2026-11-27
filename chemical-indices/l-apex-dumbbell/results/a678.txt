@@ -1,0 +1,18 @@
+n 6 l 0 maxW 35 count 1 : ECZ?
+n 6 l 1 maxW 31 count 1 : ECZO
+n 6 l 2 maxW 27 count 2 : ECqg EQjO
+n 6 l 3 maxW 21 count 1 : EQjw
+n 6 l 4 maxW 15 count 1 : E~~w
+n 7 l 0 maxW 56 count 1 : FCQb?
+n 7 l 1 maxW 51 count 1 : FCQbO
+n 7 l 2 maxW 46 count 1 : FCQrO
+n 7 l 3 maxW 39 count 1 : FCQeW
+n 7 l 4 maxW 30 count 1 : FQhVw
+n 7 l 5 maxW 21 count 1 : F~~~w
+n 8 l 0 maxW 84 count 1 : G?`ad?
+n 8 l 1 maxW 78 count 1 : G?`adO
+n 8 l 2 maxW 72 count 1 : GCOe`W
+n 8 l 3 maxW 62 count 2 : GCQREC GCQRTg
+n 8 l 4 maxW 54 count 1 : GCOebK
+n 8 l 5 maxW 40 count 1 : GQhTV{
+n 8 l 6 maxW 28 count 1 : G~~~~{

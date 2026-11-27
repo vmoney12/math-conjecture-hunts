@@ -1,0 +1,6 @@
+n=10 graphs=2931724
+ max(l1-dbar)=1.275035470 I?aK[]N~w
+ max(l1+D)=10.783266219 ICQSlnUdw bound=10.918985947
+ max(l1*D)=28.916331097 ICQSlnUdw
+ max(l1*r)=17.349798658 ICQSlnUdw
+ min(l1-alpha)=-6.000000000 I??????~w bound=-6.000000000

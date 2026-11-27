@@ -1,0 +1,11 @@
+cub12.err: checked 81, printed 0
+cub14.err: checked 480, printed 0
+cub16.err: checked 3874, printed 0
+cub18.err: checked 39866, printed 0
+cub20.err: checked 497818, printed 0
+g5_11.err: checked 0, printed 0
+g5_12.err: checked 2, printed 0
+g5_13.err: checked 4, printed 0
+g5_14.err: checked 23, printed 0
+g5_15.err: checked 149, printed 0
+g5_16.err: checked 1670, printed 0

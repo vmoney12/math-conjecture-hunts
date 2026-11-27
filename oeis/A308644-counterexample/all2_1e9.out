@@ -1,0 +1,54 @@
+== A308640c1-check
+forms P=(2^a*3^b)^2 f=k(2k+1)/1 s=1 g=k(3k+1)/2 s=2 N=1000000000 np=83
+ZERO n=1764630
+DONE zeros=1
+== A308640c2k1
+forms P=(2^a*3^b)^2 f=k(1k+0)/1 s=1 g=k(3k+1)/2 s=2 N=1000000000 np=83
+DONE zeros=0
+== A308640c2k2
+forms P=(2^a*3^b)^2 f=k(2k+0)/1 s=1 g=k(3k+1)/2 s=2 N=1000000000 np=83
+DONE zeros=0
+== A308640c3k1
+forms P=(2^a*3^b)^2 f=k(5k+3)/2 s=1 g=k(3k+1)/2 s=2 N=1000000000 np=83
+DONE zeros=0
+== A308640c3km1
+forms P=(2^a*3^b)^2 f=k(5k+-3)/2 s=1 g=k(3k+1)/2 s=2 N=1000000000 np=83
+DONE zeros=0
+== A308641c1
+forms P=(2^a*5^b)^2 f=k(3k+1)/2 s=2 g=k(3k+1)/2 s=2 N=1000000000 np=59
+DONE zeros=0
+== A308641c2sq
+forms P=(2^a*5^b)^2 f=k(1k+0)/1 s=2 g=k(3k+1)/2 s=2 N=1000000000 np=59
+DONE zeros=0
+== A308641c2-5x+1
+forms P=(2^a*5^b)^2 f=k(5k+1)/1 s=2 g=k(3k+1)/2 s=2 N=1000000000 np=59
+DONE zeros=0
+== A308641c2-5x+1/2
+forms P=(2^a*5^b)^2 f=k(5k+1)/2 s=2 g=k(3k+1)/2 s=2 N=1000000000 np=59
+DONE zeros=0
+== A308641c2-7x+1/2
+forms P=(2^a*5^b)^2 f=k(7k+1)/2 s=2 g=k(3k+1)/2 s=2 N=1000000000 np=59
+DONE zeros=0
+== A308641c2-7x+5/2
+forms P=(2^a*5^b)^2 f=k(7k+5)/2 s=2 g=k(3k+1)/2 s=2 N=1000000000 np=59
+DONE zeros=0
+== A308644c1
+forms P=(3^a*5^b)^2 f=k(3k+1)/2 s=2 g=k(7k+1)/2 s=2 N=1000000000 np=39
+DONE zeros=0
+== A308644c1b
+forms P=(3^a*5^b)^2 f=k(3k+1)/2 s=2 g=k(7k+3)/2 s=2 N=1000000000 np=39
+ZERO n=108011768
+ZERO n=442043442
+DONE zeros=2
+== A308644c2r1
+forms P=(3^a*4^b)^2 f=k(3k+1)/2 s=2 g=k(7k+1)/2 s=2 N=1000000000 np=44
+DONE zeros=0
+== A308644c2r3
+forms P=(3^a*4^b)^2 f=k(3k+1)/2 s=2 g=k(7k+3)/2 s=2 N=1000000000 np=44
+ZERO n=7654105
+DONE zeros=1
+Thu Nov 26 19:19:13 UTC 2026
+
+real	6m3.215s
+user	11m46.783s
+sys	0m1.530s

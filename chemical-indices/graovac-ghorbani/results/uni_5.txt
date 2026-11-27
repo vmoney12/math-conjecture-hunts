@@ -1,0 +1,5 @@
+n 5 graphs 5
+m 5 all max 3.853371151129 cnt 1 : DEk
+m 5 all min 3.206125346826 cnt 1 : DQw
+m 5 mindeg>=2 max 3.535533905933 cnt 1 : DUW
+m 5 mindeg>=2 min 3.535533905933 cnt 1 : DUW

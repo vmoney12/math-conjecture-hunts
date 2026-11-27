@@ -1,0 +1,10 @@
+n=6 graphs=17 biregular-noncomplete=1 equality(direct)=0 equality(characterization)=0
+n=7 graphs=44 biregular-noncomplete=0 equality(direct)=0 equality(characterization)=0
+n=8 graphs=182 biregular-noncomplete=2 equality(direct)=1 equality(characterization)=1
+    G?zTb_ parts 4 4
+n=9 graphs=730 biregular-noncomplete=1 equality(direct)=0 equality(characterization)=0
+n=10 graphs=4032 biregular-noncomplete=6 equality(direct)=1 equality(characterization)=1
+    I?BvUqw]? parts 5 5
+n=11 graphs=25598 biregular-noncomplete=0 equality(direct)=0 equality(characterization)=0
+n=12 graphs=212780 biregular-noncomplete=16 equality(direct)=1 equality(characterization)=1
+    K??FvjkvDwN_ parts 6 6

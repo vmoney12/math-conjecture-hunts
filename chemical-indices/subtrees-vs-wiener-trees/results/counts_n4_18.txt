@@ -1,0 +1,15 @@
+n=4: 0 pairs (brute force)
+n=5: 0 pairs (brute force)
+n=6: 0 pairs (brute force)
+n=7: 0 pairs (brute force)
+n=8: 0 pairs (brute force)
+n=9: 0 pairs (brute force)
+n=10 (C, all trees): classes 22 concordant pairs found (count of T' witnesses) 6
+n=11 (C, all trees): classes 30 concordant pairs found (count of T' witnesses) 13
+n=12 (C, all trees): classes 42 concordant pairs found (count of T' witnesses) 128
+n=13 (C, all trees): classes 56 concordant pairs found (count of T' witnesses) 467
+n=14 (C, all trees): classes 77 concordant pairs found (count of T' witnesses) 1776
+n=15 (C, all trees): classes 101 concordant pairs found (count of T' witnesses) 5317
+n=16 (C, all trees): classes 135 concordant pairs found (count of T' witnesses) 15740
+n=17 (C, all trees): classes 176 concordant pairs found (count of T' witnesses) 42797
+n=18 (C, all trees): classes 231 concordant pairs found (count of T' witnesses) 115373

@@ -1,0 +1,2 @@
+min: 851 distinct eigenvalues in (-1-sqrt2,-2) over connected cographs n<=12; smallest -2.414182, largest -2.060325; largest gap 0.060325 between -2.060325 and -2.000000
+max: 456 distinct eigenvalues in (-1-sqrt2,-2) over connected cographs n<=12; smallest -2.414108, largest -2.198039; largest gap 0.198039 between -2.198039 and -2.000000

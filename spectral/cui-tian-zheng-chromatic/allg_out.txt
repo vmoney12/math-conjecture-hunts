@@ -1,0 +1,5 @@
+n 4 graphs 6 (r,alpha) cases 11 Turan not unique minimizer: 0
+n 5 graphs 21 (r,alpha) cases 22 Turan not unique minimizer: 0
+n 6 graphs 112 (r,alpha) cases 33 Turan not unique minimizer: 0
+n 7 graphs 853 (r,alpha) cases 44 Turan not unique minimizer: 0
+n 8 graphs 11117 (r,alpha) cases 55 Turan not unique minimizer: 0

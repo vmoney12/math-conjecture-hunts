@@ -1,0 +1,1 @@
+lemma operation: 2000 random graphs, 10699 steps; every step kept the graph connected, kept the pendant set, cut one edge and lowered EU; all ended at trees

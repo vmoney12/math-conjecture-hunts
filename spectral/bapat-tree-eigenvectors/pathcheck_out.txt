@@ -1,0 +1,1 @@
+paths n=3..12: tested 5791 flagged 1 {5: 1}

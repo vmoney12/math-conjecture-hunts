@@ -1,0 +1,11 @@
+n 11 class spread[332] minW 92 count 104 J?BDEo{Uas?
+n 11 class spread[22] minW 93 count 14 J?`DEqUN?{?
+n 11 class spread[31] minW 96 count 139 J?AF?~WVAw?
+n 11 class clique[31] minW 99 count 14 J?BDEpYVCw?
+n 11 class spread[3333] minW 90 count 24 J?BDf@XNES?
+n 11 class clique[22] minW 98 count 43 J?BDbOymCq?
+n 11 class clique[332] minW 103 count 12 J?AEJpwmBo?
+n 11 class clique[2] minW 91 count 40 J?`Df_{]ES?
+n 11 class spread[33] minW 89 count 57 J?Bcv@[MVC?
+n 11 class clique[33] minW 89 count 13 J?bBDdYNBo?
+n 11 class clique[] minW 88 count 37 J?bFF`wN?{?

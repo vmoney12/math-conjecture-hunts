@@ -1,0 +1,19 @@
+n=7: 4 odd values, interval [21,27] complete: True
+n=9: 7 odd values, interval [43,55] complete: True
+n=11: 11 odd values, interval [71,91] complete: True
+n=13: 16 odd values, interval [105,135] complete: True
+n=15: 22 odd values, interval [145,187] complete: True
+n=17: 29 odd values, interval [191,247] complete: True
+n=19: 37 odd values, interval [243,315] complete: True
+n=21: 46 odd values, interval [301,391] complete: True
+n=23: 56 odd values, interval [365,475] complete: True
+n=25: 67 odd values, interval [435,567] complete: True
+n=27: 79 odd values, interval [511,667] complete: True
+n=29: 92 odd values, interval [593,775] complete: True
+n=31: 106 odd values, interval [681,891] complete: True
+n=33: 121 odd values, interval [775,1015] complete: True
+n=35: 137 odd values, interval [875,1147] complete: True
+n=37: 154 odd values, interval [981,1287] complete: True
+n=39: 172 odd values, interval [1093,1435] complete: True
+n=41: 191 odd values, interval [1211,1591] complete: True
+family graphs checked 1536 formula mismatches 0

@@ -1,0 +1,35 @@
+n 14 graphs 262044
+m 13 all max 10.593113798572 cnt 1 : M??????o@_@oAWAE?
+m 13 all min 8.164909119650 cnt 1 : M???C@_S@OA_A_`??
+m 14 all max 11.093164405605 cnt 1 : M????A?W?oGo_WoA?
+m 14 all min 6.928203230276 cnt 1 : M???EA_S@OA_A_@_?
+m 14 mindeg>=2 max 6.928203230276 cnt 1 : M???EA_S@OA_A_@_?
+m 14 mindeg>=2 min 6.928203230276 cnt 1 : M???EA_S@OA_A_@_?
+m 15 all max 11.786893945347 cnt 1 : M???C@?K?WOIOgoA?
+m 15 all min 7.484614977916 cnt 1 : M??CA?_c?o@_X??w?
+m 15 mindeg>=2 max 9.598735030160 cnt 1 : M??CA?_cAOC_E_@W?
+m 15 mindeg>=2 min 7.484614977916 cnt 1 : M??CA?_c?o@_X??w?
+m 16 all max 12.311591232624 cnt 1 : M???CB?K?WCQEAcG?
+m 16 all min 7.752894540665 cnt 1 : M??CE@_K?o@_@_oO?
+m 16 mindeg>=2 max 10.954320715521 cnt 1 : M??CAA_Ga_@_EO`@?
+m 16 mindeg>=2 min 7.752894540665 cnt 1 : M??CE@_K?o@_@_oO?
+m 17 all max 12.955698846771 cnt 1 : M??CA?_ECKWGWGKC?
+m 17 all min 7.995781855931 cnt 1 : M???EA_S@OAoB_oO?
+m 17 mindeg>=2 max 12.004728685466 cnt 1 : M?AA@?O`AOPOKOHG?
+m 17 mindeg>=2 min 7.995781855931 cnt 1 : M???EA_S@OAoB_oO?
+m 18 all max 13.449590703914 cnt 1 : M?AA@?O`ASKGcGL??
+m 18 all min 8.053103800196 cnt 2 : M??CB@OI?gPO`_WO? M??CB@OI?gPO`_OW?
+m 18 mindeg>=2 max 12.949572754211 cnt 1 : M?AA@ACO_oR?WOH_?
+m 18 mindeg>=2 min 8.053103800196 cnt 2 : M??CB@OI?gPO`_WO? M??CB@OI?gPO`_OW?
+m 19 all max 13.943482561057 cnt 1 : M?AA@ACEA_hOgOJ??
+m 19 all min 8.568488822280 cnt 1 : M??CB@OB?WpOL?o_?
+m 19 mindeg>=2 max 13.943482561057 cnt 1 : M?AA@ACEA_hOgOJ??
+m 19 mindeg>=2 min 8.568488822280 cnt 1 : M??CB@OB?WpOL?o_?
+m 20 all max 14.012312369534 cnt 1 : M?AACGoI@PBAo_T??
+m 20 all min 8.929226781859 cnt 1 : M?AACGoICgGWQ_GK?
+m 20 mindeg>=2 max 14.012312369534 cnt 1 : M?AACGoI@PBAo_T??
+m 20 mindeg>=2 min 8.929226781859 cnt 1 : M?AACGoICgGWQ_GK?
+m 21 all max 14.081142178011 cnt 1 : M?AA@_gIOpY?`_P_?
+m 21 all min 9.391239765987 cnt 1 : M?AA@ASbAcHOKOIO?
+m 21 mindeg>=2 max 14.081142178011 cnt 1 : M?AA@_gIOpY?`_P_?
+m 21 mindeg>=2 min 9.391239765987 cnt 1 : M?AA@ASbAcHOKOIO?

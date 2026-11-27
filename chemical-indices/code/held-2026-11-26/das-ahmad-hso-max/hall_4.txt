@@ -1,0 +1,9 @@
+n=4 overall max 9.4868329805 at CF ; star 9.4868329805 star ok
+ p=0 max 8.6253161133 x1 C^
+ p=1 max 8.1820424980 x1 CV
+ p=2 max 5.8863495174 x1 CU
+ p=3 max 9.4868329805 x1 CF
+ l=0 max 9.4868329805 x1 nondominating-maximizers 0  | min 5.8863495174 x1 minimizers-with-degree-outside-{2,3} 1 CU
+ l=1 max 8.1820424980 x1 nondominating-maximizers 0  | min 5.6568542495 x1 minimizers-with-degree-outside-{2,3} 0 
+ l=2 max 8.6253161133 x1 nondominating-maximizers 0  | min 8.6253161133 x1 minimizers-with-degree-outside-{2,3} 0 
+ l=3 max 8.4852813742 x1 nondominating-maximizers 0  | min 8.4852813742 x1 minimizers-with-degree-outside-{2,3} 0 

@@ -1,0 +1,11 @@
+reg n=11 k=4: graphs=265 fails=0 maxtries=15 min_group_gap=1.551e-02 (J?`e`xsefO?) min_proj_of_found_s=6.380e-06 (J?r@drK[`k?) tries histogram (log2 buckets): 0 222 36 7 0 0 0 0 
+reg n=11 k=6: graphs=266 fails=0 maxtries=18 min_group_gap=1.551e-02 (JCZNfh}~Du?) min_proj_of_found_s=1.611e-06 (JCpvfq|^f[?) tries histogram (log2 buckets): 0 231 28 6 1 0 0 0 
+reg n=12 k=3: graphs=85 fails=0 maxtries=11 min_group_gap=4.272e-02 (K?`@EROM?kCo) min_proj_of_found_s=1.906e-06 (K?`CPag[?kGg) tries histogram (log2 buckets): 0 63 19 3 0 0 0 0 
+reg n=12 k=4: graphs=1544 fails=0 maxtries=18 min_group_gap=3.598e-03 (K?b@b`b]C[R_) min_proj_of_found_s=1.190e-06 (K?b@eRI[PwEo) tries histogram (log2 buckets): 0 1171 312 59 2 0 0 0 
+reg n=12 k=5: graphs=7848 fails=0 maxtries=32 min_group_gap=9.883e-04 (KCQTbRFjbqN_) min_proj_of_found_s=1.015e-06 (KCQTbIlubwLW) tries histogram (log2 buckets): 0 6428 1264 145 10 1 0 0 
+reg n=12 k=6: graphs=7849 fails=0 maxtries=30 min_group_gap=9.883e-04 (K?ovS~w~FhMw) min_proj_of_found_s=1.057e-06 (KCRc~P{]vqUs) tries histogram (log2 buckets): 0 6448 1253 131 17 0 0 0 
+reg n=12 k=7: graphs=1547 fails=0 maxtries=26 min_group_gap=3.598e-03 (KCRvRzy~fyV[) min_proj_of_found_s=2.378e-06 (KCZjvj{}evUy) tries histogram (log2 buckets): 0 1198 294 50 5 0 0 0 
+reg n=12 k=8: graphs=94 fails=0 maxtries=14 min_group_gap=4.272e-02 (KEh~fvn~f|^i) min_proj_of_found_s=2.834e-05 (KQyvux~~V{}{) tries histogram (log2 buckets): 0 70 21 3 0 0 0 0 
+reg n=13 k=4: graphs=10778 fails=0 maxtries=27 min_group_gap=6.354e-04 (L?BDAowoqkT_MG) min_proj_of_found_s=1.021e-06 (L?BD?pdlBoJOao) tries histogram (log2 buckets): 0 9628 1018 124 8 0 0 0 
+reg n=13 k=6: graphs=367860 fails=0 maxtries=36 min_group_gap=2.025e-04 (LCQebh]}@^VWzC) min_proj_of_found_s=1.001e-06 (L?o~DbJ^Az]oks) tries histogram (log2 buckets): 0 343344 22451 1952 110 3 0 0 
+reg n=13 k=8: graphs=10786 fails=0 maxtries=29 min_group_gap=6.354e-04 (LCY^Vvu~Fz]y^k) min_proj_of_found_s=1.046e-06 (LCrfnp{}n}V{^[) tries histogram (log2 buckets): 0 9552 1098 126 10 0 0 0 

@@ -1,0 +1,273 @@
+L=6 Mo=7 count=12 example(n=9): K2 2K1 1 K2 1 1
+L=6 Mo=9 count=12 example(n=9): K2 K2 1 K2 1 1
+L=6 Mo=11 count=12 example(n=9): 2K1 1 2K1 K2 1 1
+L=6 Mo=13 count=36 example(n=9): 2K1 2K1 1 K2 1 1
+L=6 Mo=15 count=36 example(n=9): 2K1 K2 1 K2 1 1
+L=6 Mo=17 count=48 example(n=9): 2K1 2K1 1 2K1 1 1
+L=6 Mo=19 count=84 example(n=9): 2K1 K2 1 2K1 1 1
+L=6 Mo=21 count=84 example(n=11): K3 K2 1 2K1 K2 1
+L=6 Mo=23 count=48 example(n=11): K2 3K1 2K1 K2 1 1
+L=6 Mo=25 count=72 example(n=11): 2K1 2K1 3K1 K2 1 1
+L=6 Mo=27 count=132 example(n=11): 2K1 3K1 2K1 K2 1 1
+L=6 Mo=29 count=84 example(n=11): 2K1 3K1 2K1 2K1 1 1
+L=6 Mo=31 count=108 example(n=13): K3 K2 K3 K2 K2 1
+L=6 Mo=33 count=120 example(n=11): K2 K3 K2 K2 1 1
+L=6 Mo=35 count=96 example(n=11): K2 K3 2K1 K2 1 1
+L=6 Mo=37 count=216 example(n=11): 2K1 K3 K2 K2 1 1
+L=6 Mo=39 count=168 example(n=11): 2K1 K3 2K1 K2 1 1
+L=6 Mo=41 count=36 example(n=11): 2K1 K3 2K1 2K1 1 1
+L=6 Mo=43 count=72 example(n=13): 3K1 K2 K3 K2 K2 1
+L=6 Mo=45 count=96 example(n=13): 3K1 K2 K3 2K1 K2 1
+L=6 Mo=47 count=96 example(n=13): 3K1 2K1 K2 K3 K2 1
+L=6 Mo=49 count=204 example(n=13): K2 K3 K3 K2 K2 1
+L=6 Mo=51 count=108 example(n=13): K2 K3 K3 2K1 K2 1
+L=6 Mo=53 count=24 example(n=13): 2K1 K3 K3 K2 K2 1
+L=6 Mo=55 count=108 example(n=13): K2 3K1 K3 K2 K2 1
+L=6 Mo=57 count=48 example(n=13): K2 3K1 K3 2K1 K2 1
+L=6 Mo=59 count=72 example(n=13): 2K1 3K1 K3 K2 K2 1
+L=6 Mo=61 count=96 example(n=13): 2K1 3K1 K3 2K1 K2 1
+L=6 Mo=63 count=48 example(n=13): 3K1 K2 2K1 3K1 K2 1
+L=6 Mo=65 count=36 example(n=13): 2K1 3K1 K3 K2 2K1 1
+L=6 Mo=67 count=48 example(n=13): 2K1 3K1 K3 2K1 2K1 1
+L=6 Mo=69 count=36 example(n=13): 3K1 K2 K2 3K1 2K1 1
+L=6 Mo=71 count=24 example(n=13): 3K1 2K1 K2 3K1 K2 1
+L=6 Mo=73 count=24 example(n=13): 3K1 K2 K2 3K1 K2 1
+L=6 Mo=77 count=24 example(n=15): 3K1 K3 K2 3K1 2K1 K2
+L=6 Mo=79 count=24 example(n=15): 3K1 K3 K2 3K1 K2 K2
+L=7 Mo=7 count=28 example(n=11): K2 2K1 2K1 1 K2 1 1
+L=7 Mo=9 count=56 example(n=11): 2K1 2K1 2K1 1 K2 1 1
+L=7 Mo=11 count=84 example(n=10): K2 2K1 1 K2 1 1 1
+L=7 Mo=13 count=126 example(n=10): K2 K2 1 K2 1 1 1
+L=7 Mo=15 count=196 example(n=10): 2K1 K2 1 K2 1 1 1
+L=7 Mo=17 count=294 example(n=11): 2K1 K2 2K1 1 K2 1 1
+L=7 Mo=19 count=280 example(n=11): 2K1 1 2K1 K2 K2 1 1
+L=7 Mo=21 count=196 example(n=11): 2K1 K2 2K1 1 2K1 1 1
+L=7 Mo=23 count=196 example(n=12): K3 K2 1 K2 2K1 1 1
+L=7 Mo=25 count=294 example(n=12): K3 K2 K2 1 K2 1 1
+L=7 Mo=27 count=308 example(n=12): 3K1 2K1 K2 1 K2 1 1
+L=7 Mo=29 count=294 example(n=12): K2 3K1 2K1 K2 1 1 1
+L=7 Mo=31 count=434 example(n=12): 2K1 2K1 3K1 K2 1 1 1
+L=7 Mo=33 count=434 example(n=12): 2K1 3K1 2K1 K2 1 1 1
+L=7 Mo=35 count=602 example(n=12): 2K1 3K1 2K1 2K1 1 1 1
+L=7 Mo=37 count=784 example(n=12): 3K1 K2 K2 1 K2 1 1
+L=7 Mo=39 count=574 example(n=12): K2 K3 K2 K2 1 1 1
+L=7 Mo=41 count=560 example(n=12): K2 K3 2K1 K2 1 1 1
+L=7 Mo=43 count=532 example(n=12): 2K1 K3 K2 K2 1 1 1
+L=7 Mo=45 count=602 example(n=12): 2K1 K3 2K1 K2 1 1 1
+L=7 Mo=47 count=854 example(n=12): 2K1 K3 2K1 2K1 1 1 1
+L=7 Mo=49 count=812 example(n=13): 2K1 K3 K2 K2 K2 1 1
+L=7 Mo=51 count=490 example(n=14): K3 K2 K3 K2 K2 1 1
+L=7 Mo=53 count=574 example(n=14): K3 K2 K3 2K1 K2 1 1
+L=7 Mo=55 count=770 example(n=14): K3 K2 K3 2K1 2K1 1 1
+L=7 Mo=57 count=560 example(n=14): 3K1 K2 K3 K2 K2 1 1
+L=7 Mo=59 count=714 example(n=14): 3K1 K2 K3 2K1 K2 1 1
+L=7 Mo=61 count=490 example(n=14): 3K1 2K1 K2 K3 K2 1 1
+L=7 Mo=63 count=378 example(n=14): 3K1 K2 K2 K3 K2 1 1
+L=7 Mo=65 count=574 example(n=14): 3K1 2K1 K2 K3 2K1 1 1
+L=7 Mo=67 count=322 example(n=14): 3K1 K2 K2 K3 2K1 1 1
+L=7 Mo=69 count=266 example(n=16): 3K1 3K1 K2 K3 K2 K2 1
+L=7 Mo=71 count=168 example(n=16): 2K1 3K1 3K1 K3 K2 K2 1
+L=7 Mo=73 count=98 example(n=16): 2K1 3K1 3K1 K3 2K1 K2 1
+L=7 Mo=75 count=140 example(n=16): 3K1 K3 K2 K3 K2 K2 1
+L=7 Mo=77 count=196 example(n=16): 3K1 K3 K2 K3 2K1 K2 1
+L=7 Mo=79 count=196 example(n=16): K2 K3 K3 K3 K2 K2 1
+L=7 Mo=81 count=98 example(n=16): K2 K3 K3 K3 2K1 K2 1
+L=7 Mo=83 count=70 example(n=16): 2K1 K3 K3 K3 K2 K2 1
+L=7 Mo=85 count=84 example(n=16): K2 3K1 K3 K3 K2 K2 1
+L=7 Mo=87 count=56 example(n=16): K2 3K1 K3 K3 2K1 K2 1
+L=7 Mo=89 count=42 example(n=16): 2K1 3K1 K3 K3 K2 K2 1
+L=7 Mo=91 count=84 example(n=16): K2 3K1 K3 3K1 K2 K2 1
+L=7 Mo=93 count=42 example(n=16): K2 3K1 K3 3K1 2K1 K2 1
+L=7 Mo=95 count=56 example(n=16): 2K1 3K1 K3 3K1 K2 K2 1
+L=7 Mo=97 count=70 example(n=16): 2K1 3K1 K3 3K1 2K1 K2 1
+L=7 Mo=99 count=14 example(n=16): 2K1 2K1 3K1 K3 3K1 K2 1
+L=8 Mo=7 count=32 example(n=17): K3 K2 K2 2K1 K2 K3 K2 1
+L=8 Mo=9 count=16 example(n=11): K2 2K1 1 1 K2 1 1 1
+L=8 Mo=11 count=64 example(n=11): K2 K2 1 1 K2 1 1 1
+L=8 Mo=13 count=192 example(n=11): 2K1 1 1 2K1 K2 1 1 1
+L=8 Mo=15 count=304 example(n=11): 2K1 2K1 1 1 K2 1 1 1
+L=8 Mo=17 count=272 example(n=11): K2 2K1 1 K2 1 1 1 1
+L=8 Mo=19 count=432 example(n=11): K2 K2 1 K2 1 1 1 1
+L=8 Mo=21 count=640 example(n=11): 2K1 K2 1 K2 1 1 1 1
+L=8 Mo=23 count=752 example(n=13): K3 2K1 K2 1 1 K2 1 1
+L=8 Mo=25 count=1008 example(n=13): K3 2K1 K2 1 K2 1 1 1
+L=8 Mo=27 count=944 example(n=13): K3 2K1 2K1 1 K2 1 1 1
+L=8 Mo=29 count=1152 example(n=13): K3 2K1 1 K2 K2 1 1 1
+L=8 Mo=31 count=1264 example(n=13): K3 K2 1 2K1 K2 1 1 1
+L=8 Mo=33 count=1296 example(n=13): K3 K2 1 K2 K2 1 1 1
+L=8 Mo=35 count=1456 example(n=13): K3 K2 K2 1 K2 1 1 1
+L=8 Mo=37 count=1632 example(n=13): K2 3K1 2K1 K2 1 1 1 1
+L=8 Mo=39 count=1856 example(n=13): 2K1 2K1 3K1 K2 1 1 1 1
+L=8 Mo=41 count=1856 example(n=13): 2K1 3K1 2K1 K2 1 1 1 1
+L=8 Mo=43 count=2336 example(n=13): 2K1 3K1 2K1 2K1 1 1 1 1
+L=8 Mo=45 count=2592 example(n=13): 3K1 K2 1 K2 K2 1 1 1
+L=8 Mo=47 count=2512 example(n=13): K2 K3 K2 K2 1 1 1 1
+L=8 Mo=49 count=2272 example(n=13): K2 K3 2K1 K2 1 1 1 1
+L=8 Mo=51 count=2496 example(n=13): 2K1 K3 K2 K2 1 1 1 1
+L=8 Mo=53 count=2816 example(n=13): 2K1 K3 2K1 K2 1 1 1 1
+L=8 Mo=55 count=3232 example(n=13): 2K1 K3 2K1 2K1 1 1 1 1
+L=8 Mo=57 count=3760 example(n=15): 3K1 3K1 K2 2K1 1 K2 1 1
+L=8 Mo=59 count=3360 example(n=15): 2K1 K2 K3 K2 K2 K2 1 1
+L=8 Mo=61 count=3248 example(n=15): K3 2K1 3K1 K2 K2 1 1 1
+L=8 Mo=63 count=2736 example(n=15): K3 2K1 3K1 2K1 K2 1 1 1
+L=8 Mo=65 count=2784 example(n=15): 2K1 3K1 3K1 K2 K2 1 1 1
+L=8 Mo=67 count=3744 example(n=15): 3K1 2K1 3K1 K2 K2 1 1 1
+L=8 Mo=69 count=2864 example(n=15): 3K1 2K1 3K1 2K1 K2 1 1 1
+L=8 Mo=71 count=1920 example(n=15): 3K1 2K1 3K1 2K1 2K1 1 1 1
+L=8 Mo=73 count=2576 example(n=15): K3 K2 K3 K2 K2 1 1 1
+L=8 Mo=75 count=2256 example(n=15): K3 K2 K3 2K1 K2 1 1 1
+L=8 Mo=77 count=1840 example(n=15): 2K1 K3 3K1 K2 K2 1 1 1
+L=8 Mo=79 count=2224 example(n=15): 3K1 K2 K3 K2 K2 1 1 1
+L=8 Mo=81 count=1680 example(n=15): 3K1 K2 K3 2K1 K2 1 1 1
+L=8 Mo=83 count=1856 example(n=15): 3K1 2K1 K2 K3 K2 1 1 1
+L=8 Mo=85 count=2336 example(n=15): K2 K3 K3 K2 K2 1 1 1
+L=8 Mo=87 count=1600 example(n=15): K2 K3 K3 2K1 K2 1 1 1
+L=8 Mo=89 count=1408 example(n=15): 2K1 K3 K3 K2 K2 1 1 1
+L=8 Mo=91 count=1680 example(n=15): K2 3K1 K3 K2 K2 1 1 1
+L=8 Mo=93 count=1216 example(n=15): K2 3K1 K3 2K1 K2 1 1 1
+L=8 Mo=95 count=1024 example(n=15): 2K1 3K1 K3 K2 K2 1 1 1
+L=8 Mo=97 count=1344 example(n=15): 2K1 3K1 K3 2K1 K2 1 1 1
+L=8 Mo=99 count=976 example(n=15): 2K1 3K1 K3 2K1 2K1 1 1 1
+L=9 Mo=5 count=54 example(n=14): K3 1 1 2K1 K2 1 K2 1 1
+L=9 Mo=7 count=216 example(n=14): K3 1 1 K2 K2 1 K2 1 1
+L=9 Mo=9 count=162 example(n=15): K2 K3 1 1 2K1 K2 K2 1 1
+L=9 Mo=11 count=324 example(n=13): K2 2K1 2K1 1 1 K2 1 1 1
+L=9 Mo=13 count=522 example(n=12): K2 2K1 1 1 K2 1 1 1 1
+L=9 Mo=15 count=1116 example(n=12): K2 K2 1 1 K2 1 1 1 1
+L=9 Mo=17 count=1746 example(n=12): 2K1 K2 1 1 K2 1 1 1 1
+L=9 Mo=19 count=1890 example(n=12): K2 2K1 1 K2 1 1 1 1 1
+L=9 Mo=21 count=2250 example(n=12): K2 K2 1 K2 1 1 1 1 1
+L=9 Mo=23 count=2628 example(n=12): 2K1 K2 1 K2 1 1 1 1 1
+L=9 Mo=25 count=3672 example(n=14): K3 1 K2 2K1 1 K2 1 1 1
+L=9 Mo=27 count=4014 example(n=14): 3K1 1 2K1 K2 1 K2 1 1 1
+L=9 Mo=29 count=4536 example(n=14): 3K1 1 K2 K2 1 K2 1 1 1
+L=9 Mo=31 count=5328 example(n=14): K3 K2 K2 1 1 K2 1 1 1
+L=9 Mo=33 count=5958 example(n=14): K3 2K1 K2 1 K2 1 1 1 1
+L=9 Mo=35 count=6966 example(n=14): K3 2K1 2K1 1 K2 1 1 1 1
+L=9 Mo=37 count=7812 example(n=14): K3 2K1 1 K2 K2 1 1 1 1
+L=9 Mo=39 count=8424 example(n=14): 3K1 2K1 K2 1 K2 1 1 1 1
+L=9 Mo=41 count=8766 example(n=14): K2 3K1 2K1 K2 1 1 1 1 1
+L=9 Mo=43 count=10242 example(n=14): 2K1 2K1 3K1 K2 1 1 1 1 1
+L=9 Mo=45 count=10656 example(n=14): 2K1 3K1 2K1 K2 1 1 1 1 1
+L=9 Mo=47 count=11970 example(n=14): 2K1 3K1 2K1 2K1 1 1 1 1 1
+L=9 Mo=49 count=13356 example(n=14): 3K1 K2 K2 1 K2 1 1 1 1
+L=9 Mo=51 count=11862 example(n=14): K2 K3 K2 K2 1 1 1 1 1
+L=9 Mo=53 count=12150 example(n=14): K2 K3 2K1 K2 1 1 1 1 1
+L=9 Mo=55 count=15480 example(n=14): 2K1 K3 K2 K2 1 1 1 1 1
+L=9 Mo=57 count=16020 example(n=14): 2K1 K3 2K1 K2 1 1 1 1 1
+L=9 Mo=59 count=14796 example(n=14): 2K1 K3 2K1 2K1 1 1 1 1 1
+L=9 Mo=61 count=15912 example(n=16): K3 K3 K2 K2 1 K2 1 1 1
+L=9 Mo=63 count=14346 example(n=16): K3 K3 2K1 K2 1 K2 1 1 1
+L=9 Mo=65 count=14148 example(n=16): K3 K3 2K1 2K1 1 K2 1 1 1
+L=9 Mo=67 count=15156 example(n=16): 3K1 3K1 K2 K2 1 K2 1 1 1
+L=9 Mo=69 count=12834 example(n=16): K2 3K1 3K1 K2 K2 1 1 1 1
+L=9 Mo=71 count=14022 example(n=16): K3 2K1 3K1 K2 K2 1 1 1 1
+L=9 Mo=73 count=17244 example(n=16): 2K1 3K1 3K1 K2 K2 1 1 1 1
+L=9 Mo=75 count=15228 example(n=16): 2K1 3K1 3K1 2K1 K2 1 1 1 1
+L=9 Mo=77 count=12330 example(n=16): 3K1 2K1 3K1 K2 K2 1 1 1 1
+L=9 Mo=79 count=12726 example(n=16): 3K1 2K1 3K1 2K1 K2 1 1 1 1
+L=9 Mo=81 count=11358 example(n=16): K2 K3 3K1 K2 K2 1 1 1 1
+L=9 Mo=83 count=11304 example(n=16): K3 K2 K3 K2 K2 1 1 1 1
+L=9 Mo=85 count=12168 example(n=16): 2K1 K3 3K1 K2 K2 1 1 1 1
+L=9 Mo=87 count=9288 example(n=16): 2K1 K3 3K1 2K1 K2 1 1 1 1
+L=9 Mo=89 count=9198 example(n=16): 3K1 K2 K3 K2 K2 1 1 1 1
+L=9 Mo=91 count=10764 example(n=16): 3K1 K2 K3 2K1 K2 1 1 1 1
+L=9 Mo=93 count=9630 example(n=16): K2 K3 K3 K2 K2 1 1 1 1
+L=9 Mo=95 count=8514 example(n=16): K2 K3 K3 2K1 K2 1 1 1 1
+L=9 Mo=97 count=7614 example(n=16): 2K1 K3 K3 K2 K2 1 1 1 1
+L=9 Mo=99 count=6444 example(n=16): K2 3K1 K3 K2 K2 1 1 1 1
+L=10 Mo=7 count=60 example(n=15): K2 2K1 1 K2 1 K2 1 K2 1 1
+L=10 Mo=9 count=20 example(n=15): K2 K2 1 K2 1 K2 1 K2 1 1
+L=10 Mo=11 count=80 example(n=13): K2 2K1 1 1 1 K2 1 1 1 1
+L=10 Mo=13 count=320 example(n=13): K2 K2 1 1 1 K2 1 1 1 1
+L=10 Mo=15 count=820 example(n=13): 2K1 1 1 1 2K1 K2 1 1 1 1
+L=10 Mo=17 count=860 example(n=13): 2K1 2K1 1 1 1 K2 1 1 1 1
+L=10 Mo=19 count=1000 example(n=13): K2 2K1 1 1 K2 1 1 1 1 1
+L=10 Mo=21 count=2540 example(n=13): K2 K2 1 1 K2 1 1 1 1 1
+L=10 Mo=23 count=3380 example(n=13): K2 2K1 1 K2 1 1 1 1 1 1
+L=10 Mo=25 count=4000 example(n=13): K2 K2 1 K2 1 1 1 1 1 1
+L=10 Mo=27 count=5380 example(n=13): 2K1 K2 1 K2 1 1 1 1 1 1
+L=10 Mo=29 count=6880 example(n=15): K3 2K1 1 1 2K1 K2 1 1 1 1
+L=10 Mo=31 count=8540 example(n=15): K3 2K1 K2 1 1 K2 1 1 1 1
+L=10 Mo=33 count=11220 example(n=15): K3 2K1 2K1 1 1 K2 1 1 1 1
+L=10 Mo=35 count=12540 example(n=15): K3 1 K2 2K1 1 K2 1 1 1 1
+L=10 Mo=37 count=14020 example(n=15): 3K1 1 2K1 K2 1 K2 1 1 1 1
+L=10 Mo=39 count=16520 example(n=15): 3K1 1 K2 K2 1 K2 1 1 1 1
+L=10 Mo=41 count=18720 example(n=15): K3 K2 K2 1 1 K2 1 1 1 1
+L=10 Mo=43 count=21900 example(n=15): K3 2K1 K2 1 K2 1 1 1 1 1
+L=10 Mo=45 count=23960 example(n=15): K3 2K1 2K1 1 K2 1 1 1 1 1
+L=10 Mo=47 count=26880 example(n=15): K2 3K1 2K1 K2 1 1 1 1 1 1
+L=10 Mo=49 count=30840 example(n=15): 2K1 2K1 3K1 K2 1 1 1 1 1 1
+L=10 Mo=51 count=32600 example(n=15): 2K1 3K1 2K1 K2 1 1 1 1 1 1
+L=10 Mo=53 count=35300 example(n=15): 2K1 3K1 2K1 2K1 1 1 1 1 1 1
+L=10 Mo=55 count=37460 example(n=15): K3 K2 2K1 1 K2 1 1 1 1 1
+L=10 Mo=57 count=35660 example(n=15): K2 K3 K2 K2 1 1 1 1 1 1
+L=10 Mo=59 count=40220 example(n=15): K2 K3 2K1 K2 1 1 1 1 1 1
+L=10 Mo=61 count=46680 example(n=15): 2K1 K3 K2 K2 1 1 1 1 1 1
+L=10 Mo=63 count=46660 example(n=15): 2K1 K3 2K1 K2 1 1 1 1 1 1
+L=10 Mo=65 count=47620 example(n=15): 2K1 K3 2K1 2K1 1 1 1 1 1 1
+L=10 Mo=67 count=48260 example(n=17): K3 3K1 2K1 2K1 1 K2 1 1 1 1
+L=10 Mo=69 count=44080 example(n=17): K3 2K1 2K1 K3 1 K2 1 1 1 1
+L=10 Mo=71 count=46200 example(n=17): K3 K2 2K1 K3 1 K2 1 1 1 1
+L=10 Mo=73 count=52760 example(n=17): 2K1 2K1 3K1 3K1 1 K2 1 1 1 1
+L=10 Mo=75 count=50500 example(n=17): K3 3K1 K2 K2 1 K2 1 1 1 1
+L=10 Mo=77 count=50960 example(n=17): 3K1 3K1 2K1 K2 1 K2 1 1 1 1
+L=10 Mo=79 count=52620 example(n=17): K2 3K1 3K1 K2 K2 1 1 1 1 1
+L=10 Mo=81 count=47940 example(n=17): K2 3K1 3K1 2K1 K2 1 1 1 1 1
+L=10 Mo=83 count=50700 example(n=17): K3 2K1 3K1 K2 K2 1 1 1 1 1
+L=10 Mo=85 count=53900 example(n=17): K3 2K1 3K1 2K1 K2 1 1 1 1 1
+L=10 Mo=87 count=46400 example(n=17): K3 2K1 3K1 2K1 2K1 1 1 1 1 1
+L=10 Mo=89 count=45520 example(n=17): 3K1 2K1 3K1 K2 K2 1 1 1 1 1
+L=10 Mo=91 count=50500 example(n=17): K2 K3 3K1 K2 K2 1 1 1 1 1
+L=10 Mo=93 count=46400 example(n=17): K2 K3 3K1 2K1 K2 1 1 1 1 1
+L=10 Mo=95 count=46440 example(n=17): K3 K2 K3 K2 K2 1 1 1 1 1
+L=10 Mo=97 count=49860 example(n=17): K3 K2 K3 2K1 K2 1 1 1 1 1
+L=10 Mo=99 count=42320 example(n=17): K3 2K1 K2 K3 K2 1 1 1 1 1
+L=11 Mo=3 count=66 example(n=19): K3 1 K2 2K1 2K1 1 1 K3 K2 1 1
+L=11 Mo=7 count=330 example(n=16): K3 1 1 1 2K1 K2 1 K2 1 1 1
+L=11 Mo=9 count=814 example(n=16): K3 1 1 1 K2 K2 1 K2 1 1 1
+L=11 Mo=11 count=1056 example(n=17): K3 K2 1 1 1 K2 K2 K2 1 1 1
+L=11 Mo=13 count=2002 example(n=16): K3 1 1 1 2K1 2K1 1 K2 1 1 1
+L=11 Mo=15 count=5126 example(n=14): K2 2K1 1 1 1 K2 1 1 1 1 1
+L=11 Mo=17 count=8536 example(n=14): K2 K2 1 1 1 K2 1 1 1 1 1
+L=11 Mo=19 count=11352 example(n=14): 2K1 K2 1 1 1 K2 1 1 1 1 1
+L=11 Mo=21 count=16368 example(n=14): K2 2K1 1 1 K2 1 1 1 1 1 1
+L=11 Mo=23 count=22638 example(n=14): K2 K2 1 1 K2 1 1 1 1 1 1
+L=11 Mo=25 count=28754 example(n=14): K2 2K1 1 K2 1 1 1 1 1 1 1
+L=11 Mo=27 count=35882 example(n=14): K2 K2 1 K2 1 1 1 1 1 1 1
+L=11 Mo=29 count=43472 example(n=14): 2K1 K2 1 K2 1 1 1 1 1 1 1
+L=11 Mo=31 count=50776 example(n=16): K3 1 K2 2K1 1 1 K2 1 1 1 1
+L=11 Mo=33 count=61886 example(n=16): 3K1 1 2K1 K2 1 1 K2 1 1 1 1
+L=11 Mo=35 count=74514 example(n=16): 3K1 1 K2 K2 1 1 K2 1 1 1 1
+L=11 Mo=37 count=84062 example(n=16): K3 2K1 1 1 2K1 K2 1 1 1 1 1
+L=11 Mo=39 count=92378 example(n=16): K3 2K1 K2 1 1 K2 1 1 1 1 1
+L=11 Mo=41 count=107976 example(n=16): K3 2K1 2K1 1 1 K2 1 1 1 1 1
+L=11 Mo=43 count=126038 example(n=16): K2 K2 2K1 K2 1 K2 1 1 1 1 1
+L=11 Mo=45 count=140492 example(n=16): 3K1 2K1 K2 1 1 K2 1 1 1 1 1
+L=11 Mo=47 count=159500 example(n=16): K3 2K1 K2 1 K2 1 1 1 1 1 1
+L=11 Mo=49 count=177672 example(n=16): K3 2K1 2K1 1 K2 1 1 1 1 1 1
+L=11 Mo=51 count=185966 example(n=16): K2 3K1 2K1 K2 1 1 1 1 1 1 1
+L=11 Mo=53 count=203720 example(n=16): 2K1 2K1 3K1 K2 1 1 1 1 1 1 1
+L=11 Mo=55 count=227238 example(n=16): 2K1 3K1 2K1 K2 1 1 1 1 1 1 1
+L=11 Mo=57 count=245366 example(n=16): 2K1 3K1 2K1 2K1 1 1 1 1 1 1 1
+L=11 Mo=59 count=258390 example(n=16): K3 K2 2K1 1 K2 1 1 1 1 1 1
+L=11 Mo=61 count=264902 example(n=16): K2 K3 K2 K2 1 1 1 1 1 1 1
+L=11 Mo=63 count=279158 example(n=16): K2 K3 2K1 K2 1 1 1 1 1 1 1
+L=11 Mo=65 count=295174 example(n=16): 2K1 K3 K2 K2 1 1 1 1 1 1 1
+L=11 Mo=67 count=307626 example(n=16): 2K1 K3 2K1 K2 1 1 1 1 1 1 1
+L=11 Mo=69 count=313698 example(n=16): 2K1 K3 2K1 2K1 1 1 1 1 1 1 1
+L=11 Mo=71 count=320694 example(n=18): K3 2K1 2K1 1 2K1 K3 1 1 1 1 1
+L=11 Mo=73 count=341088 example(n=18): K3 1 2K1 3K1 K2 K2 1 1 1 1 1
+L=11 Mo=75 count=345048 example(n=18): K3 3K1 2K1 K2 1 K2 1 1 1 1 1
+L=11 Mo=77 count=330770 example(n=18): K3 3K1 2K1 2K1 1 K2 1 1 1 1 1
+L=11 Mo=79 count=340802 example(n=18): K3 2K1 2K1 K3 1 K2 1 1 1 1 1
+L=11 Mo=81 count=340626 example(n=18): K3 K2 2K1 K3 1 K2 1 1 1 1 1
+L=11 Mo=83 count=341000 example(n=18): K2 K2 3K1 K3 1 K2 1 1 1 1 1
+L=11 Mo=85 count=354926 example(n=18): K2 3K1 3K1 K2 K2 1 1 1 1 1 1
+L=11 Mo=87 count=334180 example(n=18): K2 3K1 3K1 2K1 K2 1 1 1 1 1 1
+L=11 Mo=89 count=323466 example(n=18): K3 2K1 3K1 K2 K2 1 1 1 1 1 1
+L=11 Mo=91 count=334818 example(n=18): K3 2K1 3K1 2K1 K2 1 1 1 1 1 1
+L=11 Mo=93 count=313786 example(n=18): K3 2K1 3K1 2K1 2K1 1 1 1 1 1 1
+L=11 Mo=95 count=298584 example(n=18): 3K1 2K1 3K1 K2 K2 1 1 1 1 1 1
+L=11 Mo=97 count=313060 example(n=18): K2 K3 3K1 K2 K2 1 1 1 1 1 1
+L=11 Mo=99 count=296186 example(n=18): K2 K3 3K1 2K1 K2 1 1 1 1 1 1

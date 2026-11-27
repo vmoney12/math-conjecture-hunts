@@ -1,0 +1,14 @@
+e9: tested=1332 violations=0 equality=1 equality-not-K23/U1=0
+e10_0: tested=1393 violations=0 equality=0 equality-not-K23/U1=0
+e10_1: tested=3683 violations=0 equality=0 equality-not-K23/U1=0
+e10_2: tested=1930 violations=0 equality=1 equality-not-K23/U1=0
+e10_3: tested=2719 violations=0 equality=0 equality-not-K23/U1=0
+e11: tested=90606 violations=0 equality=1 equality-not-K23/U1=0
+e12_0: tested=212288 violations=0 equality=1 equality-not-K23/U1=0
+e12_1: tested=310673 violations=0 equality=0 equality-not-K23/U1=0
+e12_2: tested=282206 violations=0 equality=0 equality-not-K23/U1=0
+e12_3: tested=338342 violations=0 equality=0 equality-not-K23/U1=0
+e13_0: tested=4932726 violations=0 equality=0 equality-not-K23/U1=0
+e13_1: tested=4993420 violations=0 equality=1 equality-not-K23/U1=0
+e13_2: tested=4922577 violations=0 equality=0 equality-not-K23/U1=0
+e13_3: tested=4575027 violations=0 equality=0 equality-not-K23/U1=0

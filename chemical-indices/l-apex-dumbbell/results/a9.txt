@@ -1,0 +1,7 @@
+n 9 l 0 maxW 120 count 1 : H?`D@`O
+n 9 l 1 maxW 113 count 1 : H?`D@`S
+n 9 l 2 maxW 106 count 1 : H?`@dPS
+n 9 l 3 maxW 94 count 1 : HCOcbQU
+n 9 l 4 maxW 82 count 2 : H?`@dPe HCQQThi
+n 9 l 5 maxW 72 count 1 : HCOceQd
+n 9 l 6 maxW 52 count 1 : HQhTQj~

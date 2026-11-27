@@ -1,0 +1,19 @@
+Fano (non-incidence, r=4): n=14 k=6 e=49 connected G,Gbar=True,True
+   char poly L(G)    = x*(x - 8)*(x**2 - 15*x + 42)**6
+   char poly L(Gbar) = x*(x - 6)*(x**2 - 13*x + 28)**6
+   mu_k(G) = 11.274917217635374849, mu_k(Gbar) = 10.274917217635374849, product = 115.8488410468952478806568 vs n(n-k) = 112  -> violation: True
+   graph6: M????|f]\Vunr^s~_
+   closed form check: True  63+7*sqrt57 - 112 = 3.84884104689525
+two-block m=10: n=20 k=9 e=95 connected G,Gbar=True,True
+   char poly L(G)    = x*(x - 15)**8*(x - 10)*(x - 5)**8*(x**2 - 20*x + 50)
+   char poly L(Gbar) = x*(x - 15)**8*(x - 10)*(x - 5)**8*(x**2 - 20*x + 50)
+   mu_k(G) = 15.000000000000000000, mu_k(Gbar) = 15.000000000000000000, product = 225.0 vs n(n-k) = 220  -> violation: True
+   graph6: S???????Fo^@}B}B~@wN~@~{F~wN~wN~{
+two-block m=12: n=24 k=11 e=138 connected G,Gbar=True,True
+   char poly L(G)    = x*(x - 18)**10*(x - 12)*(x - 6)**10*(x**2 - 24*x + 72)
+   char poly L(Gbar) = x*(x - 18)**10*(x - 12)*(x - 6)**10*(x**2 - 24*x + 72)
+   mu_k(G) = 18.000000000000000000, mu_k(Gbar) = 18.000000000000000000, product = 324.0 vs n(n-k) = 312  -> violation: True
+   graph6: W???????????~?~?~_^wF~?~{BwF~wF~{B~~?~~wF~~_^~~
+two-block m=8: n=16 k=7 mu_7(G) = 12, mu_7(Gbar) = 12, product = 144 = n(n-k) = 144: True; no universal vertex in G or Gbar: True
+   char poly L(G) = x*(x - 12)**6*(x - 8)*(x - 4)**6*(x**2 - 16*x + 32); G isomorphic to Gbar: True
+ALL CONFIRMED

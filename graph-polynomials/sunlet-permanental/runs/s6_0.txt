@@ -1,0 +1,1 @@
+target KhEKA?_C?O?_ n=12 m=12 sum d^2=60 | graphs 7563 same m and sum d^2 1042 | same psi(L) 0 same psi(Q) 0 both 0 (includes the target itself)

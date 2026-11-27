@@ -1,0 +1,6 @@
+L=3 n=10 m=13 lambda2=2.618033988750 mu1=4.655442381550 mu1-2-lambda2=+0.037408392800 q=163627/62500 #A-roots>q=2 #L-roots>q+2=1 -> no certified violation
+L=4 n=11 m=14 lambda2=2.641186476193 mu1=4.618033988750 mu1-2-lambda2=-0.023152487443 q=528237/200000 #A-roots>q=2 #L-roots>q+2=0 -> VIOLATES lambda2 <= mu1-2 (certified)
+   charpoly A: x*(x + 1)**2*(x + 2)*(x**3 - 3*x**2 - x + 5)*(x**4 - x**3 - 5*x**2 + x + 2)
+   charpoly L: x*(x - 4)**2*(x**2 - 7*x + 11)*(x**2 - 4*x + 2)*(x**4 - 9*x**3 + 25*x**2 - 22*x + 2)
+L=5 n=12 m=15 lambda2=2.651093408937 mu1=4.599420781086 mu1-2-lambda2=-0.051672627851 q=662773/250000 #A-roots>q=2 #L-roots>q+2=0 -> VIOLATES lambda2 <= mu1-2 (certified)
+L=6 n=13 m=16 lambda2=2.655442381550 mu1=4.590214792609 mu1-2-lambda2=-0.065227588941 q=2655441/1000000 #A-roots>q=2 #L-roots>q+2=0 -> VIOLATES lambda2 <= mu1-2 (certified)

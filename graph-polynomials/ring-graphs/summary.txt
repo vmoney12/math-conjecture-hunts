@@ -1,0 +1,10 @@
+Zero-divisor graph Gamma(Z_n), independence polynomial (Rather 2606.04789 Conj 1: unimodal):
+n=4..400: SUMMARY n in 4 400 graphs 320 nonunimodal 0 [] non-log-concave 0
+n=401..1500: SUMMARY graphs 939 nonunimodal 0 non-log-concave 0
+n=1501..3500: SUMMARY n in 1501 3500 graphs 1750 nonunimodal 0 [] non-log-concave 0
+n=3501..6000: partial run (time cap), no non-unimodal or non-log-concave n printed
+
+Co-maximal graph Gamma(Z_n), domination polynomial (Rather 2603.08867 Question 1: log-concave?):
+n=2..400: SUMMARY n in 2 400 checked 399 skipped(r>maxr) 0 non-LC 0 [] non-unimodal 0 []
+n=401..2500 (n with at most 4 prime factors; skips 2310): SUMMARY n in 401 2500 checked 2099 skipped(r>maxr) 1 non-LC 0 [] non-unimodal 0 []
+n=2501..5200: partial run (time cap), no non-log-concave n printed

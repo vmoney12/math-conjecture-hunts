@@ -1,0 +1,12 @@
+t= 1 n= 5: violation for alpha in (0.0001, 0.3693), contiguous=True, max gap 0.02078
+t= 2 n= 6: violation for alpha in (0.0001, 0.3454), contiguous=True, max gap 0.03890
+t= 3 n= 7: violation for alpha in (0.0001, 0.3249), contiguous=True, max gap 0.05460
+t= 4 n= 8: violation for alpha in (0.0001, 0.3074), contiguous=True, max gap 0.06820
+t= 5 n= 9: violation for alpha in (0.0001, 0.2923), contiguous=True, max gap 0.08003
+t= 6 n=10: violation for alpha in (0.0001, 0.2792), contiguous=True, max gap 0.09039
+t= 7 n=11: violation for alpha in (0.0001, 0.2677), contiguous=True, max gap 0.09951
+t= 8 n=12: violation for alpha in (0.0001, 0.2575), contiguous=True, max gap 0.10759
+t= 9 n=13: violation for alpha in (0.0001, 0.2484), contiguous=True, max gap 0.11481
+t=10 n=14: violation for alpha in (0.0001, 0.2402), contiguous=True, max gap 0.12128
+t=11 n=15: violation for alpha in (0.0001, 0.2328), contiguous=True, max gap 0.12711
+t=12 n=16: violation for alpha in (0.0001, 0.2260), contiguous=True, max gap 0.13241

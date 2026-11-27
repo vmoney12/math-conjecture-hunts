@@ -1,0 +1,20 @@
+na=213549 nb=151002
+ONE n=3
+ONE n=5
+ONE n=7
+ONE n=35
+ONE n=37
+ONE n=217
+ONE n=590
+ONE n=7439
+ONE n=10381
+ONE n=7872413
+ONE n=75179236
+DONE [1,1000000000] ones=11 zeros=0
+
+real	2m26.668s
+user	2m23.073s
+sys	0m1.893s
+block to 989855744: ones=11 zeros=0 min=5 at 984149186, mean in block 26.01
+block to 998244352: ones=11 zeros=0 min=5 at 990406334, mean in block 26.02
+block to 1000000000: ones=11 zeros=0 min=4 at 998434851, mean in block 26.03

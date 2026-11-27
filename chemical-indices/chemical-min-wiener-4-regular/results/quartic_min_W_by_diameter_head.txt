@@ -1,0 +1,21 @@
+n 9: diam 2 count 16 minW 54
+n 10: diam 2 count 24 minW 70
+n 11: diam 2 count 37 minW 88
+n 12: diam 2 count 26 minW 108
+n 13: diam 2 count 10 minW 130
+n 14: diam 2 count 1 minW 154
+n 15: diam 2 count 1 minW 180
+n 16: diam 3 count 6383913 minW 210
+n 17: diam 3 count 55831405 minW 247
+== n 16
+diam 3 count 6383913 minW 210
+diam 4 count 1647078 minW 223
+diam 5 count 6224 minW 256
+diam 6 count 202 minW 296
+diam 7 count 1 minW 384
+== n 17
+diam 3 count 55831405 minW 247
+diam 4 count 30291536 minW 257
+diam 5 count 96504 minW 288
+diam 6 count 2156 minW 332
+diam 7 count 33 minW 392

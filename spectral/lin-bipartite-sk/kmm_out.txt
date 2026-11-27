@@ -1,0 +1,10 @@
+G?zTb_ iso Q3: True
+G?zTb_ iso K44-M: True
+I?BvUqw]? iso K55-M: True
+r=3 n=6 eig=[(9, 1), (0, 2), (-1, 1), (-4, 2)]  S2=9  2n-4=8  equal=False
+r=4 n=8 eig=[(12, 1), (0, 4), (-4, 3)]  S2=12  2n-4=12  equal=True
+r=5 n=10 eig=[(15, 1), (1, 1), (0, 4), (-4, 4)]  S2=16  2n-4=16  equal=True
+r=6 n=12 eig=[(18, 1), (2, 1), (0, 5), (-4, 5)]  S2=20  2n-4=20  equal=True
+r=7 n=14 eig=[(21, 1), (3, 1), (0, 6), (-4, 6)]  S2=24  2n-4=24  equal=True
+r=8 n=16 eig=[(24, 1), (4, 1), (0, 7), (-4, 7)]  S2=28  2n-4=28  equal=True
+r=9 n=18 eig=[(27, 1), (5, 1), (0, 8), (-4, 8)]  S2=32  2n-4=32  equal=True

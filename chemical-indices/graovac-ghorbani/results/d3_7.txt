@@ -1,0 +1,19 @@
+n 7 graphs 64
+m 6 all max 5.004087722256 cnt 1 : F?`cg
+m 6 all min 4.530949869459 cnt 1 : FCQb?
+m 7 all max 5.664348978051 cnt 1 : F?osW
+m 7 all min 4.666666666667 cnt 1 : FCp`_
+m 7 mindeg>=2 max 4.666666666667 cnt 1 : FCp`_
+m 7 mindeg>=2 min 4.666666666667 cnt 1 : FCp`_
+m 8 all max 6.083062802275 cnt 1 : FCRV?
+m 8 all min 4.868703212735 cnt 1 : FCQrO
+m 8 mindeg>=2 max 5.575974020453 cnt 2 : FCR`o FCpb_
+m 8 mindeg>=2 min 4.868703212735 cnt 1 : FCQrO
+m 9 all max 6.779257531797 cnt 1 : FCZTO
+m 9 all min 5.248655564138 cnt 1 : FEhe_
+m 9 mindeg>=2 max 6.779257531797 cnt 1 : FCZTO
+m 9 mindeg>=2 min 5.248655564138 cnt 1 : FEhe_
+m 10 all max 6.990187582826 cnt 1 : FEhuO
+m 10 all min 6.600918046835 cnt 1 : FQjR_
+m 10 mindeg>=2 max 6.990187582826 cnt 1 : FEhuO
+m 10 mindeg>=2 min 6.600918046835 cnt 1 : FQjR_

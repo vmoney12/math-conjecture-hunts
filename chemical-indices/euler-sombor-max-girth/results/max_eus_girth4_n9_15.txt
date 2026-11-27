@@ -1,0 +1,7 @@
+n=9 girth=4 graphs=6 maxEUS=156.204993518 maximisers=1 : H?B~vrw
+n=10 girth=4 graphs=13 maxEUS=216.506350946 maximisers=1 : I?B~vrw}?
+n=11 girth=4 graphs=13 maxEUS=286.181760425 maximisers=1 : J??F~z{~Fw?
+n=12 girth=4 graphs=30 maxEUS=374.122974435 maximisers=1 : K??F~z{~Fw^_
+n=13 girth=4 graphs=75 maxEUS=473.315962123 maximisers=1 : L???F~}~f{^o~_
+n=14 girth=4 graphs=159 maxEUS=594.093426996 maximisers=1 : M???F~}~f{^o~_~_?
+n=15 girth=4 graphs=442 maxEUS=728.000000000 maximisers=1 : N????B~~v}^w~o~o^w?

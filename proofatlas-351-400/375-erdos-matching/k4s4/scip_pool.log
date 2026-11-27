@@ -1,0 +1,1 @@
+pool-SCIP k=4 s=4 n=21: optimal obj=3876.0 bound=3876.000 conj=3876 t=631s

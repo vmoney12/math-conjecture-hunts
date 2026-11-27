@@ -1,0 +1,12 @@
+n=2 connected=1 with_eig_below_-2=0 closest_below=-1000000000.000000 at -
+n=3 connected=2 with_eig_below_-2=0 closest_below=-1000000000.000000 at -
+n=4 connected=5 with_eig_below_-2=1 closest_below=-2.383185 at (K1 v (K1 + (K1 v K1)))
+n=5 connected=12 with_eig_below_-2=6 closest_below=-2.384427 at ((K1 + K1) v (K1 + (K1 v K1)))
+n=6 connected=33 with_eig_below_-2=23 closest_below=-2.222308 at (K1 v (K1 + (K1 v K1) + (K1 v K1)))
+n=7 connected=90 with_eig_below_-2=76 closest_below=-2.222681 at ((K1 + K1) v (K1 + (K1 v K1) + (K1 v K1)))
+n=8 connected=261 with_eig_below_-2=240 closest_below=-2.155041 at (K1 v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+n=9 connected=766 with_eig_below_-2=737 closest_below=-2.155190 at ((K1 + K1) v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+n=10 connected=2312 with_eig_below_-2=2271 closest_below=-2.118719 at (K1 v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+n=11 connected=7068 with_eig_below_-2=7013 closest_below=-2.118791 at ((K1 + K1) v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+n=12 connected=21965 with_eig_below_-2=21889 closest_below=-2.096094 at (K1 v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+n=13 connected=68954 with_eig_below_-2=68854 closest_below=-2.096134 at ((K1 + K1) v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1) + (K1 v K1) + (K1 v K1)))

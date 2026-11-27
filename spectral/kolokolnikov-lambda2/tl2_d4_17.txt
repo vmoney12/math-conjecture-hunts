@@ -1,0 +1,2 @@
+trees=24894 bethe_lambda2=0.208712152522 near(>=0.9 bethe)=1 at_or_above_bethe=1
+  0.208712152522 PiQ?GGC_??_A?C_???G?A??O

@@ -1,0 +1,9 @@
+n=5 graphs=21 nu1>nu0 violations=0 (max nu1-nu0=0.000000000 at DF{) equality=5
+n=6 graphs=112 nu1>nu0 violations=0 (max nu1-nu0=-0.000000000 at E?~w) equality=14
+n=7 graphs=853 nu1>nu0 violations=0 (max nu1-nu0=-0.000000000 at F?B~w) equality=46
+n=8 graphs=11117 nu1>nu0 violations=0 (max nu1-nu0=-0.000000000 at G??F~{) equality=201
+n=9 graphs=261080 nu1>nu0 violations=0 (max nu1-nu0=-0.000000000 at H???F~~) equality=1268
+n=10 graphs=2931724 nu1>nu0 violations=0 (max nu1-nu0=-0.000000000 at I????B~~w) equality=3604
+n=10 graphs=2708143 nu1>nu0 violations=0 (max nu1-nu0=0.000000000 at I??CAB~~w) equality=3273
+n=10 graphs=3017224 nu1>nu0 violations=0 (max nu1-nu0=0.000000000 at I??EEB~~w) equality=3549
+n=10 graphs=3059480 nu1>nu0 violations=0 (max nu1-nu0=0.000000000 at I??FFB~~w) equality=3365

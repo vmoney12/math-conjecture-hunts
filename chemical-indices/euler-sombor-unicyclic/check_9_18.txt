@@ -1,0 +1,10 @@
+n 9 graphs 185 max 48.280063860562 formula 48.280063860562 diff -7.11e-15 maximisers 1 structured 1 both 1
+n 10 graphs 475 max 51.934865874544 formula 51.934865874544 diff 7.11e-15 maximisers 2 structured 2 both 2
+n 11 graphs 1231 max 57.254520685861 formula 57.254520685861 diff 0.00e+00 maximisers 1 structured 1 both 1
+n 12 graphs 3232 max 64.373418480749 formula 64.373418480749 diff 0.00e+00 maximisers 2 structured 2 both 2
+n 13 graphs 8506 max 68.028220494732 formula 68.028220494732 diff 0.00e+00 maximisers 7 structured 7 both 7
+n 14 graphs 22565 max 73.347875306048 formula 73.347875306048 diff 1.42e-14 maximisers 3 structured 3 both 3
+n 15 graphs 60077 max 80.466773100936 formula 80.466773100936 diff 2.84e-14 maximisers 5 structured 5 both 5
+n 16 graphs 160629 max 84.121575114919 formula 84.121575114919 diff 4.26e-14 maximisers 19 structured 19 both 19
+n 17 graphs 430724 max 89.441229926235 formula 89.441229926235 diff 2.84e-14 maximisers 11 structured 11 both 11
+n 18 graphs 1158502 max 96.560127721123 formula 96.560127721123 diff 2.84e-14 maximisers 12 structured 12 both 12

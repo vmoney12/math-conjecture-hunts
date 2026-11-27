@@ -1,0 +1,1 @@
+maxsat-target split [stratified,g4] k=5 s=4 n=26: PROVED, core lower bound 23276 >= 23276, so max <= 42504 <= conj=42504 pool=5502 t=1337s

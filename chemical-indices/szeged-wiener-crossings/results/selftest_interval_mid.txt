@@ -1,0 +1,25 @@
+M=134890 mods=[(('KC', 514002), 0), (('MP', 353, 198), 39545)] alpha=0.21 exact=-1.082462989e+12 interval width/|h|=1.6e-04 contains exact
+M=134890 mods=[(('KC', 514002), 0), (('MP', 353, 198), 39545)] alpha=0.58 exact=-6.474798254e+13 interval width/|h|=4.3e-04 contains exact
+M=134890 mods=[(('KC', 514002), 0), (('MP', 353, 198), 39545)] alpha=0.9 exact=-1.660977067e+15 interval width/|h|=1.2e-03 contains exact
+M=68988 mods=[(('KC', 483452), 0), (('MP', 318, 238), 12338)] alpha=0.21 exact=-5.158906782e+11 interval width/|h|=1.3e-04 contains exact
+M=68988 mods=[(('KC', 483452), 0), (('MP', 318, 238), 12338)] alpha=0.58 exact=-2.25945207e+13 interval width/|h|=3.9e-04 contains exact
+M=68988 mods=[(('KC', 483452), 0), (('MP', 318, 238), 12338)] alpha=0.9 exact=-4.257478525e+14 interval width/|h|=1.2e-03 contains exact
+M=183021 mods=[(('KC', 139317), 0), (('MP', 64, 1777), 56282)] alpha=0.21 exact=-6.31941133e+11 interval width/|h|=2.0e-04 contains exact
+M=183021 mods=[(('KC', 139317), 0), (('MP', 64, 1777), 56282)] alpha=0.58 exact=-9.427288337e+12 interval width/|h|=2.3e-03 contains exact
+M=183021 mods=[(('KC', 139317), 0), (('MP', 64, 1777), 56282)] alpha=0.9 exact=3.253012476e+15 interval width/|h|=4.5e-04 contains exact
+M=159621 mods=[(('KC', 352353), 0), (('MP', 66, 2258), 18313)] alpha=0.21 exact=-1.028030616e+12 interval width/|h|=1.8e-04 contains exact
+M=159621 mods=[(('KC', 352353), 0), (('MP', 66, 2258), 18313)] alpha=0.58 exact=1.270908072e+13 interval width/|h|=2.5e-03 contains exact
+M=159621 mods=[(('KC', 352353), 0), (('MP', 66, 2258), 18313)] alpha=0.9 exact=1.004505192e+16 interval width/|h|=2.2e-04 contains exact
+M=161285 mods=[(('KC', 967017), 0), (('MP', 309, 508), 15496)] alpha=0.21 exact=-2.68596143e+12 interval width/|h|=1.5e-04 contains exact
+M=161285 mods=[(('KC', 967017), 0), (('MP', 309, 508), 15496)] alpha=0.58 exact=-1.472971962e+14 interval width/|h|=4.8e-04 contains exact
+M=161285 mods=[(('KC', 967017), 0), (('MP', 309, 508), 15496)] alpha=0.9 exact=-3.411063106e+15 interval width/|h|=1.5e-03 contains exact
+M=108520 mods=[(('KC', 757911), 0), (('MP', 318, 254), 82658)] alpha=0.21 exact=-1.361743929e+12 interval width/|h|=1.3e-04 contains exact
+M=108520 mods=[(('KC', 757911), 0), (('MP', 318, 254), 82658)] alpha=0.58 exact=-8.98163674e+13 interval width/|h|=3.1e-04 contains exact
+M=108520 mods=[(('KC', 757911), 0), (('MP', 318, 254), 82658)] alpha=0.9 exact=-2.420325484e+15 interval width/|h|=8.2e-04 contains exact
+M=153987 mods=[(('KC', 331821), 0), (('MP', 43, 2281), 13000)] alpha=0.21 exact=-8.628022684e+11 interval width/|h|=1.8e-04 contains exact
+M=153987 mods=[(('KC', 331821), 0), (('MP', 43, 2281), 13000)] alpha=0.58 exact=-1.826350118e+13 interval width/|h|=1.5e-03 contains exact
+M=153987 mods=[(('KC', 331821), 0), (('MP', 43, 2281), 13000)] alpha=0.9 exact=3.782143766e+15 interval width/|h|=4.9e-04 contains exact
+M=84910 mods=[(('KC', 539499), 0), (('MP', 93, 2215), 37960)] alpha=0.21 exact=-9.953145669e+11 interval width/|h|=1.1e-04 contains exact
+M=84910 mods=[(('KC', 539499), 0), (('MP', 93, 2215), 37960)] alpha=0.58 exact=8.202375569e+13 interval width/|h|=1.8e-04 contains exact
+M=84910 mods=[(('KC', 539499), 0), (('MP', 93, 2215), 37960)] alpha=0.9 exact=2.028436591e+16 interval width/|h|=4.7e-05 contains exact
+contained 24 of 24

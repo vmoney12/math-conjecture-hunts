@@ -1,0 +1,15 @@
+1a sqrt(x+y)                       case i: g(2,2)=-0.0226  min_x g(1,x)-g(1,2)=+0.0000  move delta=+0.0319  broken 0/18
+1b 1/sqrt(x+y)                     case i: g(2,2)=+0.0138  min_x g(1,x)-g(1,2)=-0.2190  move delta=-0.0246  broken 18/18  first n=7 k=3 bound 3.073692 min 3.024564 FhI?G
+5a sqrt2*pi*(x2+y2)/(x+y)          case i: g(2,2)=-0.8886  min_x g(1,x)-g(1,2)=+0.0000  move delta=+1.0367  broken 0/18
+5b pi*sqrt(2)*sqrt((x2+y2))/(x+y)  case i: g(2,2)=-0.1244  min_x g(1,x)-g(1,2)=+0.0000  move delta=+0.1387  broken 0/18
+6a pi/2*((x2+y2)/(x+y))^2          case i: g(2,2)=-0.8168  min_x g(1,x)-g(1,2)=+0.0000  move delta=+1.1188  broken 0/18
+10a sqrt(xy)                       case iii: g(2,2)=+0.1010  min_x g(1,x)-g(1,2)=-0.2400  move delta=-0.1317  broken 18/18  first n=7 k=3 bound 11.591110 min 11.327805 FhI?G
+10b 1/sqrt(xy)                     case iii: g(2,2)=+0.0168  min_x g(1,x)-g(1,2)=-0.2472  move delta=-0.0380  broken 18/18  first n=7 k=3 bound 3.346065 min 3.270056 FhI?G
+11 (x+y)^2                         case iii: g(2,2)=+2.0000  min_x g(1,x)-g(1,2)=-4.0000  move delta=-2.0000  broken 18/18  first n=7 k=3 bound 102.000000 min 98.000000 FhI?G
+12 x+y+xy                          case iii: g(2,2)=+1.0000  min_x g(1,x)-g(1,2)=-2.0000  move delta=-1.0000  broken 18/18  first n=7 k=3 bound 48.000000 min 46.000000 FhI?G
+13a sqrt((x+y)xy)                  case iii: g(2,2)=+0.3940  min_x g(1,x)-g(1,2)=-0.8566  move delta=-0.4626  broken 18/18  first n=7 k=3 bound 23.780146 min 22.854919 FhI?G
+13b 1/sqrt((x+y)xy)                case iii: g(2,2)=+0.0209  min_x g(1,x)-g(1,2)=-0.2197  move delta=-0.0521  broken 18/18  first n=7 k=3 bound 1.772467 min 1.668173 FhI?G
+14a e^sqrt(x+y)                    case iii: g(2,2)=+0.2586  min_x g(1,x)-g(1,2)=-0.4891  move delta=-0.2306  broken 18/18  first n=7 k=3 bound 45.026108 min 44.564927 FhI?G
+14b e^(1/sqrt(x+y))                case iii: g(2,2)=+0.0250  min_x g(1,x)-g(1,2)=-0.3330  move delta=-0.0478  broken 18/18  first n=7 k=3 bound 10.035781 min 9.940146 FhI?G
+15a e^(1/x2+1/y2)                  case iii: g(2,2)=+0.0277  min_x g(1,x)-g(1,2)=-0.3262  move delta=-0.2388  broken 18/18  first n=7 k=3 bound 14.775798 min 14.298172 FhI?G
+15b e^(1/x+1/y)                    case iii: g(2,2)=+0.0641  min_x g(1,x)-g(1,2)=-0.6538  move delta=-0.2707  broken 18/18  first n=7 k=3 bound 20.347995 min 19.806564 FhI?G

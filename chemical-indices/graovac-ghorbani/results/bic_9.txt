@@ -1,0 +1,5 @@
+n 9 graphs 797
+m 10 all max 8.855796424561 cnt 1 : H???EB~
+m 10 all min 5.916079783100 cnt 1 : H?BDAow
+m 10 mindeg>=2 max 7.071067811865 cnt 1 : H?`DA_{
+m 10 mindeg>=2 min 5.916079783100 cnt 1 : H?BDAow

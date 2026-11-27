@@ -1,0 +1,5 @@
+n 11 graphs 1806
+m 11 all max 9.948996464953 cnt 1 : J??????wC~_
+m 11 all min 6.222539674442 cnt 1 : J?AEB?oE?W?
+m 11 mindeg>=2 max 6.222539674442 cnt 1 : J?AEB?oE?W?
+m 11 mindeg>=2 min 6.222539674442 cnt 1 : J?AEB?oE?W?

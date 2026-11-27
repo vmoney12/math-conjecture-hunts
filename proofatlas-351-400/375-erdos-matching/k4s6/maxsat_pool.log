@@ -1,0 +1,17 @@
+maxsat k=4 s=6 n=29: max=17550 conj=17550 pool=5844 t=93s
+maxsat k=4 s=6 n=30: max=17550 conj=17550 pool=5844 t=180s
+maxsat k=4 s=6 n=31: max=18815 conj=18815 pool=5844 t=209s
+maxsat k=4 s=6 n=32: max=21010 conj=21010 pool=5844 t=166s
+maxsat k=4 s=6 n=33: max=23370 conj=23370 pool=5844 t=149s
+maxsat k=4 s=6 n=34: max=25901 conj=25901 pool=5844 t=134s
+maxsat k=4 s=6 n=35: max=28609 conj=28609 pool=5844 t=120s
+maxsat k=4 s=6 n=36: max=31500 conj=31500 pool=5844 t=110s
+maxsat k=4 s=6 n=37: max=34580 conj=34580 pool=5844 t=96s
+maxsat k=4 s=6 n=38: max=37855 conj=37855 pool=5844 t=87s
+maxsat k=4 s=6 n=39: max=41331 conj=41331 pool=5844 t=87s
+maxsat k=4 s=6 n=40: max=45014 conj=45014 pool=5844 t=83s
+maxsat k=4 s=6 n=41: max=48910 conj=48910 pool=5844 t=81s
+maxsat k=4 s=6 n=42: max=53025 conj=53025 pool=5844 t=84s
+maxsat k=4 s=6 n=43: max=57365 conj=57365 pool=5844 t=82s
+maxsat k=4 s=6 n=44: max=61936 conj=61936 pool=5844 t=81s
+maxsat k=4 s=6 n=45: max=66744 conj=66744 pool=5844 t=81s

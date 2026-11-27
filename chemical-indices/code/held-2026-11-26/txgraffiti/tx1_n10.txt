@@ -1,0 +1,1 @@
+graphs=11716571 violations=0 min slack (alpha*Delta-a-R)=1 at I?ABA_gc?

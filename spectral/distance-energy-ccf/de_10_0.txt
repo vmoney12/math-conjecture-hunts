@@ -1,0 +1,39 @@
+n=10 maxED=65.5553627417 I??ED@OJ?
+conj3 minslack=0.0000000000 IUZurzmmo
+conj5 minslack=-0.1312395047 ICZUmnVtw
+conj6 minslack=1.4326855346 I^~~~~~~w
+m=9 count=48 maxED=65.5553627417 I??ED@OJ?
+m=10 count=224 maxED=62.6614656259 I?AEB?WKG
+m=11 count=889 maxED=62.1710585603 I?`CR?oe?
+m=12 count=3314 maxED=59.1502679905 I?`CR?oe_
+m=13 count=9361 maxED=56.8631832383 I?`D@`STG
+m=14 count=25291 maxED=54.4676928231 I?aJAaKj?
+m=15 count=54290 maxED=51.9467474300 I?aJAaKjG
+m=16 count=110452 maxED=50.0894735546 I?aJAakjG
+m=17 count=185720 maxED=46.1844304117 ICOcbQUdg
+m=18 count=292143 maxED=44.2367268376 ICOe`ZQsg
+m=19 count=422293 maxED=41.8862463431 I?`DBht\W
+m=20 count=532580 maxED=40.2171358360 I?bBCy\fW
+m=21 count=639167 maxED=40.0387759693 I?ouVBJqw
+m=22 count=654632 maxED=38.1193092888 I?ouUVJiw
+m=23 count=643196 maxED=37.7183860147 ICdcsuZuo
+m=24 count=607859 maxED=35.9871397881 ICdcsuZuw
+m=25 count=529786 maxED=34.8003966712 ICdcsvZuw
+m=26 count=427268 maxED=33.5817145487 ICdcuvZuw
+m=27 count=319447 maxED=31.8554414570 I?qtlmvlw
+m=28 count=210610 maxED=31.0403304138 ICZUmnVtw
+m=29 count=125220 maxED=29.7139569001 IQil\]nzo
+m=30 count=69953 maxED=29.1082177219 I?zfF~}~_
+m=31 count=37539 maxED=28.5593469874 I?zf~z{{w
+m=32 count=19333 maxED=28.2122761371 I?~vfz}~_
+m=33 count=8922 maxED=28.0000000000 I?~vf~}~_
+m=34 count=3611 maxED=27.0904020419 IFzf~z{~_
+m=35 count=1548 maxED=26.2387673812 IFzf~z{~o
+m=36 count=569 maxED=25.6619037897 IFzf~z{~w
+m=37 count=195 maxED=24.4831121962 IFzf~z}~w
+m=38 count=71 maxED=23.4477713495 IFzf~z~~w
+m=39 count=30 maxED=22.5830052443 IFzf~~~~w
+m=40 count=11 maxED=21.2202826814 IE~v~~~~w
+m=41 count=5 maxED=20.5353323286 I]y~~~~~w
+m=42 count=4 maxED=20.0000000000 IF~~~~~~w
+m=44 count=1 maxED=18.4339811321 I^~~~~~~w

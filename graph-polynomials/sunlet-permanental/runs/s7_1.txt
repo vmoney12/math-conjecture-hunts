@@ -1,0 +1,2 @@
+MATCH L=1 Q=1 M???C@?GC_X?X?Ga?
+target MhCKK@?G?_@?@??_? n=14 m=14 sum d^2=70 | graphs 269881 same m and sum d^2 13428 | same psi(L) 1 same psi(Q) 1 both 1 (includes the target itself)

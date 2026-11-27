@@ -1,0 +1,5 @@
+a(0..40): 1 2 2 3 2 2 3 2 3 3 2 2 3 3 3 3 2 2 4 5 2 5 4 5 7 3 1 1 4 4 6 4 1 4 4 3 5 6 5 6 4
+zeros: []
+ones count: 57
+ones not on Sun's list: [254702, 283457]
+listed but a(n)!=1: []

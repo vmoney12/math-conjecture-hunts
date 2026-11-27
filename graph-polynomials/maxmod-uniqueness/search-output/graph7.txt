@@ -1,0 +1,9 @@
+graphs 1044 distinct I 152
+10.3318514127 | 1 7 11 1 | FQhV_ FQjR_
+9.4969973395 | 1 7 15 11 1 | FCOf?
+9.2553549275 | 1 7 10 1 | FEhvO FEhuo FEhto FQjdo FQjV_
+8.2908593694 | 1 7 15 10 1 | FCQb?
+8.1568560615 | 1 7 9 1 | FEhvo FEhvg FEhuw FEhtw FEh}o
+7.1842101292 | 1 7 14 9 1 | F?qbO F?q`o FCQf? FCQeG FCQU_
+7.0236362865 | 1 7 8 1 | FEhvw FEjvo FEjvg FEjvW FEjuw
+6.8541019662 | 1 7 1 | F^~~w

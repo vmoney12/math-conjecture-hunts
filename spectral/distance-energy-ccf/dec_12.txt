@@ -1,0 +1,17 @@
+n=12 complements read 403904696, connected 403898973
+conj5 minslack=-0.0000000000 (complement K?`@?aGP@CAG)
+conj6 minslack=0.0000000000 (complement K???????????)
+  e=12 conj5 minslack -0.000000
+  e=13 conj5 minslack 0.610848
+  e=14 conj5 minslack 0.856667
+  e=15 conj5 minslack 0.650054
+  e=16 conj5 minslack 0.672656
+  e=17 conj5 minslack 0.387265
+  e=18 conj5 minslack 0.000000
+  e=19 conj5 minslack 0.344818
+  e=20 conj5 minslack 0.557248
+  e=21 conj5 minslack 0.629404
+
+real	64m11.288s
+user	64m50.937s
+sys	0m16.695s

@@ -1,0 +1,1 @@
+n=24 trees 6423458 outside 0 nonunimodal 0 sanityfail 0 ties 0 | bounds 12..14 | smallest peak 12 (:W_`abcdefffeedddd_pqrstu) largest peak 13 (:W_`abcdefghiif_mnopqrstu) | hist(largest argmax): 12:5932153 13:491305

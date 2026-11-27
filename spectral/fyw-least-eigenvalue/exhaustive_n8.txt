@@ -1,0 +1,10 @@
+count 12346
+chi=2 min_ln=-4.0000000000 ties=1: G?~vf_
+chi=3 min_ln=-3.7852608648 ties=1: G?~vfo
+chi=4 min_ln=-3.5615528128 ties=1: GC~vfo
+chi=5 min_ln=-3.1598450193 ties=1: GC~vvs
+chi=6 min_ln=-2.7320508076 ties=1: G]zl|{
+chi=7 min_ln=-2.0000000000 ties=1: GT~~~{
+chi=8 min_ln=-1.0000000000 ties=1: G~~~~{
+Conj6.1 max slack 0.0000000000 at G?BfF?
+lambda3=n/3-1 graphs: 0

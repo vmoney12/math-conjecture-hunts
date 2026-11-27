@@ -1,0 +1,7 @@
+AMBIG n=1 p=2,3,5
+AMBIG n=2 p=3,5,7
+DONE up to p(n+2)<=1000000000: n checked=50847532 hypothesis holds 1328400 times, violations=0, ambiguous=2
+
+real	1m5.620s
+user	0m40.370s
+sys	0m0.012s

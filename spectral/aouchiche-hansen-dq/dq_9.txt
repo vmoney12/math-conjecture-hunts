@@ -1,0 +1,38 @@
+n=9
+max_d1 57.7188449281 H?`D@`O
+max_d2 32.1425769451 H?`D@`O
+tree_min_d1 29.3742815855 H????B~
+tree_min_d2 13.0000000000 H????B~
+uni_min_d1 28.9253521057 H???CB~
+uni_max_d1 53.7733288507 H?`D@`S
+uni_min_d2 13.0000000000 H???CB~
+uni_max_d2 30.2248013856 H?`D@`S
+m=8 count=47 maxd1=57.7188449281 H?`D@`O
+m=9 count=240 maxd1=53.7733288507 H?`D@`S
+m=10 count=797 maxd1=51.2269861823 H?aJAag
+m=11 count=2075 maxd1=48.2910444033 H?aJAak
+m=12 count=4495 maxd1=46.3526099651 H?`adQh
+m=13 count=8404 maxd1=44.2622027409 HCQRCis
+m=14 count=13855 maxd1=41.9484940982 HCQRCit
+m=15 count=20303 maxd1=40.3713737280 HCQRDit
+m=16 count=26631 maxd1=38.7185009530 HCQbRTj
+m=17 count=31400 maxd1=36.9655233182 HCdcsvY
+m=18 count=33366 maxd1=35.0723305776 HCdcsvZ
+m=19 count=31996 maxd1=33.7450639989 HCdcuvZ
+m=20 count=27764 maxd1=32.3769649067 HCdeuvZ
+m=21 count=21817 maxd1=30.9570906945 HCZUmnV
+m=22 count=15558 maxd1=29.4690876178 HQil\^m
+m=23 count=10096 maxd1=27.8866084790 HQil\^n
+m=24 count=5984 maxd1=26.7677676365 HQil^^n
+m=25 count=3247 maxd1=25.6327289070 HQin^^n
+m=26 count=1635 maxd1=24.4774052517 HQjn^^n
+m=27 count=770 maxd1=23.2959923044 HQzn^^n
+m=28 count=344 maxd1=22.0798275563 HTm||~}
+m=29 count=148 maxd1=20.8150729064 HTm||~~
+m=30 count=63 maxd1=20.0000000000 HTm|~~~
+m=31 count=25 maxd1=19.2169905660 HTm~~~~
+m=32 count=11 maxd1=18.4721359550 HTn~~~~
+m=33 count=5 maxd1=17.7720018727 HF~~~~~ HT~~~~~
+m=34 count=2 maxd1=17.1231056256 HV~~~~~
+m=35 count=1 maxd1=16.5311288741 H^~~~~~
+m=36 count=1 maxd1=16.0000000000 H~~~~~~

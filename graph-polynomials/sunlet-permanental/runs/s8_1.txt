@@ -1,0 +1,2 @@
+MATCH L=1 Q=1 O????A?O@?A?q?h?IO@a?
+target OhCGKE?O@?A?A?@??O?A? n=16 m=16 sum d^2=80 | graphs 2016351 same m and sum d^2 96803 | same psi(L) 1 same psi(Q) 1 both 1 (includes the target itself)

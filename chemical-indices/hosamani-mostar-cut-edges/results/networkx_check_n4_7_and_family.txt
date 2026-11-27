@@ -1,0 +1,22 @@
+n=4 k=1: max Mo 4 (CV) vs Thm3.1 4; min Mo 4 (CV) vs Thm4.1 0
+n=4 k=3: max Mo 6 (CF) vs Thm3.1 6; min Mo 4 (CU) vs Thm4.1 4
+n=5 k=1: max Mo 10 (DE{) vs Thm3.1 6; min Mo 6 (DT{) vs Thm4.1 1
+n=5 k=2: max Mo 10 (DC{) vs Thm3.1 10; min Mo 8 (DEk) vs Thm4.1 2
+n=5 k=4: max Mo 12 (D?{) vs Thm3.1 12; min Mo 8 (DQo) vs Thm4.1 8
+n=6 k=1: max Mo 20 (E?zw) vs Thm3.1 8; min Mo 8 (ECpo) vs Thm4.1 0
+n=6 k=2: max Mo 18 (E?rw) vs Thm3.1 14; min Mo 8 (E?zO) vs Thm4.1 2
+n=6 k=3: max Mo 18 (E?bw) vs Thm3.1 18; min Mo 12 (ECqg) vs Thm4.1 4
+n=6 k=5: max Mo 20 (E?Bw) vs Thm3.1 20; min Mo 12 (ECZ?) vs Thm4.1 12
+n=7 k=1: max Mo 34 (F?Bvw) vs Thm3.1 10; min Mo 8 (F?zvO) vs Thm4.1 1
+n=7 k=2: max Mo 30 (F?Bfw) vs Thm3.1 18; min Mo 12 (F?bao) vs Thm4.1 2
+n=7 k=3: max Mo 28 (F?BFw) vs Thm3.1 24; min Mo 17 (F?`v?) vs Thm4.1 5
+n=7 k=4: max Mo 28 (F?AFw) vs Thm3.1 28; min Mo 18 (FCQbO) vs Thm4.1 8
+n=7 k=6: max Mo 30 (F??Fw) vs Thm3.1 30; min Mo 18 (FCQb?) vs Thm4.1 18
+family K_a v bK_1 with k leaves at a clique vertex
+a=2 b=2 k=1: n=5 bridges=1 Mo=10  Thm3.1 bound 6  Thm5.1 bound 10 (mu=2)
+a=2 b=3 k=1: n=6 bridges=1 Mo=20  Thm3.1 bound 8  Thm5.1 bound 17 (mu=3)
+a=3 b=6 k=1: n=10 bridges=1 Mo=106  Thm3.1 bound 16  Thm5.1 bound 107 (mu=13)
+a=4 b=8 k=2: n=14 bridges=2 Mo=270  Thm3.1 bound 46  Thm5.1 bound 343 (mu=27)
+a=5 b=10 k=3: n=18 bridges=3 Mo=540  Thm3.1 bound 90  Thm5.1 bound 780 (mu=46)
+a=7 b=14 k=1: n=22 bridges=1 Mo=1314  Thm3.1 bound 40  Thm5.1 bound 1921 (mu=99)
+a=10 b=20 k=5: n=35 bridges=5 Mo=4110  Thm3.1 bound 310  Thm5.1 bound 7222 (mu=216)

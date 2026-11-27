@@ -1,0 +1,25 @@
+n=7
+max_d1 34.5083098505 FCQb?
+max_d2 17.8150729064 FCQb?
+tree_min_d1 21.3898669190 F??Fw
+tree_min_d2 9.0000000000 F??Fw
+uni_min_d1 20.8062183403 F?AFw
+uni_max_d1 31.1080795265 FCQbO
+uni_min_d2 9.0000000000 F?AFw
+uni_max_d2 16.0942837188 FCQbO
+m=6 count=11 maxd1=34.5083098505 FCQb?
+m=7 count=33 maxd1=31.1080795265 FCQbO
+m=8 count=67 maxd1=29.0090810832 FCde_
+m=9 count=107 maxd1=26.5243876183 FCdeo
+m=10 count=132 maxd1=24.9575158335 FCZUg
+m=11 count=138 maxd1=23.2593647026 FQinO
+m=12 count=126 maxd1=21.3413030800 FQinW
+m=13 count=95 maxd1=20.1088621262 FQjnW
+m=14 count=64 maxd1=18.8271920147 FQznW
+m=15 count=40 maxd1=17.4730310523 FTm~o
+m=16 count=21 maxd1=16.0000000000 FTm~w
+m=17 count=10 maxd1=15.1231056256 FTn~w
+m=18 count=5 maxd1=14.2749172176 FF~~w FT~~w
+m=19 count=2 maxd1=13.4641016151 FV~~w
+m=20 count=1 maxd1=12.7015621187 F^~~w
+m=21 count=1 maxd1=12.0000000000 F~~~w

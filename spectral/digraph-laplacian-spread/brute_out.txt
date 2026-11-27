@@ -1,0 +1,2 @@
+n=4 balanced labelled=152 min positive sp=1.000000000000 viol6.1=0 sp=1 labelled=12 applicable6.3=56 viol6.3=0 viol6.6=0
+n=5 balanced labelled=7736 min positive sp=1.118033988750 viol6.1=0 sp=1 labelled=0 applicable6.3=1180 viol6.3=0 viol6.6=0

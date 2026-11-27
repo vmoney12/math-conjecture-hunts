@@ -1,0 +1,5 @@
+n 14 graphs 39260
+m 14 all max 12.939168100933 cnt 1 : M???????????w?f~_
+m 14 all min 6.928203230276 cnt 1 : M???EA_S@OA_A_@_?
+m 14 mindeg>=2 max 6.928203230276 cnt 1 : M???EA_S@OA_A_@_?
+m 14 mindeg>=2 min 6.928203230276 cnt 1 : M???EA_S@OA_A_@_?

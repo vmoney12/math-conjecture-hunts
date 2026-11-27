@@ -1,0 +1,39 @@
+n=3 patterns=5 eigen=5
+Conj6.1: min positive sp=1000000000.000000000000 at  ; violations (0<sp<1)=0
+sp=0 patterns=3 (not a tournament: 2)
+Conj6.2 sp=1 patterns=0 violations=0
+Conj6.3 applicable=2 violations=0 minslack=-5.916457e-31 at BO half: x=0.000000 y=1.000000
+Conj6.6 violations (x,y>0)=0
+n=4 patterns=24 eigen=17
+Conj6.1: min positive sp=1.000000000000 at C] half: 0-2 1-2 0-3 1-3 ; violations (0<sp<1)=0
+sp=0 patterns=2 (not a tournament: 2)
+Conj6.2 sp=1 patterns=4 violations=0
+  sp=1 ok ex: C] half: 0-2 1-2 0-3 1-3
+  sp=1 ok ex: C~ half: 0-2 1-2 0-3 1-3
+  sp=1 ok ex: C~ half: 0-1 0-2 1-3 2-3
+  sp=1 ok ex: C~ half: 0-1 1-2 0-3 2-3
+Conj6.3 applicable=6 violations=0 minslack=-3.108624e-15 at CT half: x=0.000000 y=1.000000
+Conj6.6 violations (x,y>0)=0
+n=5 patterns=220 eigen=189
+Conj6.1: min positive sp=1.118033988750 at D~{ half: 0-1 0-3 2-3 1-4 2-4 ; violations (0<sp<1)=0
+sp=0 patterns=3 (not a tournament: 2)
+Conj6.2 sp=1 patterns=0 violations=0
+Conj6.3 applicable=29 violations=0 minslack=-1.766652e-14 at DTk half: 0-2 0-3 2-3 x=0.000000 y=1.000000
+Conj6.6 violations (x,y>0)=0
+n=6 patterns=4562 eigen=2823
+Conj6.1: min positive sp=1.000000000000 at E~~w half: 0-2 1-2 0-3 1-3 0-4 1-4 2-4 3-4 0-5 1-5 2-5 3-5 ; violations (0<sp<1)=0
+sp=0 patterns=2 (not a tournament: 2)
+Conj6.2 sp=1 patterns=16 violations=0
+  sp=1 ok ex: E]~o half: 0-2 1-2 0-3 1-3 0-4 1-4 2-4 3-4 0-5 1-5 2-5 3-5
+  sp=1 ok ex: E~~w half: 0-2 1-2 0-3 1-3 0-4 1-4 2-4 3-4 0-5 1-5 2-5 3-5
+  sp=1 ok ex: E~~w half: 0-1 0-2 1-3 2-3 0-4 1-4 2-4 3-4 0-5 1-5 2-5 3-5
+  sp=1 ok ex: E~~w half: 0-1 1-2 0-3 2-3 0-4 1-4 2-4 3-4 0-5 1-5 2-5 3-5
+  sp=1 ok ex: E~~w half: 0-1 0-2 1-2 0-3 2-3 1-4 2-4 3-4 0-5 1-5 3-5 4-5
+Conj6.3 applicable=236 violations=0 minslack=-1.281020e-13 at EEvW half: x=-0.000000 y=1.000000
+Conj6.6 violations (x,y>0)=0
+n=7 patterns=197629 eigen=160687
+Conj6.1: min positive sp=1.524458669761 at F~~~w half: 1-2 0-3 1-3 0-4 2-5 4-6 5-6 ; violations (0<sp<1)=0
+sp=0 patterns=3 (not a tournament: 2)
+Conj6.2 sp=1 patterns=0 violations=0
+Conj6.3 applicable=3544 violations=0 minslack=-2.481283e-13 at FCv]w half: 0-3 1-4 3-4 0-6 1-6 x=0.000000 y=1.000000
+Conj6.6 violations (x,y>0)=0

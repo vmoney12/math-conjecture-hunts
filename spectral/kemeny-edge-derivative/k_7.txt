@@ -1,0 +1,16 @@
+graphs 853
+max dK 2.581632653
+  FCQbO 0 3 1
+min dK -34.027777778
+  FCQb? 3 4 0
+max dlambda 1.000000000
+  F?`F_ 2 3 0 lam=1.000000 conn=1
+  F?`Fo 2 3 0 lam=1.000000 conn=1
+  F?`Fw 2 3 0 lam=1.000000 conn=1
+  F?bB_ 2 3 0 lam=1.000000 conn=1
+  F?bF_ 2 3 0 lam=1.000000 conn=1
+  F?bDo 2 3 0 lam=1.000000 conn=1
+  F?bBo 2 3 0 lam=1.000000 conn=1
+  F?bDg 2 3 0 lam=1.000000 conn=1
+  F?bFo 2 3 0 lam=1.000000 conn=1
+  F?bFg 2 3 0 lam=1.000000 conn=1

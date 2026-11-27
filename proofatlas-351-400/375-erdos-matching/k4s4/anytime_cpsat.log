@@ -1,0 +1,35 @@
+loaded 0 cuts
+  n=21 round 1: relax opt 5985 (conj 3876), |G|=4845, found 20000, added 12468, solve 0s, t=9s
+k=4 s=4 n=21 conj=3876 loaded 12468 cuts
+  round 1: status OPTIMAL, best 3876, bound 3876 (conj 3876), solutions 6, new cuts 0, pool 12468, t=6s
+{"k": 4, "s": 4, "n": 21, "status": "PROVED", "conj": 3876, "rounds": 1, "cuts": 12468, "time": 5.6}
+k=4 s=4 n=22 conj=4255 loaded 12468 cuts
+  round 1: status OPTIMAL, best 4255, bound 4255 (conj 4255), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 22, "status": "PROVED", "conj": 4255, "rounds": 1, "cuts": 12468, "time": 4.5}
+k=4 s=4 n=23 conj=4979 loaded 12468 cuts
+  round 1: status OPTIMAL, best 4979, bound 4979 (conj 4979), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 23, "status": "PROVED", "conj": 4979, "rounds": 1, "cuts": 12468, "time": 3.9}
+k=4 s=4 n=24 conj=5781 loaded 12468 cuts
+  round 1: status OPTIMAL, best 5781, bound 5781 (conj 5781), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 24, "status": "PROVED", "conj": 5781, "rounds": 1, "cuts": 12468, "time": 3.9}
+k=4 s=4 n=25 conj=6665 loaded 12468 cuts
+  round 1: status OPTIMAL, best 6665, bound 6665 (conj 6665), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 25, "status": "PROVED", "conj": 6665, "rounds": 1, "cuts": 12468, "time": 4.3}
+k=4 s=4 n=26 conj=7635 loaded 12468 cuts
+  round 1: status OPTIMAL, best 7635, bound 7635 (conj 7635), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 26, "status": "PROVED", "conj": 7635, "rounds": 1, "cuts": 12468, "time": 4.1}
+k=4 s=4 n=27 conj=8695 loaded 12468 cuts
+  round 1: status OPTIMAL, best 8695, bound 8695 (conj 8695), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 27, "status": "PROVED", "conj": 8695, "rounds": 1, "cuts": 12468, "time": 4.2}
+k=4 s=4 n=28 conj=9849 loaded 12468 cuts
+  round 1: status OPTIMAL, best 9849, bound 9849 (conj 9849), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 28, "status": "PROVED", "conj": 9849, "rounds": 1, "cuts": 12468, "time": 3.9}
+k=4 s=4 n=29 conj=11101 loaded 12468 cuts
+  round 1: status OPTIMAL, best 11101, bound 11101 (conj 11101), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 29, "status": "PROVED", "conj": 11101, "rounds": 1, "cuts": 12468, "time": 3.7}
+k=4 s=4 n=30 conj=12455 loaded 12468 cuts
+  round 1: status OPTIMAL, best 12455, bound 12455 (conj 12455), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 30, "status": "PROVED", "conj": 12455, "rounds": 1, "cuts": 12468, "time": 3.9}
+k=4 s=4 n=31 conj=13915 loaded 12468 cuts
+  round 1: status OPTIMAL, best 13915, bound 13915 (conj 13915), solutions 1, new cuts 0, pool 12468, t=4s
+{"k": 4, "s": 4, "n": 31, "status": "PROVED", "conj": 13915, "rounds": 1, "cuts": 12468, "time": 4.0}

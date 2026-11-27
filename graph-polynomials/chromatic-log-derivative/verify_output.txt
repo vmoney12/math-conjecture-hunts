@@ -1,0 +1,31 @@
+theta(4, 4, 5): 12 vertices, 13 edges, deletion-contraction == closed form: True
+theta(3, 5, 5): 12 vertices, 13 edges, deletion-contraction == closed form: True
+theta(4, 5, 5): 13 vertices, 14 edges, deletion-contraction == closed form: True
+theta(3, 3, 3): 8 vertices, 9 edges, deletion-contraction == closed form: True
+theta(4, 4, 4): 11 vertices, 12 edges, deletion-contraction == closed form: True
+
+theta(4, 4, 5) (n=12), x = -27/2, k = 44: derivative = 1.411512e+00  positive: True
+theta(4, 4, 5) (n=12), x = -27/2, k = 45: derivative = 4.811023e+00  positive: True
+   control k = 43: derivative = -1.195404e+00  negative: True
+   control k = 46: derivative = -3.631284e+01  negative: True
+
+theta(3, 5, 5) (n=12), x = -27, k = 87: derivative = 6.382886e+01  positive: True
+theta(3, 5, 5) (n=12), x = -27, k = 88: derivative = 5.250190e+02  positive: True
+   control k = 86: derivative = -2.721269e+02  negative: True
+   control k = 89: derivative = -5.734039e+03  negative: True
+
+theta(4, 5, 5) (n=13), x = -8, k = 25: derivative = 2.308617e-01  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 26: derivative = 2.647857e+00  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 27: derivative = 1.258261e+01  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 28: derivative = 4.875091e+01  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 29: derivative = 1.695316e+02  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 30: derivative = 5.334339e+02  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 31: derivative = 1.430756e+03  positive: True
+theta(4, 5, 5) (n=13), x = -8, k = 32: derivative = 2.398657e+03  positive: True
+   control k = 24: derivative = -2.094016e-01  negative: True
+   control k = 33: derivative = -6.385271e+03  negative: True
+
+polynomial theta(4,4,5): [0, -44, 246, -690, 1279, -1715, 1716, -1287, 715, -286, 78, -13, 1]
+polynomial theta(3,5,5): [0, -43, 242, -684, 1275, -1714, 1716, -1287, 715, -286, 78, -13, 1]
+polynomial theta(4,5,5): [0, 52, -314, 966, -1989, 3001, -3432, 3003, -2002, 1001, -364, 91, -14, 1]
+ALL CHECKS PASSED

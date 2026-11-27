@@ -1,0 +1,20 @@
+# ie.c: max of 3*I_e - m over all connected graphs (nauty geng -c), and the number of graphs attaining it
+n=2 graphs=1 max(3I_e-m)=2 attained_by=1 e.g. A_
+n=3 graphs=2 max(3I_e-m)=0 attained_by=1 e.g. Bw
+n=4 graphs=6 max(3I_e-m)=3 attained_by=1 e.g. C~
+n=5 graphs=21 max(3I_e-m)=4 attained_by=1 e.g. DUW
+n=6 graphs=112 max(3I_e-m)=2 attained_by=1 e.g. EQjO
+n=7 graphs=853 max(3I_e-m)=2 attained_by=1 e.g. FCp`_
+n=8 graphs=11117 max(3I_e-m)=4 attained_by=1 e.g. G?qa`_
+n=9 graphs=261080 max(3I_e-m)=2 attained_by=3 e.g. H?`a`aS
+n=10 graphs=11716571 max(3I_e-m)=2 attained_by=3 e.g. I?BDA_gE?
+# graphs with 3*I_e - m >= 2 at n = 8, 9, 10 (n m I_e 3I_e-m graph6)
+8 7 3 2 G?`ad?
+8 8 4 4 G?qa`_
+8 10 4 2 GCQb`o
+9 10 4 2 H?`a`aS
+9 10 4 2 H?aJAao
+9 10 4 2 HCOcaR_
+10 10 4 2 I?BDA_gE?
+10 13 5 2 I?`DB_[M?
+10 13 5 2 ICOcaQoR?

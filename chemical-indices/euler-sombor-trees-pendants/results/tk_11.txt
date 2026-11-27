@@ -1,0 +1,9 @@
+n 11 k 2 min 33.004315543231 cnt 1 ex JhCK?C@?G?_
+n 11 k 3 min 34.870357224367 cnt 4 ex JhC_K?@?G?_
+n 11 k 4 min 36.678855056265 cnt 1 ex JhOK?C@_??_
+n 11 k 5 min 38.617358160157 cnt 3 ex JhH?K?@_??_
+n 11 k 6 min 40.620863900045 cnt 3 ex JhH?GI??K??
+n 11 k 7 min 44.464170938634 cnt 1 ex Ji_GS?@?S??
+n 11 k 8 min 50.517012020198 cnt 1 ex JiQ?GGC_C??
+n 11 k 9 min 64.597642087000 cnt 1 ex JiPACA?_C??
+n 11 k 10 min 105.356537528527 cnt 1 ex JsaCCA?_C??

@@ -1,0 +1,477 @@
+mu=2 n=5 SO MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 3), (3, 2)), 1, 1)
+mu=2 n=5 SO MAX x1 H_unique=True 
+mu=2 n=5 EU MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 3), (3, 2)), 1, 1)
+mu=2 n=5 EU MAX x1 H_unique=True 
+mu=2 n=5 RSO MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 3), (3, 2)), 1, 1)
+mu=2 n=5 RSO MAX x1 H_unique=True 
+mu=2 n=5 REU MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 3), (3, 2)), 1, 1)
+mu=2 n=5 REU MAX x1 H_unique=True 
+mu=2 n=5 ESO MIN x1 thm3:ok thm5:ok  e.g. (((2, 3), (3, 2)), 0, 0)
+mu=2 n=5 ESO MAX x1 H_unique=True 
+mu=2 n=5 ZSO MIN x1 thm3:ok thm5:ok  e.g. (((2, 3), (3, 2)), 0, 0)
+mu=2 n=5 ZSO MAX x1 H_unique=True 
+mu=2 n=5 RES MIN x1 thm3:ok thm5:ok  e.g. (((2, 3), (3, 2)), 0, 0)
+mu=2 n=5 RES MAX x1 H_unique=True 
+mu=2 n=5 RZS MIN x1 thm3:ok thm5:ok  e.g. (((2, 3), (3, 2)), 0, 0)
+mu=2 n=5 RZS MAX x1 H_unique=True 
+mu=2 n=5 R32 MIN x1 thm3:ok thm5:ok  e.g. (((2, 3), (3, 2)), 0, 0)
+mu=2 n=5 R32 MAX x1 H_unique=True 
+mu=2 n=6 SO MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 4), (3, 2)), 2, 1)
+mu=2 n=6 SO MAX x1 H_unique=True 
+mu=2 n=6 EU MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 4), (3, 2)), 2, 1)
+mu=2 n=6 EU MAX x1 H_unique=True 
+mu=2 n=6 RSO MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 4), (3, 2)), 2, 1)
+mu=2 n=6 RSO MAX x1 H_unique=True 
+mu=2 n=6 REU MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 4), (3, 2)), 2, 1)
+mu=2 n=6 REU MAX x1 H_unique=True 
+mu=2 n=6 ESO MIN x1 thm3:ok thm5:ok  e.g. (((2, 4), (3, 2)), 1, 0)
+mu=2 n=6 ESO MAX x1 H_unique=True 
+mu=2 n=6 ZSO MIN x1 thm3:ok thm5:ok  e.g. (((2, 4), (3, 2)), 1, 0)
+mu=2 n=6 ZSO MAX x1 H_unique=True 
+mu=2 n=6 RES MIN x1 thm3:ok thm5:ok  e.g. (((2, 4), (3, 2)), 1, 0)
+mu=2 n=6 RES MAX x1 H_unique=True 
+mu=2 n=6 RZS MIN x1 thm3:ok thm5:ok  e.g. (((2, 4), (3, 2)), 1, 0)
+mu=2 n=6 RZS MAX x1 H_unique=True 
+mu=2 n=6 R32 MIN x1 thm3:ok thm5:ok  e.g. (((2, 4), (3, 2)), 1, 0)
+mu=2 n=6 R32 MAX x1 H_unique=True 
+mu=2 n=7 SO MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 5), (3, 2)), 3, 1)
+mu=2 n=7 SO MAX x1 H_unique=True 
+mu=2 n=7 EU MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 5), (3, 2)), 3, 1)
+mu=2 n=7 EU MAX x1 H_unique=True 
+mu=2 n=7 RSO MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 5), (3, 2)), 3, 1)
+mu=2 n=7 RSO MAX x1 H_unique=True 
+mu=2 n=7 REU MIN x3 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 5), (3, 2)), 3, 1)
+mu=2 n=7 REU MAX x1 H_unique=True 
+mu=2 n=7 ESO MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 2)), 2, 0)
+mu=2 n=7 ESO MAX x1 H_unique=True 
+mu=2 n=7 ZSO MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 2)), 2, 0)
+mu=2 n=7 ZSO MAX x1 H_unique=True 
+mu=2 n=7 RES MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 2)), 2, 0)
+mu=2 n=7 RES MAX x1 H_unique=True 
+mu=2 n=7 RZS MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 2)), 2, 0)
+mu=2 n=7 RZS MAX x1 H_unique=True 
+mu=2 n=7 R32 MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 2)), 2, 0)
+mu=2 n=7 R32 MAX x1 H_unique=True 
+mu=2 n=8 SO MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 6), (3, 2)), 4, 1)
+mu=2 n=8 SO MAX x1 H_unique=True 
+mu=2 n=8 EU MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 6), (3, 2)), 4, 1)
+mu=2 n=8 EU MAX x1 H_unique=True 
+mu=2 n=8 RSO MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 6), (3, 2)), 4, 1)
+mu=2 n=8 RSO MAX x1 H_unique=True 
+mu=2 n=8 REU MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 6), (3, 2)), 4, 1)
+mu=2 n=8 REU MAX x1 H_unique=True 
+mu=2 n=8 ESO MIN x5 thm3:ok thm5:ok  e.g. (((2, 6), (3, 2)), 3, 0)
+mu=2 n=8 ESO MAX x1 H_unique=True 
+mu=2 n=8 ZSO MIN x5 thm3:ok thm5:ok  e.g. (((2, 6), (3, 2)), 3, 0)
+mu=2 n=8 ZSO MAX x1 H_unique=True 
+mu=2 n=8 RES MIN x5 thm3:ok thm5:ok  e.g. (((2, 6), (3, 2)), 3, 0)
+mu=2 n=8 RES MAX x1 H_unique=True 
+mu=2 n=8 RZS MIN x5 thm3:ok thm5:ok  e.g. (((2, 6), (3, 2)), 3, 0)
+mu=2 n=8 RZS MAX x1 H_unique=True 
+mu=2 n=8 R32 MIN x5 thm3:ok thm5:ok  e.g. (((2, 6), (3, 2)), 3, 0)
+mu=2 n=8 R32 MAX x1 H_unique=True 
+mu=2 n=9 SO MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 2)), 5, 1)
+mu=2 n=9 SO MAX x1 H_unique=True 
+mu=2 n=9 EU MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 2)), 5, 1)
+mu=2 n=9 EU MAX x1 H_unique=True 
+mu=2 n=9 RSO MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 2)), 5, 1)
+mu=2 n=9 RSO MAX x1 H_unique=True 
+mu=2 n=9 REU MIN x5 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 2)), 5, 1)
+mu=2 n=9 REU MAX x1 H_unique=True 
+mu=2 n=9 ESO MIN x8 thm3:ok thm5:ok  e.g. (((2, 7), (3, 2)), 4, 0)
+mu=2 n=9 ESO MAX x1 H_unique=True 
+mu=2 n=9 ZSO MIN x8 thm3:ok thm5:ok  e.g. (((2, 7), (3, 2)), 4, 0)
+mu=2 n=9 ZSO MAX x1 H_unique=True 
+mu=2 n=9 RES MIN x8 thm3:ok thm5:ok  e.g. (((2, 7), (3, 2)), 4, 0)
+mu=2 n=9 RES MAX x1 H_unique=True 
+mu=2 n=9 RZS MIN x8 thm3:ok thm5:ok  e.g. (((2, 7), (3, 2)), 4, 0)
+mu=2 n=9 RZS MAX x1 H_unique=False 
+mu=2 n=9 R32 MIN x8 thm3:ok thm5:ok  e.g. (((2, 7), (3, 2)), 4, 0)
+mu=2 n=9 R32 MAX x1 H_unique=True 
+mu=2 n=10 SO MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 2)), 6, 1)
+mu=2 n=10 SO MAX x1 H_unique=True 
+mu=2 n=10 EU MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 2)), 6, 1)
+mu=2 n=10 EU MAX x1 H_unique=True 
+mu=2 n=10 RSO MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 2)), 6, 1)
+mu=2 n=10 RSO MAX x1 H_unique=True 
+mu=2 n=10 REU MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 2)), 6, 1)
+mu=2 n=10 REU MAX x1 H_unique=True 
+mu=2 n=10 ESO MIN x11 thm3:ok thm5:ok  e.g. (((2, 8), (3, 2)), 5, 0)
+mu=2 n=10 ESO MAX x1 H_unique=True 
+mu=2 n=10 ZSO MIN x11 thm3:ok thm5:ok  e.g. (((2, 8), (3, 2)), 5, 0)
+mu=2 n=10 ZSO MAX x1 H_unique=True 
+mu=2 n=10 RES MIN x11 thm3:ok thm5:ok  e.g. (((2, 8), (3, 2)), 5, 0)
+mu=2 n=10 RES MAX x1 H_unique=True 
+mu=2 n=10 RZS MIN x11 thm3:ok thm5:ok  e.g. (((2, 8), (3, 2)), 5, 0)
+mu=2 n=10 RZS MAX x1 H_unique=False 
+mu=2 n=10 R32 MIN x11 thm3:ok thm5:ok  e.g. (((2, 8), (3, 2)), 5, 0)
+mu=2 n=10 R32 MAX x1 H_unique=True 
+mu=3 n=5 SO MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 SO MAX x1 H_unique=True 
+mu=3 n=5 EU MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 EU MAX x1 H_unique=True 
+mu=3 n=5 RSO MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 RSO MAX x1 H_unique=True 
+mu=3 n=5 REU MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 REU MAX x1 H_unique=True 
+mu=3 n=5 ESO MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 ESO MAX x1 H_unique=True 
+mu=3 n=5 ZSO MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 ZSO MAX x1 H_unique=False 
+mu=3 n=5 RES MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 RES MAX x1 H_unique=True 
+mu=3 n=5 RZS MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 RZS MAX x1 H_unique=False 
+mu=3 n=5 R32 MIN x1 thm3:ok thm5:ok  e.g. (((2, 1), (3, 4)), 0, 5)
+mu=3 n=5 R32 MAX x1 H_unique=False 
+mu=3 n=6 SO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 4)), 1, 5)
+mu=3 n=6 SO MAX x1 H_unique=True 
+mu=3 n=6 EU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 4)), 1, 5)
+mu=3 n=6 EU MAX x1 H_unique=True 
+mu=3 n=6 RSO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 4)), 1, 5)
+mu=3 n=6 RSO MAX x1 H_unique=True 
+mu=3 n=6 REU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 4)), 1, 5)
+mu=3 n=6 REU MAX x1 H_unique=True 
+mu=3 n=6 ESO MIN x3 thm3:ok thm5:ok  e.g. (((2, 2), (3, 4)), 0, 4)
+mu=3 n=6 ESO MAX x1 H_unique=True 
+mu=3 n=6 ZSO MIN x3 thm3:ok thm5:ok  e.g. (((2, 2), (3, 4)), 0, 4)
+mu=3 n=6 ZSO MAX x1 H_unique=False 
+mu=3 n=6 RES MIN x3 thm3:ok thm5:ok  e.g. (((2, 2), (3, 4)), 0, 4)
+mu=3 n=6 RES MAX x1 H_unique=True 
+mu=3 n=6 RZS MIN x3 thm3:ok thm5:ok  e.g. (((2, 2), (3, 4)), 0, 4)
+mu=3 n=6 RZS MAX x1 H_unique=False 
+mu=3 n=6 R32 MIN x3 thm3:ok thm5:ok  e.g. (((2, 2), (3, 4)), 0, 4)
+mu=3 n=6 R32 MAX x1 H_unique=False 
+mu=3 n=7 SO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 4)), 2, 5)
+mu=3 n=7 SO MAX x1 H_unique=True 
+mu=3 n=7 EU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 4)), 2, 5)
+mu=3 n=7 EU MAX x1 H_unique=True 
+mu=3 n=7 RSO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 4)), 2, 5)
+mu=3 n=7 RSO MAX x1 H_unique=True 
+mu=3 n=7 REU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 4)), 2, 5)
+mu=3 n=7 REU MAX x1 H_unique=True 
+mu=3 n=7 ESO MIN x5 thm3:ok thm5:ok  e.g. (((2, 3), (3, 4)), 0, 3)
+mu=3 n=7 ESO MAX x1 H_unique=True 
+mu=3 n=7 ZSO MIN x5 thm3:ok thm5:ok  e.g. (((2, 3), (3, 4)), 0, 3)
+mu=3 n=7 ZSO MAX x1 H_unique=False 
+mu=3 n=7 RES MIN x5 thm3:ok thm5:ok  e.g. (((2, 3), (3, 4)), 0, 3)
+mu=3 n=7 RES MAX x1 H_unique=True 
+mu=3 n=7 RZS MIN x5 thm3:ok thm5:ok  e.g. (((2, 3), (3, 4)), 0, 3)
+mu=3 n=7 RZS MAX x1 H_unique=False 
+mu=3 n=7 R32 MIN x5 thm3:ok thm5:ok  e.g. (((2, 3), (3, 4)), 0, 3)
+mu=3 n=7 R32 MAX x1 H_unique=False 
+mu=3 n=8 SO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 4)), 3, 5)
+mu=3 n=8 SO MAX x1 H_unique=True 
+mu=3 n=8 EU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 4)), 3, 5)
+mu=3 n=8 EU MAX x1 H_unique=True 
+mu=3 n=8 RSO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 4)), 3, 5)
+mu=3 n=8 RSO MAX x1 H_unique=True 
+mu=3 n=8 REU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 4)), 3, 5)
+mu=3 n=8 REU MAX x1 H_unique=True 
+mu=3 n=8 ESO MIN x5 thm3:ok thm5:ok  e.g. (((2, 4), (3, 4)), 0, 2)
+mu=3 n=8 ESO MAX x1 H_unique=True 
+mu=3 n=8 ZSO MIN x5 thm3:ok thm5:ok  e.g. (((2, 4), (3, 4)), 0, 2)
+mu=3 n=8 ZSO MAX x1 H_unique=False 
+mu=3 n=8 RES MIN x5 thm3:ok thm5:ok  e.g. (((2, 4), (3, 4)), 0, 2)
+mu=3 n=8 RES MAX x1 H_unique=True 
+mu=3 n=8 RZS MIN x5 thm3:ok thm5:ok  e.g. (((2, 4), (3, 4)), 0, 2)
+mu=3 n=8 RZS MAX x1 H_unique=False 
+mu=3 n=8 R32 MIN x5 thm3:ok thm5:ok  e.g. (((2, 4), (3, 4)), 0, 2)
+mu=3 n=8 R32 MAX x1 H_unique=False 
+mu=3 n=9 SO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 4)), 4, 5)
+mu=3 n=9 SO MAX x1 H_unique=True 
+mu=3 n=9 EU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 4)), 4, 5)
+mu=3 n=9 EU MAX x1 H_unique=True 
+mu=3 n=9 RSO MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 4)), 4, 5)
+mu=3 n=9 RSO MAX x1 H_unique=True 
+mu=3 n=9 REU MIN x1 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 4)), 4, 5)
+mu=3 n=9 REU MAX x1 H_unique=True 
+mu=3 n=9 ESO MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 4)), 0, 1)
+mu=3 n=9 ESO MAX x1 H_unique=True 
+mu=3 n=9 ZSO MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 4)), 0, 1)
+mu=3 n=9 ZSO MAX x1 H_unique=False 
+mu=3 n=9 RES MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 4)), 0, 1)
+mu=3 n=9 RES MAX x1 H_unique=True 
+mu=3 n=9 RZS MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 4)), 0, 1)
+mu=3 n=9 RZS MAX x1 H_unique=False 
+mu=3 n=9 R32 MIN x3 thm3:ok thm5:ok  e.g. (((2, 5), (3, 4)), 0, 1)
+mu=3 n=9 R32 MAX x1 H_unique=False 
+mu=3 n=10 SO MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 6), (3, 4)), 5, 5)
+mu=3 n=10 SO MAX x1 H_unique=True 
+mu=3 n=10 EU MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 6), (3, 4)), 5, 5)
+mu=3 n=10 EU MAX x1 H_unique=True 
+mu=3 n=10 RSO MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 6), (3, 4)), 5, 5)
+mu=3 n=10 RSO MAX x1 H_unique=True 
+mu=3 n=10 REU MIN x1 thm3:ok thm5:THM5b-FAIL  e.g. (((2, 6), (3, 4)), 5, 5)
+mu=3 n=10 REU MAX x1 H_unique=True 
+mu=3 n=10 ESO MIN x2 thm3:ok thm5:ok  e.g. (((2, 6), (3, 4)), 0, 0)
+mu=3 n=10 ESO MAX x1 H_unique=True 
+mu=3 n=10 ZSO MIN x2 thm3:ok thm5:ok  e.g. (((2, 6), (3, 4)), 0, 0)
+mu=3 n=10 ZSO MAX x1 H_unique=False 
+mu=3 n=10 RES MIN x2 thm3:ok thm5:ok  e.g. (((2, 6), (3, 4)), 0, 0)
+mu=3 n=10 RES MAX x1 H_unique=True 
+mu=3 n=10 RZS MIN x2 thm3:ok thm5:ok  e.g. (((2, 6), (3, 4)), 0, 0)
+mu=3 n=10 RZS MAX x1 H_unique=False 
+mu=3 n=10 R32 MIN x2 thm3:ok thm5:ok  e.g. (((2, 6), (3, 4)), 0, 0)
+mu=3 n=10 R32 MAX x1 H_unique=False 
+mu=4 n=6 SO MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 SO MAX x1 H_unique=True 
+mu=4 n=6 EU MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 EU MAX x1 H_unique=True 
+mu=4 n=6 RSO MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 RSO MAX x1 H_unique=True 
+mu=4 n=6 REU MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 REU MAX x1 H_unique=True 
+mu=4 n=6 ESO MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 ESO MAX x1 H_unique=True 
+mu=4 n=6 ZSO MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 ZSO MAX x1 H_unique=True 
+mu=4 n=6 RES MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 RES MAX x1 H_unique=True 
+mu=4 n=6 RZS MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 RZS MAX x1 H_unique=True 
+mu=4 n=6 R32 MIN x2 thm3:ok thm5:-  e.g. (((3, 6),), 0, 9)
+mu=4 n=6 R32 MAX x1 H_unique=False 
+mu=4 n=7 SO MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 SO MAX x1 H_unique=True 
+mu=4 n=7 EU MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 EU MAX x1 H_unique=True 
+mu=4 n=7 RSO MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 RSO MAX x1 H_unique=True 
+mu=4 n=7 REU MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 REU MAX x1 H_unique=True 
+mu=4 n=7 ESO MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 ESO MAX x1 H_unique=True 
+mu=4 n=7 ZSO MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 ZSO MAX x1 H_unique=True 
+mu=4 n=7 RES MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 RES MAX x1 H_unique=True 
+mu=4 n=7 RZS MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 RZS MAX x1 H_unique=True 
+mu=4 n=7 R32 MIN x4 thm3:ok thm5:ok  e.g. (((2, 1), (3, 6)), 0, 8)
+mu=4 n=7 R32 MAX x1 H_unique=False 
+mu=4 n=8 SO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 6)), 1, 8)
+mu=4 n=8 SO MAX x1 H_unique=True 
+mu=4 n=8 EU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 6)), 1, 8)
+mu=4 n=8 EU MAX x1 H_unique=True 
+mu=4 n=8 RSO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 6)), 1, 8)
+mu=4 n=8 RSO MAX x1 H_unique=True 
+mu=4 n=8 REU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 6)), 1, 8)
+mu=4 n=8 REU MAX x1 H_unique=True 
+mu=4 n=8 ESO MIN x14 thm3:ok thm5:ok  e.g. (((2, 2), (3, 6)), 0, 7)
+mu=4 n=8 ESO MAX x1 H_unique=True 
+mu=4 n=8 ZSO MIN x14 thm3:ok thm5:ok  e.g. (((2, 2), (3, 6)), 0, 7)
+mu=4 n=8 ZSO MAX x1 H_unique=True 
+mu=4 n=8 RES MIN x14 thm3:ok thm5:ok  e.g. (((2, 2), (3, 6)), 0, 7)
+mu=4 n=8 RES MAX x1 H_unique=True 
+mu=4 n=8 RZS MIN x14 thm3:ok thm5:ok  e.g. (((2, 2), (3, 6)), 0, 7)
+mu=4 n=8 RZS MAX x1 H_unique=True 
+mu=4 n=8 R32 MIN x14 thm3:ok thm5:ok  e.g. (((2, 2), (3, 6)), 0, 7)
+mu=4 n=8 R32 MAX x1 H_unique=False 
+mu=4 n=9 SO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 6)), 2, 8)
+mu=4 n=9 SO MAX x1 H_unique=True 
+mu=4 n=9 EU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 6)), 2, 8)
+mu=4 n=9 EU MAX x1 H_unique=True 
+mu=4 n=9 RSO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 6)), 2, 8)
+mu=4 n=9 RSO MAX x1 H_unique=True 
+mu=4 n=9 REU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 6)), 2, 8)
+mu=4 n=9 REU MAX x1 H_unique=True 
+mu=4 n=9 ESO MIN x34 thm3:ok thm5:ok  e.g. (((2, 3), (3, 6)), 0, 6)
+mu=4 n=9 ESO MAX x1 H_unique=True 
+mu=4 n=9 ZSO MIN x34 thm3:ok thm5:ok  e.g. (((2, 3), (3, 6)), 0, 6)
+mu=4 n=9 ZSO MAX x1 H_unique=True 
+mu=4 n=9 RES MIN x34 thm3:ok thm5:ok  e.g. (((2, 3), (3, 6)), 0, 6)
+mu=4 n=9 RES MAX x1 H_unique=True 
+mu=4 n=9 RZS MIN x34 thm3:ok thm5:ok  e.g. (((2, 3), (3, 6)), 0, 6)
+mu=4 n=9 RZS MAX x1 H_unique=True 
+mu=4 n=9 R32 MIN x34 thm3:ok thm5:ok  e.g. (((2, 3), (3, 6)), 0, 6)
+mu=4 n=9 R32 MAX x1 H_unique=False 
+mu=4 n=10 SO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 6)), 3, 8)
+mu=4 n=10 SO MAX x1 H_unique=True 
+mu=4 n=10 EU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 6)), 3, 8)
+mu=4 n=10 EU MAX x1 H_unique=True 
+mu=4 n=10 RSO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 6)), 3, 8)
+mu=4 n=10 RSO MAX x1 H_unique=True 
+mu=4 n=10 REU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 4), (3, 6)), 3, 8)
+mu=4 n=10 REU MAX x1 H_unique=True 
+mu=4 n=10 ESO MIN x58 thm3:ok thm5:ok  e.g. (((2, 4), (3, 6)), 0, 5)
+mu=4 n=10 ESO MAX x1 H_unique=True 
+mu=4 n=10 ZSO MIN x58 thm3:ok thm5:ok  e.g. (((2, 4), (3, 6)), 0, 5)
+mu=4 n=10 ZSO MAX x1 H_unique=True 
+mu=4 n=10 RES MIN x58 thm3:ok thm5:ok  e.g. (((2, 4), (3, 6)), 0, 5)
+mu=4 n=10 RES MAX x1 H_unique=True 
+mu=4 n=10 RZS MIN x58 thm3:ok thm5:ok  e.g. (((2, 4), (3, 6)), 0, 5)
+mu=4 n=10 RZS MAX x1 H_unique=True 
+mu=4 n=10 R32 MIN x58 thm3:ok thm5:ok  e.g. (((2, 4), (3, 6)), 0, 5)
+mu=4 n=10 R32 MAX x1 H_unique=True 
+mu=5 n=7 SO MAX x1 H_unique=True 
+mu=5 n=7 EU MAX x1 H_unique=True 
+mu=5 n=7 RSO MAX x1 H_unique=True 
+mu=5 n=7 REU MAX x1 H_unique=True 
+mu=5 n=7 ESO MAX x1 H_unique=True 
+mu=5 n=7 ZSO MAX x1 H_unique=True 
+mu=5 n=7 RES MAX x1 H_unique=True 
+mu=5 n=7 RZS MAX x1 H_unique=True 
+mu=5 n=7 R32 MAX x1 H_unique=False 
+mu=5 n=8 SO MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 SO MAX x1 H_unique=True 
+mu=5 n=8 EU MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 EU MAX x1 H_unique=True 
+mu=5 n=8 RSO MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 RSO MAX x1 H_unique=True 
+mu=5 n=8 REU MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 REU MAX x1 H_unique=True 
+mu=5 n=8 ESO MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 ESO MAX x1 H_unique=True 
+mu=5 n=8 ZSO MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 ZSO MAX x1 H_unique=True 
+mu=5 n=8 RES MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 RES MAX x1 H_unique=True 
+mu=5 n=8 RZS MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 RZS MAX x1 H_unique=True 
+mu=5 n=8 R32 MIN x5 thm3:ok thm5:-  e.g. (((3, 8),), 0, 12)
+mu=5 n=8 R32 MAX x1 H_unique=False 
+mu=5 n=9 SO MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 SO MAX x1 H_unique=True 
+mu=5 n=9 EU MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 EU MAX x1 H_unique=True 
+mu=5 n=9 RSO MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 RSO MAX x1 H_unique=True 
+mu=5 n=9 REU MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 REU MAX x1 H_unique=True 
+mu=5 n=9 ESO MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 ESO MAX x1 H_unique=True 
+mu=5 n=9 ZSO MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 ZSO MAX x1 H_unique=True 
+mu=5 n=9 RES MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 RES MAX x1 H_unique=True 
+mu=5 n=9 RZS MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 RZS MAX x1 H_unique=True 
+mu=5 n=9 R32 MIN x19 thm3:ok thm5:ok  e.g. (((2, 1), (3, 8)), 0, 11)
+mu=5 n=9 R32 MAX x1 H_unique=False 
+mu=5 n=10 SO MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 8)), 1, 11)
+mu=5 n=10 SO MAX x1 H_unique=True 
+mu=5 n=10 EU MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 8)), 1, 11)
+mu=5 n=10 EU MAX x1 H_unique=True 
+mu=5 n=10 RSO MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 8)), 1, 11)
+mu=5 n=10 RSO MAX x1 H_unique=True 
+mu=5 n=10 REU MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 2), (3, 8)), 1, 11)
+mu=5 n=10 REU MAX x1 H_unique=True 
+mu=5 n=10 ESO MIN x90 thm3:ok thm5:ok  e.g. (((2, 2), (3, 8)), 0, 10)
+mu=5 n=10 ESO MAX x1 H_unique=True 
+mu=5 n=10 ZSO MIN x90 thm3:ok thm5:ok  e.g. (((2, 2), (3, 8)), 0, 10)
+mu=5 n=10 ZSO MAX x1 H_unique=True 
+mu=5 n=10 RES MIN x90 thm3:ok thm5:ok  e.g. (((2, 2), (3, 8)), 0, 10)
+mu=5 n=10 RES MAX x1 H_unique=True 
+mu=5 n=10 RZS MIN x90 thm3:ok thm5:ok  e.g. (((2, 2), (3, 8)), 0, 10)
+mu=5 n=10 RZS MAX x1 H_unique=True 
+mu=5 n=10 R32 MIN x90 thm3:ok thm5:ok  e.g. (((2, 2), (3, 8)), 0, 10)
+mu=5 n=10 R32 MAX x1 H_unique=False 
+mu=2 n=11 SO MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 9), (3, 2)), 7, 1)
+mu=2 n=11 SO MAX x1 H_unique=True 
+mu=2 n=11 EU MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 9), (3, 2)), 7, 1)
+mu=2 n=11 EU MAX x1 H_unique=True 
+mu=2 n=11 RSO MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 9), (3, 2)), 7, 1)
+mu=2 n=11 RSO MAX x1 H_unique=True 
+mu=2 n=11 REU MIN x7 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 9), (3, 2)), 7, 1)
+mu=2 n=11 REU MAX x1 H_unique=True 
+mu=2 n=11 ESO MIN x16 thm3:ok thm5:ok  e.g. (((2, 9), (3, 2)), 6, 0)
+mu=2 n=11 ESO MAX x1 H_unique=True 
+mu=2 n=11 ZSO MIN x16 thm3:ok thm5:ok  e.g. (((2, 9), (3, 2)), 6, 0)
+mu=2 n=11 ZSO MAX x1 H_unique=True 
+mu=2 n=11 RES MIN x16 thm3:ok thm5:ok  e.g. (((2, 9), (3, 2)), 6, 0)
+mu=2 n=11 RES MAX x1 H_unique=True 
+mu=2 n=11 RZS MIN x16 thm3:ok thm5:ok  e.g. (((2, 9), (3, 2)), 6, 0)
+mu=2 n=11 RZS MAX x1 H_unique=False 
+mu=2 n=11 R32 MIN x16 thm3:ok thm5:ok  e.g. (((2, 9), (3, 2)), 6, 0)
+mu=2 n=11 R32 MAX x1 H_unique=True 
+mu=2 n=12 SO MIN x9 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 10), (3, 2)), 8, 1)
+mu=2 n=12 SO MAX x1 H_unique=True 
+mu=2 n=12 EU MIN x9 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 10), (3, 2)), 8, 1)
+mu=2 n=12 EU MAX x1 H_unique=True 
+mu=2 n=12 RSO MIN x9 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 10), (3, 2)), 8, 1)
+mu=2 n=12 RSO MAX x1 H_unique=True 
+mu=2 n=12 REU MIN x9 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 10), (3, 2)), 8, 1)
+mu=2 n=12 REU MAX x1 H_unique=True 
+mu=2 n=12 ESO MIN x20 thm3:ok thm5:ok  e.g. (((2, 10), (3, 2)), 7, 0)
+mu=2 n=12 ESO MAX x1 H_unique=True 
+mu=2 n=12 ZSO MIN x20 thm3:ok thm5:ok  e.g. (((2, 10), (3, 2)), 7, 0)
+mu=2 n=12 ZSO MAX x1 H_unique=True 
+mu=2 n=12 RES MIN x20 thm3:ok thm5:ok  e.g. (((2, 10), (3, 2)), 7, 0)
+mu=2 n=12 RES MAX x1 H_unique=True 
+mu=2 n=12 RZS MIN x20 thm3:ok thm5:ok  e.g. (((2, 10), (3, 2)), 7, 0)
+mu=2 n=12 RZS MAX x1 H_unique=False 
+mu=2 n=12 R32 MIN x20 thm3:ok thm5:ok  e.g. (((2, 10), (3, 2)), 7, 0)
+mu=2 n=12 R32 MAX x1 H_unique=True 
+mu=3 n=11 SO MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 4)), 6, 5)
+mu=3 n=11 SO MAX x1 H_unique=True 
+mu=3 n=11 EU MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 4)), 6, 5)
+mu=3 n=11 EU MAX x1 H_unique=True 
+mu=3 n=11 RSO MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 4)), 6, 5)
+mu=3 n=11 RSO MAX x1 H_unique=True 
+mu=3 n=11 REU MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 7), (3, 4)), 6, 5)
+mu=3 n=11 REU MAX x1 H_unique=True 
+mu=3 n=11 ESO MIN x4 thm3:ok thm5:ok  e.g. (((2, 7), (3, 4)), 1, 0)
+mu=3 n=11 ESO MAX x1 H_unique=True 
+mu=3 n=11 ZSO MIN x4 thm3:ok thm5:ok  e.g. (((2, 7), (3, 4)), 1, 0)
+mu=3 n=11 ZSO MAX x1 H_unique=False 
+mu=3 n=11 RES MIN x4 thm3:ok thm5:ok  e.g. (((2, 7), (3, 4)), 1, 0)
+mu=3 n=11 RES MAX x1 H_unique=True 
+mu=3 n=11 RZS MIN x4 thm3:ok thm5:ok  e.g. (((2, 7), (3, 4)), 1, 0)
+mu=3 n=11 RZS MAX x1 H_unique=False 
+mu=3 n=11 R32 MIN x4 thm3:ok thm5:ok  e.g. (((2, 7), (3, 4)), 1, 0)
+mu=3 n=11 R32 MAX x1 H_unique=False 
+mu=3 n=12 SO MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 4)), 7, 5)
+mu=3 n=12 SO MAX x1 H_unique=True 
+mu=3 n=12 EU MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 4)), 7, 5)
+mu=3 n=12 EU MAX x1 H_unique=True 
+mu=3 n=12 RSO MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 4)), 7, 5)
+mu=3 n=12 RSO MAX x1 H_unique=True 
+mu=3 n=12 REU MIN x1 thm3:ok thm5:THM5c-FAIL  e.g. (((2, 8), (3, 4)), 7, 5)
+mu=3 n=12 REU MAX x1 H_unique=True 
+mu=3 n=12 ESO MIN x14 thm3:ok thm5:ok  e.g. (((2, 8), (3, 4)), 2, 0)
+mu=3 n=12 ESO MAX x1 H_unique=True 
+mu=3 n=12 ZSO MIN x14 thm3:ok thm5:ok  e.g. (((2, 8), (3, 4)), 2, 0)
+mu=3 n=12 ZSO MAX x1 H_unique=False 
+mu=3 n=12 RES MIN x14 thm3:ok thm5:ok  e.g. (((2, 8), (3, 4)), 2, 0)
+mu=3 n=12 RES MAX x1 H_unique=True 
+mu=3 n=12 RZS MIN x14 thm3:ok thm5:ok  e.g. (((2, 8), (3, 4)), 2, 0)
+mu=3 n=12 RZS MAX x1 H_unique=False 
+mu=3 n=12 R32 MIN x14 thm3:ok thm5:ok  e.g. (((2, 8), (3, 4)), 2, 0)
+mu=3 n=12 R32 MAX x1 H_unique=False 
+mu=4 n=11 SO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 6)), 4, 8)
+mu=4 n=11 SO MAX x1 H_unique=True 
+mu=4 n=11 EU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 6)), 4, 8)
+mu=4 n=11 EU MAX x1 H_unique=True 
+mu=4 n=11 RSO MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 6)), 4, 8)
+mu=4 n=11 RSO MAX x1 H_unique=True 
+mu=4 n=11 REU MIN x5 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 5), (3, 6)), 4, 8)
+mu=4 n=11 REU MAX x1 H_unique=True 
+mu=4 n=11 ESO MIN x71 thm3:ok thm5:ok  e.g. (((2, 5), (3, 6)), 0, 4)
+mu=4 n=11 ESO MAX x1 H_unique=True 
+mu=4 n=11 ZSO MIN x71 thm3:ok thm5:ok  e.g. (((2, 5), (3, 6)), 0, 4)
+mu=4 n=11 ZSO MAX x1 H_unique=True 
+mu=4 n=11 RES MIN x71 thm3:ok thm5:ok  e.g. (((2, 5), (3, 6)), 0, 4)
+mu=4 n=11 RES MAX x1 H_unique=True 
+mu=4 n=11 RZS MIN x71 thm3:ok thm5:ok  e.g. (((2, 5), (3, 6)), 0, 4)
+mu=4 n=11 RZS MAX x1 H_unique=True 
+mu=4 n=11 R32 MIN x71 thm3:ok thm5:ok  e.g. (((2, 5), (3, 6)), 0, 4)
+mu=4 n=11 R32 MAX x1 H_unique=True 
+mu=5 n=11 SO MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 8)), 2, 11)
+mu=5 n=11 SO MAX x1 H_unique=True 
+mu=5 n=11 EU MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 8)), 2, 11)
+mu=5 n=11 EU MAX x1 H_unique=True 
+mu=5 n=11 RSO MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 8)), 2, 11)
+mu=5 n=11 RSO MAX x1 H_unique=True 
+mu=5 n=11 REU MIN x23 thm3:ok thm5:THM5a-FAIL  e.g. (((2, 3), (3, 8)), 2, 11)
+mu=5 n=11 REU MAX x1 H_unique=True 
+mu=5 n=11 ESO MIN x289 thm3:ok thm5:ok  e.g. (((2, 3), (3, 8)), 0, 9)
+mu=5 n=11 ESO MAX x1 H_unique=True 
+mu=5 n=11 ZSO MIN x289 thm3:ok thm5:ok  e.g. (((2, 3), (3, 8)), 0, 9)
+mu=5 n=11 ZSO MAX x1 H_unique=True 
+mu=5 n=11 RES MIN x289 thm3:ok thm5:ok  e.g. (((2, 3), (3, 8)), 0, 9)
+mu=5 n=11 RES MAX x1 H_unique=True 
+mu=5 n=11 RZS MIN x289 thm3:ok thm5:ok  e.g. (((2, 3), (3, 8)), 0, 9)
+mu=5 n=11 RZS MAX x1 H_unique=True 
+mu=5 n=11 R32 MIN x289 thm3:ok thm5:ok  e.g. (((2, 3), (3, 8)), 0, 9)
+mu=5 n=11 R32 MAX x1 H_unique=False 

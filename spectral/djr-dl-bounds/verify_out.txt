@@ -1,0 +1,16 @@
+Stars K_{1,n-1}: B9 = 3n-4, B3 = 2n-3 + sqrt((n-1)(5n-8)/n), largest D^L eigenvalue 2n-1
+4 B9 = 8  B3 = 8 = 8.00000000000  B9-B3 = 0  sign: 0  lambda1 = 7
+5 B9 = 11  B3 = 2*sqrt(85)/5 + 7 = 10.6878177829  B9-B3 = 0.312182217083  sign: 1  lambda1 = 9
+6 B9 = 14  B3 = sqrt(165)/3 + 9 = 13.2817441929  B9-B3 = 0.718255807112  sign: 1  lambda1 = 11
+7 B9 = 17  B3 = 9*sqrt(14)/7 + 11 = 15.8107023544  B9-B3 = 1.18929764558  sign: 1  lambda1 = 13
+8 B9 = 20  B3 = 2*sqrt(7) + 13 = 18.2915026221  B9-B3 = 1.70849737787  sign: 1  lambda1 = 15
+9 B9 = 23  B3 = 2*sqrt(74)/3 + 15 = 20.7348835114  B9-B3 = 2.26511648864  sign: 1  lambda1 = 17
+10 B9 = 26  B3 = 3*sqrt(105)/5 + 17 = 23.1481704596  B9-B3 = 2.85182954042  sign: 1  lambda1 = 19
+11 B9 = 29  B3 = sqrt(5170)/11 + 19 = 25.5366101863  B9-B3 = 3.46338981373  sign: 1  lambda1 = 21
+12 B9 = 32  B3 = sqrt(429)/3 + 21 = 27.9041050591  B9-B3 = 4.09589494093  sign: 1  lambda1 = 23
+check identity: n**2 - 6*n + 8 = (n - 4)*(n - 2)
+n=3: connected 2, transmission regular 1, B9 > B3 strictly: 0, B9 = B3: 0
+n=4: connected 6, transmission regular 2, B9 > B3 strictly: 0, B9 = B3: 1
+n=5: connected 21, transmission regular 2, B9 > B3 strictly: 1, B9 = B3: 0
+n=6: connected 112, transmission regular 5, B9 > B3 strictly: 7, B9 = B3: 0
+n=7: connected 853, transmission regular 4, B9 > B3 strictly: 52, B9 = B3: 1

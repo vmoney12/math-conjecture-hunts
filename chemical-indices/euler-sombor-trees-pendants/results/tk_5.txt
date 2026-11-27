@@ -1,0 +1,3 @@
+n 5 k 2 min 12.219705852405 cnt 1 ex DkC
+n 5 k 3 min 14.215752805533 cnt 1 ex Di_
+n 5 k 4 min 18.330302779823 cnt 1 ex Ds_

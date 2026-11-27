@@ -1,0 +1,6 @@
+DONE N=45 (orderings to 12) mismatches=0
+formula n=1..45 matches page: True
+
+real	0m2.357s
+user	0m2.303s
+sys	0m0.040s

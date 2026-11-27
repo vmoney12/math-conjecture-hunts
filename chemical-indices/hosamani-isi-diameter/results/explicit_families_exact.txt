@@ -1,0 +1,4 @@
+trees: split-leaves tree beats T* for all 3<=d<30, d+3<=n<d+120; smallest gap 1/10 0.1 at n,d (6, 3)
+unicyclic d=3: balanced C_n(a,b,c) beats C*_n for all 6<=n<400; smallest gap 16/105 0.1523809523809524 at n 6
+n=6,d=3 tree: 9/2 vs T* 22/5
+n=6 unicyclic: 27/4 vs C* 2771/420

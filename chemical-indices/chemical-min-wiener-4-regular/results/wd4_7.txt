@@ -1,0 +1,10 @@
+n 7 class spread[3333] minW 30 count 11 F?~v_
+n 7 class spread[332] minW 30 count 8 FEh}o
+n 7 class spread[22] minW 30 count 1 FEncw
+n 7 class spread[31] minW 32 count 2 FEzUo
+n 7 class clique[31] minW 33 count 1 FEzUg
+n 7 class spread[33] minW 29 count 4 FEzvO
+n 7 class clique[33] minW 29 count 3 FFzeo
+n 7 class clique[] minW 28 count 2 FFzvO
+n 7 class clique[22] minW 30 count 1 FQytW
+n 7 class clique[2] minW 29 count 2 FQzvO

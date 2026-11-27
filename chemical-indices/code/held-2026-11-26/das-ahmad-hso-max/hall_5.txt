@@ -1,0 +1,13 @@
+n=5 overall max 16.4924225025 at D?{ ; star 16.4924225025 star ok
+ p=0 max 14.8306214274 x1 DF{
+ p=1 max 13.8674595227 x1 DE{
+ p=2 max 14.1325607686 x1 DC{
+ p=3 max 10.3633989356 x1 DCw
+ p=4 max 16.4924225025 x1 D?{
+ l=0 max 16.4924225025 x1 nondominating-maximizers 0  | min 7.3005630797 x1 minimizers-with-degree-outside-{2,3} 1 DQo
+ l=1 max 14.1325607686 x1 nondominating-maximizers 0  | min 7.0710678119 x1 minimizers-with-degree-outside-{2,3} 0 
+ l=2 max 13.8674595227 x1 nondominating-maximizers 0  | min 10.0395296757 x1 minimizers-with-degree-outside-{2,3} 0 
+ l=3 max 14.8306214274 x1 nondominating-maximizers 0  | min 10.6766190873 x1 minimizers-with-degree-outside-{2,3} 0 
+ l=4 max 13.9672297464 x1 nondominating-maximizers 0  | min 12.3235209162 x1 minimizers-with-degree-outside-{2,3} 1 D]{
+ l=5 max 14.2426406871 x1 nondominating-maximizers 0  | min 14.2426406871 x1 minimizers-with-degree-outside-{2,3} 1 D^{
+ l=6 max 14.1421356237 x1 nondominating-maximizers 0  | min 14.1421356237 x1 minimizers-with-degree-outside-{2,3} 1 D~{

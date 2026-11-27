@@ -1,0 +1,10 @@
+m=3 (n=9): closed form matches brute force: [1, 9, 36, 78, 93, 54, 1]
+m=4 (n=12): closed form matches brute force: [1, 12, 66, 212, 427, 540, 404, 152, 1]
+m=5 (n=15): closed form matches brute force: [1, 15, 105, 445, 1250, 2403, 3155, 2735, 1445, 390, 1]
+m=6 (n=18): closed form matches brute force: [1, 18, 153, 804, 2886, 7398, 13770, 18558, 17721, 11446, 4578, 948, 1]
+m=7 (n=21): closed form matches brute force: [1, 21, 210, 1316, 5740, 18333, 43967, 79922, 109802, 112322, 83034, 42105, 13363, 2226, 1]
+A(D_m, -B(3m+2)) < 0 for every m = 4..400 (exact integers)
+Lemma 2.18 formula for A(J_n) confirmed by brute force for n = 9..12
+every root of A(J_n) has modulus < B(n) for every n = 9..1202 (exact Schur-Cohn)
+n=11: G_10 plus a pendant vertex has A = (1+x)A(G_10) = [1, 11, 55, 153, 249, 229, 89, 1], real root in [-87,-86], B(11) = 71
+ALL CHECKS PASSED

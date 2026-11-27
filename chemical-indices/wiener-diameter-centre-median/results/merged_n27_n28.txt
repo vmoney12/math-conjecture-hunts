@@ -1,0 +1,55 @@
+# n = 27 and 28 were run in 2 parts each (gentreeg res/mod). Part files report part-local maxima, which can sit below
+# the true maximum and can violate the conjecture; this file merges the parts into the true maximum for each diameter.
+n=27 trees=751065460
+d=2 maxW=676 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=3 maxW=832 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=4 maxW=1112 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=5 maxW=1248 maximisers=2 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=6 maxW=1472 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=7 maxW=1598 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=8 maxW=1772 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=9 maxW=1880 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=10 maxW=2052 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=11 maxW=2144 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=12 maxW=2286 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=13 maxW=2360 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=14 maxW=2464 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=15 maxW=2528 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=16 maxW=2636 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=17 maxW=2736 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=18 maxW=2836 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=19 maxW=2920 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=20 maxW=3004 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=21 maxW=3070 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=22 maxW=3136 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=23 maxW=3182 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=24 maxW=3228 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=25 maxW=3252 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=26 maxW=3276 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+n=28 trees=2023443032
+d=2 maxW=729 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=3 maxW=898 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=4 maxW=1203 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=5 maxW=1352 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=6 maxW=1597 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=7 maxW=1734 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=8 maxW=1930 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=9 maxW=2048 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=10 maxW=2235 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=11 maxW=2332 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=12 maxW=2499 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=13 maxW=2577 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=14 maxW=2706 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=15 maxW=2763 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=16 maxW=2869 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=17 maxW=2984 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=18 maxW=3089 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=19 maxW=3194 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=20 maxW=3282 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=21 maxW=3370 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=22 maxW=3439 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=23 maxW=3508 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=24 maxW=3556 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=25 maxW=3604 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=26 maxW=3629 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0
+d=27 maxW=3654 maximisers=1 centre-median-disjoint=0 not-all-on-diametral-path=0

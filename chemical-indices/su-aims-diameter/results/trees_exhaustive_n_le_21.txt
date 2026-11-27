@@ -1,0 +1,21 @@
+Sombor                       (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+reduced Sombor               (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+third Sombor a               (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+third Sombor b               (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+fourth Sombor                (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+Euler Sombor                 (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.5         (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.6         (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.7         (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.8         (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.9         (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.95        (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+general Sombor a=0.99        (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+ABS (not claimed)            (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 0
+forgotten (not claimed)      (n,d) pairs 136: T* beaten in 0; ties with another edge pattern 120 first (7, 4)
+
+real	31m27.014s
+user	30m55.089s
+sys	0m0.947s
+
+[exited with code 0]

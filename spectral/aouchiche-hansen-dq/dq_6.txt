@@ -1,0 +1,20 @@
+n=6
+max_d1 25.0838203795 ECZ?
+max_d2 12.1755443874 ECZ?
+tree_min_d1 17.4031242374 E?Bw
+tree_min_d2 7.0000000000 E?Bw
+uni_min_d1 16.7147660132 E?bw
+uni_max_d1 22.0102229291 ECZO
+uni_min_d2 7.0000000000 E?bw
+uni_max_d2 10.5753483731 ECZO
+m=5 count=6 maxd1=25.0838203795 ECZ?
+m=6 count=13 maxd1=22.0102229291 ECZO
+m=7 count=19 maxd1=20.1658063382 EQj_
+m=8 count=22 maxd1=17.9519086276 EQjg
+m=9 count=20 maxd1=16.6105754303 EQzg
+m=10 count=14 maxd1=15.1663197291 ETno
+m=11 count=9 maxd1=13.5311288741 ETnw
+m=12 count=5 maxd1=12.6055512755 EF~w ET~w
+m=13 count=2 maxd1=11.7015621187 EV~w
+m=14 count=1 maxd1=10.8284271247 E^~w
+m=15 count=1 maxd1=10.0000000000 E~~w

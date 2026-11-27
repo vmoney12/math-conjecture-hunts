@@ -1,0 +1,11 @@
+n 8 class spread[332] minW 42 count 14 GCpvVG
+n 8 class spread[31] minW 45 count 8 G?zffO
+n 8 class spread[3333] minW 42 count 31 G?zV`w
+n 8 class spread[22] minW 42 count 2 GCrbuW
+n 8 class spread[33] minW 41 count 13 GCxvf_
+n 8 class clique[] minW 40 count 6 G?~vf_
+n 8 class clique[31] minW 46 count 2 GCpuuo
+n 8 class clique[22] minW 44 count 1 GEheuo
+n 8 class clique[2] minW 41 count 2 GCxvVG
+n 8 class clique[33] minW 41 count 10 GCxvfO
+n 8 class clique[332] minW 45 count 1 GQjRak

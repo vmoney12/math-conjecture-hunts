@@ -1,0 +1,2 @@
+closed forms checked on 494 graphs, failures 0
+even p in [2,3000] not covered by the three families: [2, 4, 6, 10, 12, 18, 26, 34, 42, 82, 90, 98]

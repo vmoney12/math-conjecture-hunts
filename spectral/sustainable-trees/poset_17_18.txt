@@ -1,0 +1,4 @@
+n=17 trees=48629 sus=26781 sus_unreached=0 non=21848 non_cannot_reach_star=0
+  sanity: reachable from path (unrestricted) = 48629 of 48629
+n=18 trees=123867 sus=68817 sus_unreached=0 non=55050 non_cannot_reach_star=0
+  sanity: reachable from path (unrestricted) = 123867 of 123867

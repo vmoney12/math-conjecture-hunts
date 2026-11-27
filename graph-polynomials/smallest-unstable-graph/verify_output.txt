@@ -1,0 +1,6 @@
+G14 = (6 isolated) join 2K_4: 14 vertices, 60 edges, i(G,x) = [1, 14, 31, 20, 15, 6, 1] = (1+x)^6 + (1+4x)^2 - 1
+      roots with positive real part (Routh): 2; Hurwitz determinants not all positive
+K_9 join (6 isolated): 15 vertices, i = [1, 15, 15, 20, 15, 6, 1]; roots with positive real part (Routh): 2
+K_8 join (6 isolated): i = [1, 14, 15, 20, 15, 6, 1]; i(G, i) = 0 exactly, so roots +-i lie on the imaginary axis
+controls: K_{1,10} and K_7 join (7 isolated) pass both tests as stable
+ALL CHECKS PASSED

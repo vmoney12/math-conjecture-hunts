@@ -1,0 +1,8 @@
+HR: k<=44306 (F=981510818), m<=25581 (G=981581341); pi(1e6)check=78498
+n=4451211: a(n)=0 pairs=[] nearest miss |diff|=1 at k=614 m=7105 (pi F=17040, pi G=4434170)
+n=4451210: a(n)=17 pairs=[(614, 4434170), (4839, 3681091), (5375, 3514041), (6227, 3217057), (6484, 3119969)] nearest miss |diff|=0 at k=614 m=7105 (pi F=17040, pi G=4434170)
+n=4451212: a(n)=8 pairs=[(1398, 4374338), (1923, 4312745), (4748, 3707949), (5307, 3536151), (8772, 2104963)] nearest miss |diff|=0 at k=1398 m=7054 (pi F=76874, pi G=4374338)
+n=17229858: a(n)=0 pairs=[] nearest miss |diff|=1 at k=262 m=14584 (pi F=3668, pi G=17226189)
+n=47405314: a(n)=0 pairs=[] nearest miss |diff|=1 at k=533 m=24880 (pi F=13188, pi G=47392125)
+n=158639: a(n)=1 pairs=[(2041, 4009)] nearest miss |diff|=0 at k=2041 m=159 (pi F=154630, pi G=4009)
+n=170802: a(n)=1 pairs=[(69, 170450)] nearest miss |diff|=0 at k=69 m=1242 (pi F=352, pi G=170450)

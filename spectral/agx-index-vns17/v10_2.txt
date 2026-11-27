@@ -1,0 +1,6 @@
+n=10 graphs=3017224
+ max(l1-dbar)=1.344852191 I?ACKMF~w
+ max(l1+D)=10.763024313 ICdcsuZuo bound=10.918985947
+ max(l1*D)=28.815121563 ICdcsuZuo
+ max(l1*r)=17.355782594 ICdcuuyew
+ min(l1-alpha)=-4.763932023 I??E@_K?w bound=-6.000000000

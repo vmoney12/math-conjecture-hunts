@@ -1,0 +1,5 @@
+n=4 graphs_with_even_cycle_tested=3 constant_rho=0 smallest_spread=(np.float64(0.2360679774997898), 'C^')
+n=5 graphs_with_even_cycle_tested=13 constant_rho=0 smallest_spread=(np.float64(0.20075123112743976), 'DE{')
+n=6 graphs_with_even_cycle_tested=95 constant_rho=0 smallest_spread=(np.float64(0.0726221522031314), 'EEho')
+n=7 graphs_with_even_cycle_tested=806 constant_rho=0 smallest_spread=(np.float64(0.05467017927233142), 'F?qbo')
+n=8 graphs_with_even_cycle_tested=10975 constant_rho=0 smallest_spread=(np.float64(0.021748234122254573), 'G?qa`o')

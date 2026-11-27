@@ -1,0 +1,7 @@
+n=29: spider Im/sqrt(n) = 1.15331   A_n Im/sqrt(n) = 1.15661
+n=100: spider Im/sqrt(n) = 1.26429   A_n Im/sqrt(n) = 1.34483
+n=1000: spider Im/sqrt(n) = 1.30240   A_n Im/sqrt(n) = 1.40743
+n=10000: spider Im/sqrt(n) = 1.30615   A_n Im/sqrt(n) = 1.41354
+n=100000: spider Im/sqrt(n) = 1.30652   A_n Im/sqrt(n) = 1.41415
+n=1000000: spider Im/sqrt(n) = 1.30656   A_n Im/sqrt(n) = 1.41421
+predicted limits: spider sqrt(1+1/sqrt2) = 1.3065629648763766   A_n sqrt(2) = 1.4142135623730951

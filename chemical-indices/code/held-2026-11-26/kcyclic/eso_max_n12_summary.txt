@@ -1,0 +1,5 @@
+mu=6 n=12 ESO MAX x1 H_unique=True 
+mu=7 n=12 ESO MAX x1 H_unique=True 
+mu=8 n=12 ESO MAX x1 H_unique=True 
+mu=9 n=12 ESO MAX x1 H_unique=True 
+mu=10 n=12 ESO MAX x1 H_unique=True 

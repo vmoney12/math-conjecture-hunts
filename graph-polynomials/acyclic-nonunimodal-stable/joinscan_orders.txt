@@ -1,0 +1,12 @@
+order 24 best maxRe -0.04560 m=18 A(H)=[1, 6, 15, 20, 15, 6, 1] I(H)=[1, 6, 14, 16, 9, 2] stable count 4
+order 25 best maxRe -0.04354 m=19 A(H)=[1, 6, 15, 20, 15, 6, 1] I(H)=[1, 6, 14, 16, 9, 2] stable count 4
+order 26 best maxRe -0.04180 m=18 A(H)=[1, 8, 28, 54, 47, 24, 5] I(H)=[1, 8, 15, 16, 9, 2] stable count 12
+order 27 best maxRe -0.04006 m=19 A(H)=[1, 8, 28, 54, 47, 24, 5] I(H)=[1, 8, 15, 16, 9, 2] stable count 12
+order 28 best maxRe -0.03855 m=20 A(H)=[1, 8, 28, 52, 55, 36, 13, 2] I(H)=[1, 8, 16, 16, 9, 2] stable count 24
+order 29 best maxRe -0.03707 m=21 A(H)=[1, 8, 28, 52, 55, 36, 13, 2] I(H)=[1, 8, 16, 16, 9, 2] stable count 24
+order 30 best maxRe -0.03579 m=22 A(H)=[1, 8, 28, 56, 60, 36, 13, 2] I(H)=[1, 8, 17, 17, 9, 2] stable count 53
+order 31 best maxRe -0.03451 m=23 A(H)=[1, 8, 28, 56, 60, 36, 13, 2] I(H)=[1, 8, 17, 17, 9, 2] stable count 53
+order 32 best maxRe -0.03339 m=23 A(H)=[1, 9, 36, 76, 72, 38, 8] I(H)=[1, 9, 18, 19, 10, 2] stable count 121
+order 33 best maxRe -0.03232 m=25 A(H)=[1, 8, 28, 52, 53, 28, 6] I(H)=[1, 8, 19, 19, 8, 1] stable count 135
+order 34 best maxRe -0.03130 m=25 A(H)=[1, 9, 36, 79, 84, 48, 13, 1] I(H)=[1, 9, 19, 19, 10, 2] stable count 269
+order 35 best maxRe -0.03036 m=27 A(H)=[1, 8, 28, 54, 59, 34, 8] I(H)=[1, 8, 20, 20, 7] stable count 369

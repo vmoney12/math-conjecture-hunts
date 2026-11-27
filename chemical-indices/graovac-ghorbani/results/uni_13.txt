@@ -1,0 +1,5 @@
+n 13 graphs 13999
+m 13 all max 11.942157319523 cnt 1 : L?????????[?f~
+m 13 all min 6.851601597031 cnt 1 : L??CE@_K?o@_@_
+m 13 mindeg>=2 max 6.851601597031 cnt 1 : L??CE@_K?o@_@_
+m 13 mindeg>=2 min 6.851601597031 cnt 1 : L??CE@_K?o@_@_

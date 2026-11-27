@@ -1,0 +1,11 @@
+pool-HiGHS k=4 s=4 n=21: Optimal bound=3876.000 conj=3876 t=46s
+pool-HiGHS k=4 s=4 n=22: Optimal bound=4255.000 conj=4255 t=127s
+pool-HiGHS k=4 s=4 n=23: Optimal bound=4979.000 conj=4979 t=37s
+pool-HiGHS k=4 s=4 n=24: Optimal bound=5781.000 conj=5781 t=34s
+pool-HiGHS k=4 s=4 n=25: Optimal bound=6665.000 conj=6665 t=32s
+pool-HiGHS k=4 s=4 n=26: Optimal bound=7635.000 conj=7635 t=33s
+pool-HiGHS k=4 s=4 n=27: Optimal bound=8695.000 conj=8695 t=32s
+pool-HiGHS k=4 s=4 n=28: Optimal bound=9849.000 conj=9849 t=25s
+pool-HiGHS k=4 s=4 n=29: Optimal bound=11101.000 conj=11101 t=24s
+pool-HiGHS k=4 s=4 n=30: Optimal bound=12455.000 conj=12455 t=24s
+pool-HiGHS k=4 s=4 n=31: Optimal bound=13915.000 conj=13915 t=22s

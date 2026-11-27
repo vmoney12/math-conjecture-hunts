@@ -1,0 +1,7 @@
+K=2 n=6 theta*=0.000000 eps=0.001: LP bound 5.9960 (< n) eps=1e-06: LP bound 6.0000 (< n)
+K=3 n=14 theta*=1.414214 eps=0.001: LP bound 13.9840 (< n) eps=1e-06: LP bound 14.0000 (< n)
+K=4 n=30 theta*=2.000000 eps=0.001: LP bound 29.9362 (< n) eps=1e-06: LP bound 29.9999 (< n)
+K=5 n=62 theta*=2.288246 eps=0.001: LP bound 61.7694 (< n) eps=1e-06: LP bound 61.9998 (< n)
+K=6 n=126 theta*=2.449490 eps=0.001: LP bound 125.2369 (< n) eps=1e-06: LP bound 125.9992 (< n)
+K=7 n=254 theta*=2.548325 eps=0.001: LP bound 251.6419 (< n) eps=1e-06: LP bound 253.9974 (< n)
+K=8 n=510 theta*=2.613126 eps=0.001: LP bound 503.0954 (< n) eps=1e-06: LP bound 509.9925 (< n)

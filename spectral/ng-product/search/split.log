@@ -1,0 +1,253 @@
+== n=12 a=1 b=11
+n=12 graphs=12
+SUM n=12 k=1 maxgap=1.27897692437e-13 eq_ok=2 eq_bad=0 viol=0 best_noneq=-12
+SUM n=12 k=2 maxgap=-108 eq_ok=0 eq_bad=0 viol=0 best_noneq=-108
+SUM n=12 k=3 maxgap=-96 eq_ok=0 eq_bad=0 viol=0 best_noneq=-96
+SUM n=12 k=4 maxgap=-84 eq_ok=0 eq_bad=0 viol=0 best_noneq=-84
+SUM n=12 k=5 maxgap=-72 eq_ok=0 eq_bad=0 viol=0 best_noneq=-72
+SUM n=12 k=6 maxgap=-61 eq_ok=0 eq_bad=0 viol=0 best_noneq=-61
+SUM n=12 k=7 maxgap=-49 eq_ok=0 eq_bad=0 viol=0 best_noneq=-49
+SUM n=12 k=8 maxgap=-37 eq_ok=0 eq_bad=0 viol=0 best_noneq=-37
+SUM n=12 k=9 maxgap=-25 eq_ok=0 eq_bad=0 viol=0 best_noneq=-25
+== n=12 a=2 b=10
+n=12 graphs=161
+SUM n=12 k=1 maxgap=1.50990331349e-13 eq_ok=20 eq_bad=0 viol=0 best_noneq=-4.54621956878
+SUM n=12 k=2 maxgap=1.27897692437e-13 eq_ok=2 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=-84 eq_ok=0 eq_bad=0 viol=0 best_noneq=-84
+SUM n=12 k=4 maxgap=-72 eq_ok=0 eq_bad=0 viol=0 best_noneq=-72
+SUM n=12 k=5 maxgap=-60 eq_ok=0 eq_bad=0 viol=0 best_noneq=-60
+SUM n=12 k=6 maxgap=-52 eq_ok=0 eq_bad=0 viol=0 best_noneq=-52
+SUM n=12 k=7 maxgap=-40 eq_ok=0 eq_bad=0 viol=0 best_noneq=-40
+SUM n=12 k=8 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+SUM n=12 k=9 maxgap=-16 eq_ok=0 eq_bad=0 viol=0 best_noneq=-16
+== n=12 a=3 b=9
+n=12 graphs=2284
+SUM n=12 k=1 maxgap=2.20268248086e-13 eq_ok=190 eq_bad=0 viol=0 best_noneq=-3.34573731079
+SUM n=12 k=2 maxgap=5.68434188608e-14 eq_ok=16 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=-1.59872115546e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=-60 eq_ok=0 eq_bad=0 viol=0 best_noneq=-60
+SUM n=12 k=5 maxgap=-48 eq_ok=0 eq_bad=0 viol=0 best_noneq=-48
+SUM n=12 k=6 maxgap=-45 eq_ok=0 eq_bad=0 viol=0 best_noneq=-45
+SUM n=12 k=7 maxgap=-33 eq_ok=0 eq_bad=0 viol=0 best_noneq=-33
+SUM n=12 k=8 maxgap=-21 eq_ok=0 eq_bad=0 viol=0 best_noneq=-21
+SUM n=12 k=9 maxgap=-16 eq_ok=0 eq_bad=0 viol=0 best_noneq=-16
+== n=12 a=4 b=8
+n=12 graphs=25207
+SUM n=12 k=1 maxgap=3.33955085807e-13 eq_ok=1468 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=2 maxgap=8.881784197e-14 eq_ok=100 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=2.13162820728e-14 eq_ok=12 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=0 eq_ok=2 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=5 maxgap=-36 eq_ok=0 eq_bad=0 viol=0 best_noneq=-36
+SUM n=12 k=6 maxgap=-40 eq_ok=0 eq_bad=0 viol=0 best_noneq=-40
+SUM n=12 k=7 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+SUM n=12 k=8 maxgap=-21 eq_ok=0 eq_bad=0 viol=0 best_noneq=-21
+SUM n=12 k=9 maxgap=-20 eq_ok=0 eq_bad=0 viol=0 best_noneq=-20
+== n=12 a=5 b=7
+n=12 graphs=136758
+SUM n=12 k=1 maxgap=4.47641923529e-13 eq_ok=6500 eq_bad=0 viol=0 best_noneq=-6.04324999089
+SUM n=12 k=2 maxgap=8.881784197e-14 eq_ok=380 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=2.13162820728e-14 eq_ok=44 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=0 eq_ok=8 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=5 maxgap=-1.06581410364e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-6.51620601095
+SUM n=12 k=6 maxgap=-37 eq_ok=0 eq_bad=0 viol=0 best_noneq=-37
+SUM n=12 k=7 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+SUM n=12 k=8 maxgap=-27 eq_ok=0 eq_bad=0 viol=0 best_noneq=-27
+SUM n=12 k=9 maxgap=-22 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22
+== n=12 a=6 b=6
+n=12 graphs=251610
+SUM n=12 k=1 maxgap=4.90274487674e-13 eq_ok=11248 eq_bad=0 viol=0 best_noneq=-7.13850194456
+SUM n=12 k=2 maxgap=1.91846538655e-13 eq_ok=634 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=6.39488462184e-14 eq_ok=72 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=2.13162820728e-14 eq_ok=14 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=5 maxgap=-2.30926389122e-14 eq_ok=4 eq_bad=0 viol=0 best_noneq=-0.0526680779795
+SUM n=12 k=6 maxgap=-36 eq_ok=0 eq_bad=0 viol=0 best_noneq=-36
+SUM n=12 k=7 maxgap=-36 eq_ok=0 eq_bad=0 viol=0 best_noneq=-36
+SUM n=12 k=8 maxgap=-30 eq_ok=0 eq_bad=0 viol=0 best_noneq=-30
+SUM n=12 k=9 maxgap=-22.83281573 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22.83281573
+== n=12 a=7 b=5
+n=12 graphs=136758
+SUM n=12 k=1 maxgap=4.68958205602e-13 eq_ok=6500 eq_bad=0 viol=0 best_noneq=-6.04324999089
+SUM n=12 k=2 maxgap=1.27897692437e-13 eq_ok=380 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=4.26325641456e-14 eq_ok=44 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=-1.42108547152e-14 eq_ok=8 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=5 maxgap=-1.06581410364e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-6.51620601095
+SUM n=12 k=6 maxgap=-37 eq_ok=0 eq_bad=0 viol=0 best_noneq=-37
+SUM n=12 k=7 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+SUM n=12 k=8 maxgap=-27 eq_ok=0 eq_bad=0 viol=0 best_noneq=-27
+SUM n=12 k=9 maxgap=-22 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22
+== n=12 a=8 b=4
+n=12 graphs=25207
+SUM n=12 k=1 maxgap=2.98427949019e-13 eq_ok=1468 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=2 maxgap=1.06581410364e-13 eq_ok=100 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=3.19744231092e-14 eq_ok=12 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=-3.90798504668e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-4.73338469443
+SUM n=12 k=5 maxgap=-36 eq_ok=0 eq_bad=0 viol=0 best_noneq=-36
+SUM n=12 k=6 maxgap=-40 eq_ok=0 eq_bad=0 viol=0 best_noneq=-40
+SUM n=12 k=7 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+SUM n=12 k=8 maxgap=-21 eq_ok=0 eq_bad=0 viol=0 best_noneq=-21
+SUM n=12 k=9 maxgap=-20 eq_ok=0 eq_bad=0 viol=0 best_noneq=-20
+== n=12 a=9 b=3
+n=12 graphs=2284
+SUM n=12 k=1 maxgap=1.75859327101e-13 eq_ok=190 eq_bad=0 viol=0 best_noneq=-3.34573731079
+SUM n=12 k=2 maxgap=4.26325641456e-14 eq_ok=16 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=-4.26325641456e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-2.73597752809
+SUM n=12 k=4 maxgap=-60 eq_ok=0 eq_bad=0 viol=0 best_noneq=-60
+SUM n=12 k=5 maxgap=-48 eq_ok=0 eq_bad=0 viol=0 best_noneq=-48
+SUM n=12 k=6 maxgap=-45 eq_ok=0 eq_bad=0 viol=0 best_noneq=-45
+SUM n=12 k=7 maxgap=-33 eq_ok=0 eq_bad=0 viol=0 best_noneq=-33
+SUM n=12 k=8 maxgap=-21 eq_ok=0 eq_bad=0 viol=0 best_noneq=-21
+SUM n=12 k=9 maxgap=-16 eq_ok=0 eq_bad=0 viol=0 best_noneq=-16
+== n=12 a=10 b=2
+n=12 graphs=161
+SUM n=12 k=1 maxgap=1.172395514e-13 eq_ok=20 eq_bad=0 viol=0 best_noneq=-4.54621956878
+SUM n=12 k=2 maxgap=-3.5527136788e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-1.2122461732
+SUM n=12 k=3 maxgap=-84 eq_ok=0 eq_bad=0 viol=0 best_noneq=-84
+SUM n=12 k=4 maxgap=-72 eq_ok=0 eq_bad=0 viol=0 best_noneq=-72
+SUM n=12 k=5 maxgap=-60 eq_ok=0 eq_bad=0 viol=0 best_noneq=-60
+SUM n=12 k=6 maxgap=-52 eq_ok=0 eq_bad=0 viol=0 best_noneq=-52
+SUM n=12 k=7 maxgap=-40 eq_ok=0 eq_bad=0 viol=0 best_noneq=-40
+SUM n=12 k=8 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+SUM n=12 k=9 maxgap=-16 eq_ok=0 eq_bad=0 viol=0 best_noneq=-16
+== n=12 a=11 b=1
+n=12 graphs=12
+SUM n=12 k=1 maxgap=1.95399252334e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-12
+SUM n=12 k=2 maxgap=-108 eq_ok=0 eq_bad=0 viol=0 best_noneq=-108
+SUM n=12 k=3 maxgap=-96 eq_ok=0 eq_bad=0 viol=0 best_noneq=-96
+SUM n=12 k=4 maxgap=-84 eq_ok=0 eq_bad=0 viol=0 best_noneq=-84
+SUM n=12 k=5 maxgap=-72 eq_ok=0 eq_bad=0 viol=0 best_noneq=-72
+SUM n=12 k=6 maxgap=-61 eq_ok=0 eq_bad=0 viol=0 best_noneq=-61
+SUM n=12 k=7 maxgap=-49 eq_ok=0 eq_bad=0 viol=0 best_noneq=-49
+SUM n=12 k=8 maxgap=-37 eq_ok=0 eq_bad=0 viol=0 best_noneq=-37
+SUM n=12 k=9 maxgap=-25 eq_ok=0 eq_bad=0 viol=0 best_noneq=-25
+== n=13 a=1 b=12
+n=13 graphs=13
+SUM n=13 k=1 maxgap=4.97379915032e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-13
+SUM n=13 k=2 maxgap=-130 eq_ok=0 eq_bad=0 viol=0 best_noneq=-130
+SUM n=13 k=3 maxgap=-117 eq_ok=0 eq_bad=0 viol=0 best_noneq=-117
+SUM n=13 k=4 maxgap=-104 eq_ok=0 eq_bad=0 viol=0 best_noneq=-104
+SUM n=13 k=5 maxgap=-91 eq_ok=0 eq_bad=0 viol=0 best_noneq=-91
+SUM n=13 k=6 maxgap=-78 eq_ok=0 eq_bad=0 viol=0 best_noneq=-78
+SUM n=13 k=7 maxgap=-66 eq_ok=0 eq_bad=0 viol=0 best_noneq=-66
+SUM n=13 k=8 maxgap=-53 eq_ok=0 eq_bad=0 viol=0 best_noneq=-53
+SUM n=13 k=9 maxgap=-40 eq_ok=0 eq_bad=0 viol=0 best_noneq=-40
+== n=13 a=2 b=11
+n=13 graphs=203
+SUM n=13 k=1 maxgap=1.27897692437e-13 eq_ok=22 eq_bad=0 viol=0 best_noneq=-4.94017436889
+SUM n=13 k=2 maxgap=4.61852778244e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=-104 eq_ok=0 eq_bad=0 viol=0 best_noneq=-104
+SUM n=13 k=4 maxgap=-91 eq_ok=0 eq_bad=0 viol=0 best_noneq=-91
+SUM n=13 k=5 maxgap=-78 eq_ok=0 eq_bad=0 viol=0 best_noneq=-78
+SUM n=13 k=6 maxgap=-65 eq_ok=0 eq_bad=0 viol=0 best_noneq=-65
+SUM n=13 k=7 maxgap=-56 eq_ok=0 eq_bad=0 viol=0 best_noneq=-56
+SUM n=13 k=8 maxgap=-43 eq_ok=0 eq_bad=0 viol=0 best_noneq=-43
+SUM n=13 k=9 maxgap=-30 eq_ok=0 eq_bad=0 viol=0 best_noneq=-30
+== n=13 a=3 b=10
+n=13 graphs=3790
+SUM n=13 k=1 maxgap=3.41060513165e-13 eq_ok=250 eq_bad=0 viol=0 best_noneq=-3.35845397194
+SUM n=13 k=2 maxgap=4.97379915032e-14 eq_ok=18 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=0 eq_ok=2 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=-78 eq_ok=0 eq_bad=0 viol=0 best_noneq=-78
+SUM n=13 k=5 maxgap=-65 eq_ok=0 eq_bad=0 viol=0 best_noneq=-65
+SUM n=13 k=6 maxgap=-52 eq_ok=0 eq_bad=0 viol=0 best_noneq=-52
+SUM n=13 k=7 maxgap=-48 eq_ok=0 eq_bad=0 viol=0 best_noneq=-48
+SUM n=13 k=8 maxgap=-35 eq_ok=0 eq_bad=0 viol=0 best_noneq=-35
+SUM n=13 k=9 maxgap=-22 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22
+== n=13 a=4 b=9
+n=13 graphs=64167
+SUM n=13 k=1 maxgap=4.28101998295e-13 eq_ok=2648 eq_bad=0 viol=0 best_noneq=-4.82461629923
+SUM n=13 k=2 maxgap=1.65201186064e-13 eq_ok=140 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=4.79616346638e-14 eq_ok=14 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=-7.1054273576e-15 eq_ok=2 eq_bad=0 viol=0 best_noneq=-4.50694489103
+SUM n=13 k=5 maxgap=-52 eq_ok=0 eq_bad=0 viol=0 best_noneq=-52
+SUM n=13 k=6 maxgap=-39 eq_ok=0 eq_bad=0 viol=0 best_noneq=-39
+SUM n=13 k=7 maxgap=-42 eq_ok=0 eq_bad=0 viol=0 best_noneq=-42
+SUM n=13 k=8 maxgap=-29 eq_ok=0 eq_bad=0 viol=0 best_noneq=-29
+SUM n=13 k=9 maxgap=-22 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22
+== n=13 a=5 b=8
+n=13 graphs=613894
+SUM n=13 k=1 maxgap=6.19948536951e-13 eq_ok=18686 eq_bad=0 viol=0 best_noneq=-6.09532463606
+SUM n=13 k=2 maxgap=1.88293824976e-13 eq_ok=772 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=3.5527136788e-14 eq_ok=68 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=2.30926389122e-14 eq_ok=10 eq_bad=0 viol=0 best_noneq=-4.50694489103
+SUM n=13 k=5 maxgap=0 eq_ok=2 eq_bad=0 viol=0 best_noneq=-6.96667900321
+SUM n=13 k=6 maxgap=-26 eq_ok=0 eq_bad=0 viol=0 best_noneq=-26
+SUM n=13 k=7 maxgap=-38 eq_ok=0 eq_bad=0 viol=0 best_noneq=-38
+SUM n=13 k=8 maxgap=-29 eq_ok=0 eq_bad=0 viol=0 best_noneq=-29
+SUM n=13 k=9 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+== n=13 a=6 b=7
+n=13 graphs=2141733
+SUM n=13 k=1 maxgap=7.67386154621e-13 eq_ok=57152 eq_bad=0 viol=0 best_noneq=-7.31507829348
+SUM n=13 k=2 maxgap=2.34479102801e-13 eq_ok=2106 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=4.79616346638e-14 eq_ok=174 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=7.1054273576e-15 eq_ok=26 eq_bad=0 viol=0 best_noneq=-4.50694489103
+SUM n=13 k=5 maxgap=-1.42108547152e-14 eq_ok=6 eq_bad=0 viol=0 best_noneq=-1.17928571968
+SUM n=13 k=6 maxgap=-1.15463194561e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-6.57181271011
+SUM n=13 k=7 maxgap=-38 eq_ok=0 eq_bad=0 viol=0 best_noneq=-38
+SUM n=13 k=8 maxgap=-37 eq_ok=0 eq_bad=0 viol=0 best_noneq=-37
+SUM n=13 k=9 maxgap=-31 eq_ok=0 eq_bad=0 viol=0 best_noneq=-31
+== n=13 a=7 b=6
+n=13 graphs=2141733
+SUM n=13 k=1 maxgap=7.06990022081e-13 eq_ok=57152 eq_bad=0 viol=0 best_noneq=-7.31507829348
+SUM n=13 k=2 maxgap=2.04281036531e-13 eq_ok=2106 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=6.03961325396e-14 eq_ok=174 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=0 eq_ok=26 eq_bad=0 viol=0 best_noneq=-4.50694489103
+SUM n=13 k=5 maxgap=-3.73034936274e-14 eq_ok=6 eq_bad=0 viol=0 best_noneq=-1.17928571968
+SUM n=13 k=6 maxgap=-8.17124146124e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-6.57181271011
+SUM n=13 k=7 maxgap=-38 eq_ok=0 eq_bad=0 viol=0 best_noneq=-38
+SUM n=13 k=8 maxgap=-37 eq_ok=0 eq_bad=0 viol=0 best_noneq=-37
+SUM n=13 k=9 maxgap=-31 eq_ok=0 eq_bad=0 viol=0 best_noneq=-31
+== n=13 a=8 b=5
+n=13 graphs=613894
+SUM n=13 k=1 maxgap=5.96855898038e-13 eq_ok=18686 eq_bad=0 viol=0 best_noneq=-6.09532463606
+SUM n=13 k=2 maxgap=2.54019028034e-13 eq_ok=772 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=7.46069872548e-14 eq_ok=68 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=0 eq_ok=10 eq_bad=0 viol=0 best_noneq=-4.50694489103
+SUM n=13 k=5 maxgap=-5.15143483426e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-6.96667900321
+SUM n=13 k=6 maxgap=-26 eq_ok=0 eq_bad=0 viol=0 best_noneq=-26
+SUM n=13 k=7 maxgap=-38 eq_ok=0 eq_bad=0 viol=0 best_noneq=-38
+SUM n=13 k=8 maxgap=-29 eq_ok=0 eq_bad=0 viol=0 best_noneq=-29
+SUM n=13 k=9 maxgap=-28 eq_ok=0 eq_bad=0 viol=0 best_noneq=-28
+== n=13 a=9 b=4
+n=13 graphs=64167
+SUM n=13 k=1 maxgap=4.05009359383e-13 eq_ok=2648 eq_bad=0 viol=0 best_noneq=-4.82461629923
+SUM n=13 k=2 maxgap=1.1901590824e-13 eq_ok=140 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=9.23705556488e-14 eq_ok=14 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=0 eq_ok=2 eq_bad=0 viol=0 best_noneq=-4.50694489103
+SUM n=13 k=5 maxgap=-52 eq_ok=0 eq_bad=0 viol=0 best_noneq=-52
+SUM n=13 k=6 maxgap=-39 eq_ok=0 eq_bad=0 viol=0 best_noneq=-39
+SUM n=13 k=7 maxgap=-42 eq_ok=0 eq_bad=0 viol=0 best_noneq=-42
+SUM n=13 k=8 maxgap=-29 eq_ok=0 eq_bad=0 viol=0 best_noneq=-29
+SUM n=13 k=9 maxgap=-22 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22
+== n=13 a=10 b=3
+n=13 graphs=3790
+SUM n=13 k=1 maxgap=3.00204305859e-13 eq_ok=250 eq_bad=0 viol=0 best_noneq=-3.35845397194
+SUM n=13 k=2 maxgap=4.61852778244e-14 eq_ok=18 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=-7.1054273576e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-2.65419019693
+SUM n=13 k=4 maxgap=-78 eq_ok=0 eq_bad=0 viol=0 best_noneq=-78
+SUM n=13 k=5 maxgap=-65 eq_ok=0 eq_bad=0 viol=0 best_noneq=-65
+SUM n=13 k=6 maxgap=-52 eq_ok=0 eq_bad=0 viol=0 best_noneq=-52
+SUM n=13 k=7 maxgap=-48 eq_ok=0 eq_bad=0 viol=0 best_noneq=-48
+SUM n=13 k=8 maxgap=-35 eq_ok=0 eq_bad=0 viol=0 best_noneq=-35
+SUM n=13 k=9 maxgap=-22 eq_ok=0 eq_bad=0 viol=0 best_noneq=-22
+== n=13 a=11 b=2
+n=13 graphs=203
+SUM n=13 k=1 maxgap=1.84741111298e-13 eq_ok=22 eq_bad=0 viol=0 best_noneq=-4.94017436889
+SUM n=13 k=2 maxgap=0 eq_ok=2 eq_bad=0 viol=0 best_noneq=-1.19175012845
+SUM n=13 k=3 maxgap=-104 eq_ok=0 eq_bad=0 viol=0 best_noneq=-104
+SUM n=13 k=4 maxgap=-91 eq_ok=0 eq_bad=0 viol=0 best_noneq=-91
+SUM n=13 k=5 maxgap=-78 eq_ok=0 eq_bad=0 viol=0 best_noneq=-78
+SUM n=13 k=6 maxgap=-65 eq_ok=0 eq_bad=0 viol=0 best_noneq=-65
+SUM n=13 k=7 maxgap=-56 eq_ok=0 eq_bad=0 viol=0 best_noneq=-56
+SUM n=13 k=8 maxgap=-43 eq_ok=0 eq_bad=0 viol=0 best_noneq=-43
+SUM n=13 k=9 maxgap=-30 eq_ok=0 eq_bad=0 viol=0 best_noneq=-30
+== n=13 a=12 b=1
+n=13 graphs=13
+SUM n=13 k=1 maxgap=2.30926389122e-14 eq_ok=2 eq_bad=0 viol=0 best_noneq=-13
+SUM n=13 k=2 maxgap=-130 eq_ok=0 eq_bad=0 viol=0 best_noneq=-130
+SUM n=13 k=3 maxgap=-117 eq_ok=0 eq_bad=0 viol=0 best_noneq=-117
+SUM n=13 k=4 maxgap=-104 eq_ok=0 eq_bad=0 viol=0 best_noneq=-104
+SUM n=13 k=5 maxgap=-91 eq_ok=0 eq_bad=0 viol=0 best_noneq=-91
+SUM n=13 k=6 maxgap=-78 eq_ok=0 eq_bad=0 viol=0 best_noneq=-78
+SUM n=13 k=7 maxgap=-66 eq_ok=0 eq_bad=0 viol=0 best_noneq=-66
+SUM n=13 k=8 maxgap=-53 eq_ok=0 eq_bad=0 viol=0 best_noneq=-53
+SUM n=13 k=9 maxgap=-40 eq_ok=0 eq_bad=0 viol=0 best_noneq=-40

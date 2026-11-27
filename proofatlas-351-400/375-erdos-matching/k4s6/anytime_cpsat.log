@@ -1,0 +1,54 @@
+k=4 s=6 n=29 conj=17550 loaded 0 cuts
+  round 1: status OPTIMAL, best 23751, bound 23751 (conj 17550), solutions 1, new cuts 380, pool 380, t=2s
+  round 2: status OPTIMAL, best 17550, bound 17550 (conj 17550), solutions 20, new cuts 0, pool 380, t=18s
+{"k": 4, "s": 6, "n": 29, "status": "PROVED", "conj": 17550, "rounds": 2, "cuts": 380, "time": 17.7}
+k=4 s=6 n=30 conj=17550 loaded 380 cuts
+  round 1: status FEASIBLE, best 18785, bound 22797 (conj 17550), solutions 16, new cuts 5101, pool 5481, t=36s
+  round 2: status OPTIMAL, best 17550, bound 17550 (conj 17550), solutions 7, new cuts 0, pool 5481, t=133s
+{"k": 4, "s": 6, "n": 30, "status": "PROVED", "conj": 17550, "rounds": 2, "cuts": 5481, "time": 133.5}
+k=4 s=6 n=31 conj=18815 loaded 5481 cuts
+  round 1: status FEASIBLE, best 18842, bound 31465 (conj 18815), solutions 1, new cuts 363, pool 5844, t=409s
+  round 2: status OPTIMAL, best 18815, bound 18815 (conj 18815), solutions 1, new cuts 0, pool 5844, t=560s
+{"k": 4, "s": 6, "n": 31, "status": "PROVED", "conj": 18815, "rounds": 2, "cuts": 5844, "time": 560.2}
+k=4 s=6 n=32 conj=21010 loaded 5844 cuts
+  round 1: status OPTIMAL, best 21010, bound 21010 (conj 21010), solutions 1, new cuts 0, pool 5844, t=30s
+{"k": 4, "s": 6, "n": 32, "status": "PROVED", "conj": 21010, "rounds": 1, "cuts": 5844, "time": 30.4}
+k=4 s=6 n=33 conj=23370 loaded 5844 cuts
+  round 1: status OPTIMAL, best 23370, bound 23370 (conj 23370), solutions 1, new cuts 0, pool 5844, t=16s
+{"k": 4, "s": 6, "n": 33, "status": "PROVED", "conj": 23370, "rounds": 1, "cuts": 5844, "time": 15.8}
+k=4 s=6 n=34 conj=25901 loaded 5844 cuts
+  round 1: status OPTIMAL, best 25901, bound 25901 (conj 25901), solutions 1, new cuts 0, pool 5844, t=12s
+{"k": 4, "s": 6, "n": 34, "status": "PROVED", "conj": 25901, "rounds": 1, "cuts": 5844, "time": 11.8}
+k=4 s=6 n=35 conj=28609 loaded 5844 cuts
+  round 1: status OPTIMAL, best 28609, bound 28609 (conj 28609), solutions 1, new cuts 0, pool 5844, t=11s
+{"k": 4, "s": 6, "n": 35, "status": "PROVED", "conj": 28609, "rounds": 1, "cuts": 5844, "time": 10.9}
+k=4 s=6 n=36 conj=31500 loaded 5844 cuts
+  round 1: status OPTIMAL, best 31500, bound 31500 (conj 31500), solutions 1, new cuts 0, pool 5844, t=11s
+{"k": 4, "s": 6, "n": 36, "status": "PROVED", "conj": 31500, "rounds": 1, "cuts": 5844, "time": 10.9}
+k=4 s=6 n=37 conj=34580 loaded 5844 cuts
+  round 1: status OPTIMAL, best 34580, bound 34580 (conj 34580), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 37, "status": "PROVED", "conj": 34580, "rounds": 1, "cuts": 5844, "time": 10.4}
+k=4 s=6 n=38 conj=37855 loaded 5844 cuts
+  round 1: status OPTIMAL, best 37855, bound 37855 (conj 37855), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 38, "status": "PROVED", "conj": 37855, "rounds": 1, "cuts": 5844, "time": 10.3}
+k=4 s=6 n=39 conj=41331 loaded 5844 cuts
+  round 1: status OPTIMAL, best 41331, bound 41331 (conj 41331), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 39, "status": "PROVED", "conj": 41331, "rounds": 1, "cuts": 5844, "time": 10.3}
+k=4 s=6 n=40 conj=45014 loaded 5844 cuts
+  round 1: status OPTIMAL, best 45014, bound 45014 (conj 45014), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 40, "status": "PROVED", "conj": 45014, "rounds": 1, "cuts": 5844, "time": 10.3}
+k=4 s=6 n=41 conj=48910 loaded 5844 cuts
+  round 1: status OPTIMAL, best 48910, bound 48910 (conj 48910), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 41, "status": "PROVED", "conj": 48910, "rounds": 1, "cuts": 5844, "time": 10.4}
+k=4 s=6 n=42 conj=53025 loaded 5844 cuts
+  round 1: status OPTIMAL, best 53025, bound 53025 (conj 53025), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 42, "status": "PROVED", "conj": 53025, "rounds": 1, "cuts": 5844, "time": 9.7}
+k=4 s=6 n=43 conj=57365 loaded 5844 cuts
+  round 1: status OPTIMAL, best 57365, bound 57365 (conj 57365), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 43, "status": "PROVED", "conj": 57365, "rounds": 1, "cuts": 5844, "time": 9.7}
+k=4 s=6 n=44 conj=61936 loaded 5844 cuts
+  round 1: status OPTIMAL, best 61936, bound 61936 (conj 61936), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 44, "status": "PROVED", "conj": 61936, "rounds": 1, "cuts": 5844, "time": 10.1}
+k=4 s=6 n=45 conj=66744 loaded 5844 cuts
+  round 1: status OPTIMAL, best 66744, bound 66744 (conj 66744), solutions 1, new cuts 0, pool 5844, t=10s
+{"k": 4, "s": 6, "n": 45, "status": "PROVED", "conj": 66744, "rounds": 1, "cuts": 5844, "time": 10.4}

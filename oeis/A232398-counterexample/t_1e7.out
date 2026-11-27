@@ -1,0 +1,4 @@
+form 1: 23 values, 273 pair sums, n=4..10000000 need=2
+ONE 39529
+ONE 7565047
+DONE form=1 n=4..10000000 need=2 zeros=0 odd_ones=2 max_sums_used=273 of 273 mr_tests=0

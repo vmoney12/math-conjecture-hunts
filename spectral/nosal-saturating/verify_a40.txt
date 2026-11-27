@@ -1,0 +1,16 @@
+# a=40,d=10 explicit checks
+## 40 10 0 179
+n 239 m 8060 (formula 8060) f 870 (formula 870) K4-free True
+Collatz-Wielandt lower bound c = 89.779045207840, c^2 - m = 2.769584e-01, certified lambda>sqrt(m): True
+numeric lambda of full adjacency 89.7790452078, lambda^2-m = 0.276958
+(f-m/9)/sqrt(m) = -0.284654
+## 40 10 2 175
+n 239 m 8062 (formula 8062) f 870 (formula 870) K4-free True
+Collatz-Wielandt lower bound c = 89.789010790449, c^2 - m = 6.645873e-02, certified lambda>sqrt(m): True
+numeric lambda of full adjacency 89.7890107904, lambda^2-m = 0.066459
+(f-m/9)/sqrt(m) = -0.287094
+## 40 10 3 173
+n 239 m 8063 (formula 8063) f 870 (formula 870) K4-free True
+Collatz-Wielandt lower bound c = 89.793992337822, c^2 - m = -3.894004e-02, certified lambda>sqrt(m): False
+numeric lambda of full adjacency 89.7939923378, lambda^2-m = -0.038940
+(f-m/9)/sqrt(m) = -0.288314

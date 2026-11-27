@@ -1,0 +1,13 @@
+bm-singular n=1
+bm-singular n=2
+bm-singular n=4
+bm-singular n=6
+bm-singular n=7
+bm-singular n=11
+bm-singular n=14
+bm-singular n=15
+bm-singular n=21
+d=2 N=100000 p=998244353: 9 n in [1,N] claimed singular; final L=100000
+real	2m33.646s
+user	2m30.692s
+sys	0m0.043s

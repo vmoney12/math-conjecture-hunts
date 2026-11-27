@@ -1,0 +1,13 @@
+identity EUS = n(n-1) - 2N3 - sum delta: holds on 300 random connected graphs of girth >= 5
+exceptions (n, g, max EUS, EUS(U), edges, degrees, graph6):
+ n=7 g=5 max=33.081597 U=30.140461 m=8 degrees=[3, 3, 2, 2, 2, 2, 2] FCR`o
+ n=8 g=5 max=45.263496 U=39.585594 m=10 degrees=[3, 3, 3, 3, 2, 2, 2, 2] G?q`qg
+ n=8 g=6 max=36.545699 U=33.604563 m=9 degrees=[3, 3, 2, 2, 2, 2, 2, 2] GCOf?w
+ n=9 g=5 max=57.330308 U=51.044264 m=12 degrees=[3, 3, 3, 3, 3, 3, 2, 2, 2] HCOf@pS
+ n=9 g=6 max=43.926085 U=43.049696 m=10 degrees=[4, 3, 2, 2, 2, 2, 2, 2, 1] H?`@F?]
+ n=10 g=5 max=77.942286 U=64.512183 m=15 degrees=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3] ICOf@pSb?
+ n=10 g=6 max=56.188427 U=54.508366 m=12 degrees=[4, 4, 2, 2, 2, 2, 2, 2, 2, 2] I?`@?boBo
+ n=11 g=5 max=85.184692 U=79.986630 m=16 degrees=[4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1] J?`@F?kQck?
+ n=12 g=5 max=99.422505 U=97.465832 m=18 degrees=[4, 4, 4, 3, 3, 3, 3, 3, 3, 2, 2, 2] K??ED@_MaiPc
+ n=13 g=5 max=119.758522 U=116.948592 m=21 degrees=[4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] L?AEB?oDCqHcIc
+all other (n,g) with 5<=g<=n<=17: unique maximiser is U(n,g)

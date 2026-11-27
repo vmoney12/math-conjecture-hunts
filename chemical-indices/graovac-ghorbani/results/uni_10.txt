@@ -1,0 +1,5 @@
+n 10 graphs 657
+m 10 all max 8.952640365640 cnt 1 : I????B_fw
+m 10 all min 5.656854249492 cnt 1 : I?BDA_gE?
+m 10 mindeg>=2 max 5.656854249492 cnt 1 : I?BDA_gE?
+m 10 mindeg>=2 min 5.656854249492 cnt 1 : I?BDA_gE?

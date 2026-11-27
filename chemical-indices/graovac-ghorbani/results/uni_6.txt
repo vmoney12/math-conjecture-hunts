@@ -1,0 +1,5 @@
+n 6 graphs 13
+m 6 all max 4.913991716301 cnt 1 : E?qw
+m 6 all min 4.000000000000 cnt 1 : EEh_
+m 6 mindeg>=2 max 4.000000000000 cnt 1 : EEh_
+m 6 mindeg>=2 min 4.000000000000 cnt 1 : EEh_

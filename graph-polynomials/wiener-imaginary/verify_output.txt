@@ -1,0 +1,18 @@
+n=26: spider max Im in [5.782660861, 5.782660861]   A_n max Im in [5.725538844, 5.725538844]   spider wins
+n=27: spider max Im in [5.928828736, 5.928828736]   A_n max Im in [5.898011078, 5.898011078]   spider wins
+n=28: spider max Im in [6.071442994, 6.071442994]   A_n max Im in [6.065543458, 6.065543458]   spider wins
+n=29: spider max Im in [6.210753051, 6.210753051]   A_n max Im in [6.228539639, 6.228539639]   A_n WINS (counterexample)
+   spider reduced Wiener polynomial coefficients (x^0 up): [28, 280, 48, 47, 2, 1]
+   A_29   reduced Wiener polynomial coefficients (x^0 up): [28, 199, 46, 45, 44, 41, 2, 1]
+n=30: spider max Im in [6.346980232, 6.346980232]   A_n max Im in [6.387350957, 6.387350957]   A_n WINS (counterexample)
+n=31: spider max Im in [6.480322035, 6.480322036]   A_n max Im in [6.542285474, 6.542285474]   A_n WINS (counterexample)
+n=32: spider max Im in [6.610955600, 6.610955600]   A_n max Im in [6.693615107, 6.693615107]   A_n WINS (counterexample)
+n=33: spider max Im in [6.739040542, 6.739040542]   A_n max Im in [6.841581307, 6.841581307]   A_n WINS (counterexample)
+n=34: spider max Im in [6.864721305, 6.864721306]   A_n max Im in [6.986399649, 6.986399649]   A_n WINS (counterexample)
+n=35: spider max Im in [6.988129114, 6.988129114]   A_n max Im in [7.128263556, 7.128263556]   A_n WINS (counterexample)
+n=36: spider max Im in [7.109383614, 7.109383614]   A_n max Im in [7.267347371, 7.267347371]   A_n WINS (counterexample)
+n=37: spider max Im in [7.228594263, 7.228594263]   A_n max Im in [7.403808895, 7.403808895]   A_n WINS (counterexample)
+n=38: spider max Im in [7.345861511, 7.345861511]   A_n max Im in [7.537791509, 7.537791509]   A_n WINS (counterexample)
+n=39: spider max Im in [7.461277803, 7.461277803]   A_n max Im in [7.669425956, 7.669425957]   A_n WINS (counterexample)
+n=40: spider max Im in [7.574928456, 7.574928456]   A_n max Im in [7.798831853, 7.798831853]   A_n WINS (counterexample)
+ALL CHECKS PASSED

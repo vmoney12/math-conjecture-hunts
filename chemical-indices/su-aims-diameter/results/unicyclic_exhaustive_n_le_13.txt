@@ -1,0 +1,728 @@
+Sombor n 4 d 2 claimed 13.201807 max 13.201807 ok 
+Sombor n 5 d 2 claimed 20.01891 max 20.01891 ok 
+Sombor n 5 d 3 claimed 17.778299 max 17.778299 ok 
+Sombor n 6 d 2 claimed 28.895815 max 28.895815 ok 
+Sombor n 6 d 3 claimed 24.486176 max 24.486176 ok 
+Sombor n 6 d 4 claimed 20.74676 max 20.74676 ok 
+Sombor n 7 d 2 claimed 39.808588 max 39.808588 ok 
+Sombor n 7 d 3 claimed 33.281004 max 33.281004 ok 
+Sombor n 7 d 4 claimed 27.563863 max 27.563863 ok 
+Sombor n 7 d 5 claimed 23.426102 max 23.426102 ok 
+Sombor n 8 d 2 claimed 52.743986 max 52.743986 ok 
+Sombor n 8 d 3 claimed 44.131638 max 44.131638 ok 
+Sombor n 8 d 4 claimed 36.440768 max 36.440768 ok 
+Sombor n 8 d 5 claimed 30.243205 max 30.243205 ok 
+Sombor n 8 d 6 claimed 26.254529 max 26.254529 ok 
+Sombor n 9 d 2 claimed 67.694396 max 67.694396 ok 
+Sombor n 9 d 3 claimed 57.019051 max 57.019051 ok 
+Sombor n 9 d 4 claimed 47.353541 max 47.353541 ok 
+Sombor n 9 d 5 claimed 39.12011 max 39.12011 ok 
+Sombor n 9 d 6 claimed 33.071632 max 33.071632 ok 
+Sombor n 9 d 7 claimed 29.082956 max 29.082956 ok 
+Sombor n 10 d 2 claimed 84.655212 max 84.655212 ok 
+Sombor n 10 d 3 claimed 71.93159 max 71.93159 ok 
+Sombor n 10 d 4 claimed 60.288939 max 60.288939 ok 
+Sombor n 10 d 5 claimed 50.032883 max 50.032883 ok 
+Sombor n 10 d 6 claimed 41.948537 max 41.948537 ok 
+Sombor n 10 d 7 claimed 35.900059 max 35.900059 ok 
+Sombor n 10 d 8 claimed 31.911383 max 31.911383 ok 
+Sombor n 11 d 2 claimed 103.62351 max 103.62351 ok 
+Sombor n 11 d 3 claimed 88.861902 max 88.861902 ok 
+Sombor n 11 d 4 claimed 75.239349 max 75.239349 ok 
+Sombor n 11 d 5 claimed 62.968281 max 62.968281 ok 
+Sombor n 11 d 6 claimed 52.86131 max 52.86131 ok 
+Sombor n 11 d 7 claimed 44.776964 max 44.776964 ok 
+Sombor n 11 d 8 claimed 38.728486 max 38.728486 ok 
+Sombor n 11 d 9 claimed 34.739811 max 34.739811 ok 
+Sombor n 12 d 2 claimed 124.597356 max 124.597356 ok 
+Sombor n 12 d 3 claimed 107.805179 max 107.805179 ok 
+Sombor n 12 d 4 claimed 92.200165 max 92.200165 ok 
+Sombor n 12 d 5 claimed 77.918691 max 77.918691 ok 
+Sombor n 12 d 6 claimed 65.796708 max 65.796708 ok 
+Sombor n 12 d 7 claimed 55.689737 max 55.689737 ok 
+Sombor n 12 d 8 claimed 47.605391 max 47.605391 ok 
+Sombor n 12 d 9 claimed 41.556913 max 41.556913 ok 
+Sombor n 12 d 10 claimed 37.568238 max 37.568238 ok 
+Sombor n 13 d 2 claimed 147.575423 max 147.575423 ok 
+Sombor n 13 d 3 claimed 128.758172 max 128.758172 ok 
+Sombor n 13 d 4 claimed 111.168463 max 111.168463 ok 
+Sombor n 13 d 5 claimed 94.879507 max 94.879507 ok 
+Sombor n 13 d 6 claimed 80.747118 max 80.747118 ok 
+Sombor n 13 d 7 claimed 68.625135 max 68.625135 ok 
+Sombor n 13 d 8 claimed 58.518164 max 58.518164 ok 
+Sombor n 13 d 9 claimed 50.433818 max 50.433818 ok 
+Sombor n 13 d 10 claimed 44.385341 max 44.385341 ok 
+Sombor n 13 d 11 claimed 40.396665 max 40.396665 ok 
+Sombor                     cases 55 claimed graph beaten 0; ties 0
+reduced Sombor n 4 d 2 claimed 7.88635 max 7.88635 ok 
+reduced Sombor n 5 d 2 claimed 13.738769 max 13.738769 ok 
+reduced Sombor n 5 d 3 claimed 11.300563 max 11.300563 ok 
+reduced Sombor n 6 d 2 claimed 21.660425 max 21.660425 ok 
+reduced Sombor n 6 d 3 claimed 17.003897 max 17.003897 ok 
+reduced Sombor n 6 d 4 claimed 12.944272 max 12.944272 ok 
+reduced Sombor n 7 d 2 claimed 31.612253 max 31.612253 ok 
+reduced Sombor n 7 d 3 claimed 24.83131 max 24.83131 ok 
+reduced Sombor n 7 d 4 claimed 18.796691 max 18.796691 ok 
+reduced Sombor n 7 d 5 claimed 14.18034 max 14.18034 ok 
+reduced Sombor n 8 d 2 claimed 43.579739 max 43.579739 ok 
+reduced Sombor n 8 d 3 claimed 34.720252 max 34.720252 ok 
+reduced Sombor n 8 d 4 claimed 26.718347 max 26.718347 ok 
+reduced Sombor n 8 d 5 claimed 20.032759 max 20.032759 ok 
+reduced Sombor n 8 d 6 claimed 15.594553 max 15.594553 ok 
+reduced Sombor n 9 d 2 claimed 57.556349 max 57.556349 ok 
+reduced Sombor n 9 d 3 claimed 46.643386 max 46.643386 ok 
+reduced Sombor n 9 d 4 claimed 36.670175 max 36.670175 ok 
+reduced Sombor n 9 d 5 claimed 27.954415 max 27.954415 ok 
+reduced Sombor n 9 d 6 claimed 21.446973 max 21.446973 ok 
+reduced Sombor n 9 d 7 claimed 17.008767 max 17.008767 ok 
+reduced Sombor n 10 d 2 claimed 73.538729 max 73.538729 ok 
+reduced Sombor n 10 d 3 claimed 60.587246 max 60.587246 ok 
+reduced Sombor n 10 d 4 claimed 48.637661 max 48.637661 ok 
+reduced Sombor n 10 d 5 claimed 37.906243 max 37.906243 ok 
+reduced Sombor n 10 d 6 claimed 29.368629 max 29.368629 ok 
+reduced Sombor n 10 d 7 claimed 22.861186 max 22.861186 ok 
+reduced Sombor n 10 d 8 claimed 18.422981 max 18.422981 ok 
+reduced Sombor n 11 d 2 claimed 91.524984 max 91.524984 ok 
+reduced Sombor n 11 d 3 claimed 76.544537 max 76.544537 ok 
+reduced Sombor n 11 d 4 claimed 62.614272 max 62.614272 ok 
+reduced Sombor n 11 d 5 claimed 49.873729 max 49.873729 ok 
+reduced Sombor n 11 d 6 claimed 39.320457 max 39.320457 ok 
+reduced Sombor n 11 d 7 claimed 30.782842 max 30.782842 ok 
+reduced Sombor n 11 d 8 claimed 24.2754 max 24.2754 ok 
+reduced Sombor n 11 d 9 claimed 19.837194 max 19.837194 ok 
+reduced Sombor n 12 d 2 claimed 111.513965 max 111.513965 ok 
+reduced Sombor n 12 d 3 claimed 94.510998 max 94.510998 ok 
+reduced Sombor n 12 d 4 claimed 78.596651 max 78.596651 ok 
+reduced Sombor n 12 d 5 claimed 63.85034 max 63.85034 ok 
+reduced Sombor n 12 d 6 claimed 51.287943 max 51.287943 ok 
+reduced Sombor n 12 d 7 claimed 40.73467 max 40.73467 ok 
+reduced Sombor n 12 d 8 claimed 32.197056 max 32.197056 ok 
+reduced Sombor n 12 d 9 claimed 25.689614 max 25.689614 ok 
+reduced Sombor n 12 d 10 claimed 21.251408 max 21.251408 ok 
+reduced Sombor n 13 d 2 claimed 133.504936 max 133.504936 ok 
+reduced Sombor n 13 d 3 claimed 114.483983 max 114.483983 ok 
+reduced Sombor n 13 d 4 claimed 96.582906 max 96.582906 ok 
+reduced Sombor n 13 d 5 claimed 79.832719 max 79.832719 ok 
+reduced Sombor n 13 d 6 claimed 65.264553 max 65.264553 ok 
+reduced Sombor n 13 d 7 claimed 52.702156 max 52.702156 ok 
+reduced Sombor n 13 d 8 claimed 42.148884 max 42.148884 ok 
+reduced Sombor n 13 d 9 claimed 33.611269 max 33.611269 ok 
+reduced Sombor n 13 d 10 claimed 27.103827 max 27.103827 ok 
+reduced Sombor n 13 d 11 claimed 22.665621 max 22.665621 ok 
+reduced Sombor             cases 55 claimed graph beaten 0; ties 0
+third Sombor a n 4 d 2 claimed 43.095965 max 43.095965 ok 
+third Sombor a n 5 d 2 claimed 68.716589 max 68.716589 ok 
+third Sombor a n 5 d 3 claimed 58.646055 max 58.646055 ok 
+third Sombor a n 6 d 2 claimed 103.455703 max 103.455703 ok 
+third Sombor a n 6 d 3 claimed 83.547356 max 83.547356 ok 
+third Sombor a n 6 d 4 claimed 68.420397 max 68.420397 ok 
+third Sombor a n 7 d 2 claimed 147.249835 max 147.249835 ok 
+third Sombor a n 7 d 3 claimed 117.704663 max 117.704663 ok 
+third Sombor a n 7 d 4 claimed 94.041022 max 94.041022 ok 
+third Sombor a n 7 d 5 claimed 76.26949 max 76.26949 ok 
+third Sombor a n 8 d 2 claimed 200.053146 max 200.053146 ok 
+third Sombor a n 8 d 3 claimed 161.022772 max 161.022772 ok 
+third Sombor a n 8 d 4 claimed 128.780135 max 128.780135 ok 
+third Sombor a n 8 d 5 claimed 101.890115 max 101.890115 ok 
+third Sombor a n 8 d 6 claimed 85.155256 max 85.155256 ok 
+third Sombor a n 9 d 2 claimed 261.833901 max 261.833901 ok 
+third Sombor a n 9 d 3 claimed 213.43116 max 213.43116 ok 
+third Sombor a n 9 d 4 claimed 172.574267 max 172.574267 ok 
+third Sombor a n 9 d 5 claimed 136.629229 max 136.629229 ok 
+third Sombor a n 9 d 6 claimed 110.775881 max 110.775881 ok 
+third Sombor a n 9 d 7 claimed 94.041022 max 94.041022 ok 
+third Sombor a n 10 d 2 claimed 332.569983 max 332.569983 ok 
+third Sombor a n 10 d 3 claimed 274.879821 max 274.879821 ok 
+third Sombor a n 10 d 4 claimed 225.377578 max 225.377578 ok 
+third Sombor a n 10 d 5 claimed 180.42336 max 180.42336 ok 
+third Sombor a n 10 d 6 claimed 145.514995 max 145.514995 ok 
+third Sombor a n 10 d 7 claimed 119.661647 max 119.661647 ok 
+third Sombor a n 10 d 8 claimed 102.926788 max 102.926788 ok 
+third Sombor a n 11 d 2 claimed 412.245684 max 412.245684 ok 
+third Sombor a n 11 d 3 claimed 345.333174 max 345.333174 ok 
+third Sombor a n 11 d 4 claimed 287.158334 max 287.158334 ok 
+third Sombor a n 11 d 5 claimed 233.226672 max 233.226672 ok 
+third Sombor a n 11 d 6 claimed 189.309126 max 189.309126 ok 
+third Sombor a n 11 d 7 claimed 154.40076 max 154.40076 ok 
+third Sombor a n 11 d 8 claimed 128.547413 max 128.547413 ok 
+third Sombor a n 11 d 9 claimed 111.812554 max 111.812554 ok 
+third Sombor a n 12 d 2 claimed 500.849611 max 500.849611 ok 
+third Sombor a n 12 d 3 claimed 424.7655 max 424.7655 ok 
+third Sombor a n 12 d 4 claimed 357.894416 max 357.894416 ok 
+third Sombor a n 12 d 5 claimed 295.007427 max 295.007427 ok 
+third Sombor a n 12 d 6 claimed 242.112437 max 242.112437 ok 
+third Sombor a n 12 d 7 claimed 198.194892 max 198.194892 ok 
+third Sombor a n 12 d 8 claimed 163.286526 max 163.286526 ok 
+third Sombor a n 12 d 9 claimed 137.433179 max 137.433179 ok 
+third Sombor a n 12 d 10 claimed 120.69832 max 120.69832 ok 
+third Sombor a n 13 d 2 claimed 598.373333 max 598.373333 ok 
+third Sombor a n 13 d 3 claimed 513.157862 max 513.157862 ok 
+third Sombor a n 13 d 4 claimed 437.570116 max 437.570116 ok 
+third Sombor a n 13 d 5 claimed 365.743509 max 365.743509 ok 
+third Sombor a n 13 d 6 claimed 303.893193 max 303.893193 ok 
+third Sombor a n 13 d 7 claimed 250.998203 max 250.998203 ok 
+third Sombor a n 13 d 8 claimed 207.080658 max 207.080658 ok 
+third Sombor a n 13 d 9 claimed 172.172292 max 172.172292 ok 
+third Sombor a n 13 d 10 claimed 146.318945 max 146.318945 ok 
+third Sombor a n 13 d 11 claimed 129.584086 max 129.584086 ok 
+third Sombor a             cases 55 claimed graph beaten 0; ties 0
+third Sombor b n 4 d 2 claimed 13.061617 max 13.061617 ok 
+third Sombor b n 5 d 2 claimed 17.092042 max 17.092042 ok 
+third Sombor b n 5 d 3 claimed 16.574024 max 16.574024 ok 
+third Sombor b n 6 d 2 claimed 21.304668 max 21.304668 ok 
+third Sombor b n 6 d 3 claimed 20.528623 max 20.528623 ok 
+third Sombor b n 6 d 4 claimed 19.840049 max 19.840049 ok 
+third Sombor b n 7 d 2 claimed 25.609266 max 25.609266 ok 
+third Sombor b n 7 d 3 claimed 24.69962 max 24.69962 ok 
+third Sombor b n 7 d 4 claimed 23.870473 max 23.870473 ok 
+third Sombor b n 7 d 5 claimed 22.842979 max 22.842979 ok 
+third Sombor b n 8 d 2 claimed 29.964253 max 29.964253 ok 
+third Sombor b n 8 d 3 claimed 28.983011 max 28.983011 ok 
+third Sombor b n 8 d 4 claimed 28.0831 max 28.0831 ok 
+third Sombor b n 8 d 5 claimed 26.873404 max 26.873404 ok 
+third Sombor b n 8 d 6 claimed 25.984572 max 25.984572 ok 
+third Sombor b n 9 d 2 claimed 34.348761 max 34.348761 ok 
+third Sombor b n 9 d 3 claimed 33.328622 max 33.328622 ok 
+third Sombor b n 9 d 4 claimed 32.387697 max 32.387697 ok 
+third Sombor b n 9 d 5 claimed 31.08603 max 31.08603 ok 
+third Sombor b n 9 d 6 claimed 30.014997 max 30.014997 ok 
+third Sombor b n 9 d 7 claimed 29.126164 max 29.126164 ok 
+third Sombor b n 10 d 2 claimed 38.751523 max 38.751523 ok 
+third Sombor b n 10 d 3 claimed 37.710599 max 37.710599 ok 
+third Sombor b n 10 d 4 claimed 36.742684 max 36.742684 ok 
+third Sombor b n 10 d 5 claimed 35.390628 max 35.390628 ok 
+third Sombor b n 10 d 6 claimed 34.227623 max 34.227623 ok 
+third Sombor b n 10 d 7 claimed 33.156589 max 33.156589 ok 
+third Sombor b n 10 d 8 claimed 32.267757 max 32.267757 ok 
+third Sombor b n 11 d 2 claimed 43.166075 max 43.166075 ok 
+third Sombor b n 11 d 3 claimed 42.114794 max 42.114794 ok 
+third Sombor b n 11 d 4 claimed 41.127193 max 41.127193 ok 
+third Sombor b n 11 d 5 claimed 39.745615 max 39.745615 ok 
+third Sombor b n 11 d 6 claimed 38.53222 max 38.53222 ok 
+third Sombor b n 11 d 7 claimed 37.369215 max 37.369215 ok 
+third Sombor b n 11 d 8 claimed 36.298182 max 36.298182 ok 
+third Sombor b n 11 d 9 claimed 35.40935 max 35.40935 ok 
+third Sombor b n 12 d 2 claimed 47.588518 max 47.588518 ok 
+third Sombor b n 12 d 3 claimed 46.533055 max 46.533055 ok 
+third Sombor b n 12 d 4 claimed 45.529955 max 45.529955 ok 
+third Sombor b n 12 d 5 claimed 44.130123 max 44.130123 ok 
+third Sombor b n 12 d 6 claimed 42.887207 max 42.887207 ok 
+third Sombor b n 12 d 7 claimed 41.673813 max 41.673813 ok 
+third Sombor b n 12 d 8 claimed 40.510808 max 40.510808 ok 
+third Sombor b n 12 d 9 claimed 39.439774 max 39.439774 ok 
+third Sombor b n 12 d 10 claimed 38.550942 max 38.550942 ok 
+third Sombor b n 13 d 2 claimed 52.016403 max 52.016403 ok 
+third Sombor b n 13 d 3 claimed 50.960479 max 50.960479 ok 
+third Sombor b n 13 d 4 claimed 49.944507 max 49.944507 ok 
+third Sombor b n 13 d 5 claimed 48.532885 max 48.542042 BEATEN (((1, 2), 1), ((1, 3), 1), ((1, 9), 6), ((2, 3), 2), ((2, 9), 3))
+third Sombor b n 13 d 6 claimed 47.271716 max 47.271716 ok 
+third Sombor b n 13 d 7 claimed 46.0288 max 46.0288 ok 
+third Sombor b n 13 d 8 claimed 44.815406 max 44.815406 ok 
+third Sombor b n 13 d 9 claimed 43.652401 max 43.652401 ok 
+third Sombor b n 13 d 10 claimed 42.581367 max 42.581367 ok 
+third Sombor b n 13 d 11 claimed 41.692535 max 41.692535 ok 
+third Sombor b             cases 55 claimed graph beaten 1 first n=13 d=5 claimed 48.53289 max 48.54204 (((1, 2), 1), ((1, 3), 1), ((1, 9), 6), ((2, 3), 2), ((2, 9), 3)); ties 0
+fourth Sombor n 4 d 2 claimed 37.337829 max 37.337829 ok 
+fourth Sombor n 5 d 2 claimed 77.506581 max 77.506581 ok 
+fourth Sombor n 5 d 3 claimed 55.009287 max 55.009287 ok 
+fourth Sombor n 6 d 2 claimed 148.691367 max 148.691367 ok 
+fourth Sombor n 6 d 3 claimed 94.241831 max 94.241831 ok 
+fourth Sombor n 6 d 4 claimed 62.109287 max 62.109287 ok 
+fourth Sombor n 7 d 2 claimed 260.367505 max 260.367505 ok 
+fourth Sombor n 7 d 3 claimed 164.256756 max 164.256756 ok 
+fourth Sombor n 7 d 4 claimed 102.278039 max 102.278039 ok 
+fourth Sombor n 7 d 5 claimed 67.273716 max 67.273716 ok 
+fourth Sombor n 8 d 2 claimed 422.026673 max 422.026673 ok 
+fourth Sombor n 8 d 3 claimed 274.52038 max 274.52038 ok 
+fourth Sombor n 8 d 4 claimed 173.462825 max 173.462825 ok 
+fourth Sombor n 8 d 5 claimed 107.442469 max 107.442469 ok 
+fourth Sombor n 8 d 6 claimed 73.556901 max 73.556901 ok 
+fourth Sombor n 9 d 2 claimed 643.151502 max 643.151502 ok 
+fourth Sombor n 9 d 3 claimed 434.547471 max 434.547471 ok 
+fourth Sombor n 9 d 4 claimed 285.138964 max 285.138964 ok 
+fourth Sombor n 9 d 5 claimed 178.627254 max 178.627254 ok 
+fourth Sombor n 9 d 6 claimed 113.725654 max 113.725654 ok 
+fourth Sombor n 9 d 7 claimed 79.840087 max 79.840087 ok 
+fourth Sombor n 10 d 2 claimed 933.212434 max 933.212434 ok 
+fourth Sombor n 10 d 3 claimed 653.850702 max 653.850702 ok 
+fourth Sombor n 10 d 4 claimed 446.798131 max 446.798131 ok 
+fourth Sombor n 10 d 5 claimed 290.303393 max 290.303393 ok 
+fourth Sombor n 10 d 6 claimed 184.910439 max 184.910439 ok 
+fourth Sombor n 10 d 7 claimed 120.008839 max 120.008839 ok 
+fourth Sombor n 10 d 8 claimed 86.123272 max 86.123272 ok 
+fourth Sombor n 11 d 2 claimed 1301.669441 max 1301.669441 ok 
+fourth Sombor n 11 d 3 claimed 941.929186 max 941.929186 ok 
+fourth Sombor n 11 d 4 claimed 667.92296 max 667.92296 ok 
+fourth Sombor n 11 d 5 claimed 451.962561 max 451.962561 ok 
+fourth Sombor n 11 d 6 claimed 296.586578 max 296.586578 ok 
+fourth Sombor n 11 d 7 claimed 191.193625 max 191.193625 ok 
+fourth Sombor n 11 d 8 claimed 126.292025 max 126.292025 ok 
+fourth Sombor n 11 d 9 claimed 92.406457 max 92.406457 ok 
+fourth Sombor n 12 d 2 claimed 1757.974369 max 1757.974369 ok 
+fourth Sombor n 12 d 3 claimed 1308.267829 max 1308.267829 ok 
+fourth Sombor n 12 d 4 claimed 957.983893 max 957.983893 ok 
+fourth Sombor n 12 d 5 claimed 673.08739 max 673.08739 ok 
+fourth Sombor n 12 d 6 claimed 458.245746 max 458.245746 ok 
+fourth Sombor n 12 d 7 claimed 302.869763 max 302.869763 ok 
+fourth Sombor n 12 d 8 claimed 197.47681 max 197.47681 ok 
+fourth Sombor n 12 d 9 claimed 132.57521 max 132.57521 ok 
+fourth Sombor n 12 d 10 claimed 98.689643 max 98.689643 ok 
+fourth Sombor n 13 d 2 claimed 2311.572949 max 2311.572949 ok 
+fourth Sombor n 13 d 3 claimed 1762.339405 max 1764.257554 BEATEN (((1, 11), 9), ((2, 2), 2), ((2, 11), 2))
+fourth Sombor n 13 d 4 claimed 1326.440899 max 1326.440899 ok 
+fourth Sombor n 13 d 5 claimed 963.148322 max 963.148322 ok 
+fourth Sombor n 13 d 6 claimed 679.370575 max 679.370575 ok 
+fourth Sombor n 13 d 7 claimed 464.528931 max 464.528931 ok 
+fourth Sombor n 13 d 8 claimed 309.152949 max 309.152949 ok 
+fourth Sombor n 13 d 9 claimed 203.759995 max 203.759995 ok 
+fourth Sombor n 13 d 10 claimed 138.858395 max 138.858395 ok 
+fourth Sombor n 13 d 11 claimed 104.972828 max 104.972828 ok 
+fourth Sombor              cases 55 claimed graph beaten 1 first n=13 d=3 claimed 1762.33941 max 1764.25755 (((1, 11), 9), ((2, 2), 2), ((2, 11), 2)); ties 0
+Euler Sombor n 4 d 2 claimed 15.787451 max 15.787451 ok 
+Euler Sombor n 5 d 2 claimed 23.212258 max 23.212258 ok 
+Euler Sombor n 5 d 3 claimed 21.125053 max 21.125053 ok 
+Euler Sombor n 6 d 2 claimed 32.657391 max 32.657391 ok 
+Euler Sombor n 6 d 3 claimed 28.503867 max 28.503867 ok 
+Euler Sombor n 6 d 4 claimed 24.646698 max 24.646698 ok 
+Euler Sombor n 7 d 2 claimed 44.116061 max 44.116061 ok 
+Euler Sombor n 7 d 3 claimed 37.912741 max 37.912741 ok 
+Euler Sombor n 7 d 4 claimed 32.071506 max 32.071506 ok 
+Euler Sombor n 7 d 5 claimed 28.045797 max 28.045797 ok 
+Euler Sombor n 8 d 2 claimed 57.583979 max 57.583979 ok 
+Euler Sombor n 8 d 3 claimed 49.342561 max 49.342561 ok 
+Euler Sombor n 8 d 4 claimed 41.516638 max 41.516638 ok 
+Euler Sombor n 8 d 5 claimed 35.470605 max 35.470605 ok 
+Euler Sombor n 8 d 6 claimed 31.509899 max 31.509899 ok 
+Euler Sombor n 9 d 2 claimed 73.058427 max 73.058427 ok 
+Euler Sombor n 9 d 3 claimed 62.78717 max 62.78717 ok 
+Euler Sombor n 9 d 4 claimed 52.975308 max 52.975308 ok 
+Euler Sombor n 9 d 5 claimed 44.915737 max 44.915737 ok 
+Euler Sombor n 9 d 6 claimed 38.934706 max 38.934706 ok 
+Euler Sombor n 9 d 7 claimed 34.974001 max 34.974001 ok 
+Euler Sombor n 10 d 2 claimed 90.537629 max 90.537629 ok 
+Euler Sombor n 10 d 3 claimed 78.242482 max 78.242482 ok 
+Euler Sombor n 10 d 4 claimed 66.443227 max 66.443227 ok 
+Euler Sombor n 10 d 5 claimed 56.374407 max 56.374407 ok 
+Euler Sombor n 10 d 6 claimed 48.379839 max 48.379839 ok 
+Euler Sombor n 10 d 7 claimed 42.398808 max 42.398808 ok 
+Euler Sombor n 10 d 8 claimed 38.438102 max 38.438102 ok 
+Euler Sombor n 11 d 2 claimed 110.020389 max 110.020389 ok 
+Euler Sombor n 11 d 3 claimed 95.70574 max 95.70574 ok 
+Euler Sombor n 11 d 4 claimed 81.917674 max 81.917674 ok 
+Euler Sombor n 11 d 5 claimed 69.842326 max 69.842326 ok 
+Euler Sombor n 11 d 6 claimed 59.838509 max 59.838509 ok 
+Euler Sombor n 11 d 7 claimed 51.84394 max 51.84394 ok 
+Euler Sombor n 11 d 8 claimed 45.86291 max 45.86291 ok 
+Euler Sombor n 11 d 9 claimed 41.902204 max 41.902204 ok 
+Euler Sombor n 12 d 2 claimed 131.505876 max 131.505876 ok 
+Euler Sombor n 12 d 3 claimed 115.175035 max 115.175035 ok 
+Euler Sombor n 12 d 4 claimed 99.396876 max 99.396876 ok 
+Euler Sombor n 12 d 5 claimed 85.316773 max 85.316773 ok 
+Euler Sombor n 12 d 6 claimed 73.306427 max 73.306427 ok 
+Euler Sombor n 12 d 7 claimed 63.302611 max 63.302611 ok 
+Euler Sombor n 12 d 8 claimed 55.308042 max 55.308042 ok 
+Euler Sombor n 12 d 9 claimed 49.327011 max 49.327011 ok 
+Euler Sombor n 12 d 10 claimed 45.366305 max 45.366305 ok 
+Euler Sombor n 13 d 2 claimed 154.993497 max 154.993497 ok 
+Euler Sombor n 13 d 3 claimed 136.649015 max 136.649015 ok 
+Euler Sombor n 13 d 4 claimed 118.879637 max 118.879637 ok 
+Euler Sombor n 13 d 5 claimed 102.795975 max 102.795975 ok 
+Euler Sombor n 13 d 6 claimed 88.780875 max 88.780875 ok 
+Euler Sombor n 13 d 7 claimed 76.770529 max 76.770529 ok 
+Euler Sombor n 13 d 8 claimed 66.766712 max 66.766712 ok 
+Euler Sombor n 13 d 9 claimed 58.772144 max 58.772144 ok 
+Euler Sombor n 13 d 10 claimed 52.791113 max 52.791113 ok 
+Euler Sombor n 13 d 11 claimed 48.830407 max 48.830407 ok 
+Euler Sombor               cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.5 n 4 d 2 claimed 13.201807 max 13.201807 ok 
+general Sombor a=0.5 n 5 d 2 claimed 20.01891 max 20.01891 ok 
+general Sombor a=0.5 n 5 d 3 claimed 17.778299 max 17.778299 ok 
+general Sombor a=0.5 n 6 d 2 claimed 28.895815 max 28.895815 ok 
+general Sombor a=0.5 n 6 d 3 claimed 24.486176 max 24.486176 ok 
+general Sombor a=0.5 n 6 d 4 claimed 20.74676 max 20.74676 ok 
+general Sombor a=0.5 n 7 d 2 claimed 39.808588 max 39.808588 ok 
+general Sombor a=0.5 n 7 d 3 claimed 33.281004 max 33.281004 ok 
+general Sombor a=0.5 n 7 d 4 claimed 27.563863 max 27.563863 ok 
+general Sombor a=0.5 n 7 d 5 claimed 23.426102 max 23.426102 ok 
+general Sombor a=0.5 n 8 d 2 claimed 52.743986 max 52.743986 ok 
+general Sombor a=0.5 n 8 d 3 claimed 44.131638 max 44.131638 ok 
+general Sombor a=0.5 n 8 d 4 claimed 36.440768 max 36.440768 ok 
+general Sombor a=0.5 n 8 d 5 claimed 30.243205 max 30.243205 ok 
+general Sombor a=0.5 n 8 d 6 claimed 26.254529 max 26.254529 ok 
+general Sombor a=0.5 n 9 d 2 claimed 67.694396 max 67.694396 ok 
+general Sombor a=0.5 n 9 d 3 claimed 57.019051 max 57.019051 ok 
+general Sombor a=0.5 n 9 d 4 claimed 47.353541 max 47.353541 ok 
+general Sombor a=0.5 n 9 d 5 claimed 39.12011 max 39.12011 ok 
+general Sombor a=0.5 n 9 d 6 claimed 33.071632 max 33.071632 ok 
+general Sombor a=0.5 n 9 d 7 claimed 29.082956 max 29.082956 ok 
+general Sombor a=0.5 n 10 d 2 claimed 84.655212 max 84.655212 ok 
+general Sombor a=0.5 n 10 d 3 claimed 71.93159 max 71.93159 ok 
+general Sombor a=0.5 n 10 d 4 claimed 60.288939 max 60.288939 ok 
+general Sombor a=0.5 n 10 d 5 claimed 50.032883 max 50.032883 ok 
+general Sombor a=0.5 n 10 d 6 claimed 41.948537 max 41.948537 ok 
+general Sombor a=0.5 n 10 d 7 claimed 35.900059 max 35.900059 ok 
+general Sombor a=0.5 n 10 d 8 claimed 31.911383 max 31.911383 ok 
+general Sombor a=0.5 n 11 d 2 claimed 103.62351 max 103.62351 ok 
+general Sombor a=0.5 n 11 d 3 claimed 88.861902 max 88.861902 ok 
+general Sombor a=0.5 n 11 d 4 claimed 75.239349 max 75.239349 ok 
+general Sombor a=0.5 n 11 d 5 claimed 62.968281 max 62.968281 ok 
+general Sombor a=0.5 n 11 d 6 claimed 52.86131 max 52.86131 ok 
+general Sombor a=0.5 n 11 d 7 claimed 44.776964 max 44.776964 ok 
+general Sombor a=0.5 n 11 d 8 claimed 38.728486 max 38.728486 ok 
+general Sombor a=0.5 n 11 d 9 claimed 34.739811 max 34.739811 ok 
+general Sombor a=0.5 n 12 d 2 claimed 124.597356 max 124.597356 ok 
+general Sombor a=0.5 n 12 d 3 claimed 107.805179 max 107.805179 ok 
+general Sombor a=0.5 n 12 d 4 claimed 92.200165 max 92.200165 ok 
+general Sombor a=0.5 n 12 d 5 claimed 77.918691 max 77.918691 ok 
+general Sombor a=0.5 n 12 d 6 claimed 65.796708 max 65.796708 ok 
+general Sombor a=0.5 n 12 d 7 claimed 55.689737 max 55.689737 ok 
+general Sombor a=0.5 n 12 d 8 claimed 47.605391 max 47.605391 ok 
+general Sombor a=0.5 n 12 d 9 claimed 41.556913 max 41.556913 ok 
+general Sombor a=0.5 n 12 d 10 claimed 37.568238 max 37.568238 ok 
+general Sombor a=0.5 n 13 d 2 claimed 147.575423 max 147.575423 ok 
+general Sombor a=0.5 n 13 d 3 claimed 128.758172 max 128.758172 ok 
+general Sombor a=0.5 n 13 d 4 claimed 111.168463 max 111.168463 ok 
+general Sombor a=0.5 n 13 d 5 claimed 94.879507 max 94.879507 ok 
+general Sombor a=0.5 n 13 d 6 claimed 80.747118 max 80.747118 ok 
+general Sombor a=0.5 n 13 d 7 claimed 68.625135 max 68.625135 ok 
+general Sombor a=0.5 n 13 d 8 claimed 58.518164 max 58.518164 ok 
+general Sombor a=0.5 n 13 d 9 claimed 50.433818 max 50.433818 ok 
+general Sombor a=0.5 n 13 d 10 claimed 44.385341 max 44.385341 ok 
+general Sombor a=0.5 n 13 d 11 claimed 40.396665 max 40.396665 ok 
+general Sombor a=0.5       cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.6 n 4 d 2 claimed 16.782847 max 16.782847 ok 
+general Sombor a=0.6 n 5 d 2 claimed 26.497662 max 26.497662 ok 
+general Sombor a=0.6 n 5 d 3 claimed 22.946241 max 22.946241 ok 
+general Sombor a=0.6 n 6 d 2 claimed 39.753291 max 39.753291 ok 
+general Sombor a=0.6 n 6 d 3 claimed 32.520789 max 32.520789 ok 
+general Sombor a=0.6 n 6 d 4 claimed 26.601289 max 26.601289 ok 
+general Sombor a=0.6 n 7 d 2 claimed 56.686911 max 56.686911 ok 
+general Sombor a=0.6 n 7 d 3 claimed 45.667131 max 45.667131 ok 
+general Sombor a=0.6 n 7 d 4 claimed 36.316104 max 36.316104 ok 
+general Sombor a=0.6 n 7 d 5 claimed 29.906532 max 29.906532 ok 
+general Sombor a=0.6 n 8 d 2 claimed 77.421041 max 77.421041 ok 
+general Sombor a=0.6 n 8 d 3 claimed 62.515306 max 62.515306 ok 
+general Sombor a=0.6 n 8 d 4 claimed 49.571733 max 49.571733 ok 
+general Sombor a=0.6 n 8 d 5 claimed 39.621346 max 39.621346 ok 
+general Sombor a=0.6 n 8 d 6 claimed 33.388734 max 33.388734 ok 
+general Sombor a=0.6 n 9 d 2 claimed 102.066401 max 102.066401 ok 
+general Sombor a=0.6 n 9 d 3 claimed 83.181545 max 83.181545 ok 
+general Sombor a=0.6 n 9 d 4 claimed 66.505353 max 66.505353 ok 
+general Sombor a=0.6 n 9 d 5 claimed 52.876976 max 52.876976 ok 
+general Sombor a=0.6 n 9 d 6 claimed 43.103549 max 43.103549 ok 
+general Sombor a=0.6 n 9 d 7 claimed 36.870936 max 36.870936 ok 
+general Sombor a=0.6 n 10 d 2 claimed 130.72377 max 130.72377 ok 
+general Sombor a=0.6 n 10 d 3 claimed 107.771942 max 107.771942 ok 
+general Sombor a=0.6 n 10 d 4 claimed 87.239484 max 87.239484 ok 
+general Sombor a=0.6 n 10 d 5 claimed 69.810595 max 69.810595 ok 
+general Sombor a=0.6 n 10 d 6 claimed 56.359178 max 56.359178 ok 
+general Sombor a=0.6 n 10 d 7 claimed 46.585751 max 46.585751 ok 
+general Sombor a=0.6 n 10 d 8 claimed 40.353138 max 40.353138 ok 
+general Sombor a=0.6 n 11 d 2 claimed 163.485529 max 163.485529 ok 
+general Sombor a=0.6 n 11 d 3 claimed 136.384019 max 136.384019 ok 
+general Sombor a=0.6 n 11 d 4 claimed 111.884843 max 111.884843 ok 
+general Sombor a=0.6 n 11 d 5 claimed 90.544726 max 90.544726 ok 
+general Sombor a=0.6 n 11 d 6 claimed 73.292798 max 73.292798 ok 
+general Sombor a=0.6 n 11 d 7 claimed 59.84138 max 59.84138 ok 
+general Sombor a=0.6 n 11 d 8 claimed 50.067953 max 50.067953 ok 
+general Sombor a=0.6 n 11 d 9 claimed 43.835341 max 43.835341 ok 
+general Sombor a=0.6 n 12 d 2 claimed 200.436924 max 200.436924 ok 
+general Sombor a=0.6 n 12 d 3 claimed 169.10785 max 169.10785 ok 
+general Sombor a=0.6 n 12 d 4 claimed 140.542212 max 140.542212 ok 
+general Sombor a=0.6 n 12 d 5 claimed 115.190085 max 115.190085 ok 
+general Sombor a=0.6 n 12 d 6 claimed 94.026928 max 94.026928 ok 
+general Sombor a=0.6 n 12 d 7 claimed 76.775 max 76.775 ok 
+general Sombor a=0.6 n 12 d 8 claimed 63.323583 max 63.323583 ok 
+general Sombor a=0.6 n 12 d 9 claimed 53.550155 max 53.550155 ok 
+general Sombor a=0.6 n 12 d 10 claimed 47.317543 max 47.317543 ok 
+general Sombor a=0.6 n 13 d 2 claimed 241.657098 max 241.657098 ok 
+general Sombor a=0.6 n 13 d 3 claimed 206.027032 max 206.027032 ok 
+general Sombor a=0.6 n 13 d 4 claimed 173.303972 max 173.303972 ok 
+general Sombor a=0.6 n 13 d 5 claimed 143.847455 max 143.847455 ok 
+general Sombor a=0.6 n 13 d 6 claimed 118.672288 max 118.672288 ok 
+general Sombor a=0.6 n 13 d 7 claimed 97.509131 max 97.509131 ok 
+general Sombor a=0.6 n 13 d 8 claimed 80.257202 max 80.257202 ok 
+general Sombor a=0.6 n 13 d 9 claimed 66.805785 max 66.805785 ok 
+general Sombor a=0.6 n 13 d 10 claimed 57.032358 max 57.032358 ok 
+general Sombor a=0.6 n 13 d 11 claimed 50.799745 max 50.799745 ok 
+general Sombor a=0.6       cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.7 n 4 d 2 claimed 21.34351 max 21.34351 ok 
+general Sombor a=0.7 n 5 d 2 claimed 35.103346 max 35.103346 ok 
+general Sombor a=0.7 n 5 d 3 claimed 29.63123 max 29.63123 ok 
+general Sombor a=0.7 n 6 d 2 claimed 54.757436 max 54.757436 ok 
+general Sombor a=0.7 n 6 d 3 claimed 43.226855 max 43.226855 ok 
+general Sombor a=0.7 n 6 d 4 claimed 34.112832 max 34.112832 ok 
+general Sombor a=0.7 n 7 d 2 claimed 80.835701 max 80.835701 ok 
+general Sombor a=0.7 n 7 d 3 claimed 62.748293 max 62.748293 ok 
+general Sombor a=0.7 n 7 d 4 claimed 47.872668 max 47.872668 ok 
+general Sombor a=0.7 n 7 d 5 claimed 38.2084 max 38.2084 ok 
+general Sombor a=0.7 n 8 d 2 claimed 113.811869 max 113.811869 ok 
+general Sombor a=0.7 n 8 d 3 claimed 88.71946 max 88.71946 ok 
+general Sombor a=0.7 n 8 d 4 claimed 67.526758 max 67.526758 ok 
+general Sombor a=0.7 n 8 d 5 claimed 51.968237 max 51.968237 ok 
+general Sombor a=0.7 n 8 d 6 claimed 42.495494 max 42.495494 ok 
+general Sombor a=0.7 n 9 d 2 claimed 154.117304 max 154.117304 ok 
+general Sombor a=0.7 n 9 d 3 claimed 121.608069 max 121.608069 ok 
+general Sombor a=0.7 n 9 d 4 claimed 93.605023 max 93.605023 ok 
+general Sombor a=0.7 n 9 d 5 claimed 71.622326 max 71.622326 ok 
+general Sombor a=0.7 n 9 d 6 claimed 56.25533 max 56.25533 ok 
+general Sombor a=0.7 n 9 d 7 claimed 46.782588 max 46.782588 ok 
+general Sombor a=0.7 n 10 d 2 claimed 202.149605 max 202.149605 ok 
+general Sombor a=0.7 n 10 d 3 claimed 161.840797 max 161.840797 ok 
+general Sombor a=0.7 n 10 d 4 claimed 126.581191 max 126.581191 ok 
+general Sombor a=0.7 n 10 d 5 claimed 97.700592 max 97.700592 ok 
+general Sombor a=0.7 n 10 d 6 claimed 75.90942 max 75.90942 ok 
+general Sombor a=0.7 n 10 d 7 claimed 60.542424 max 60.542424 ok 
+general Sombor a=0.7 n 10 d 8 claimed 51.069682 max 51.069682 ok 
+general Sombor a=0.7 n 11 d 2 claimed 258.278652 max 258.278652 ok 
+general Sombor a=0.7 n 11 d 3 claimed 209.811798 max 209.811798 ok 
+general Sombor a=0.7 n 11 d 4 claimed 166.886626 max 166.886626 ok 
+general Sombor a=0.7 n 11 d 5 claimed 130.67676 max 130.67676 ok 
+general Sombor a=0.7 n 11 d 6 claimed 101.987685 max 101.987685 ok 
+general Sombor a=0.7 n 11 d 7 claimed 80.196514 max 80.196514 ok 
+general Sombor a=0.7 n 11 d 8 claimed 64.829518 max 64.829518 ok 
+general Sombor a=0.7 n 11 d 9 claimed 55.356776 max 55.356776 ok 
+general Sombor a=0.7 n 12 d 2 claimed 322.851091 max 322.851091 ok 
+general Sombor a=0.7 n 12 d 3 claimed 265.88844 max 265.88844 ok 
+general Sombor a=0.7 n 12 d 4 claimed 214.918927 max 214.918927 ok 
+general Sombor a=0.7 n 12 d 5 claimed 170.982195 max 170.982195 ok 
+general Sombor a=0.7 n 12 d 6 claimed 134.963854 max 134.963854 ok 
+general Sombor a=0.7 n 12 d 7 claimed 106.274779 max 106.274779 ok 
+general Sombor a=0.7 n 12 d 8 claimed 84.483608 max 84.483608 ok 
+general Sombor a=0.7 n 12 d 9 claimed 69.116612 max 69.116612 ok 
+general Sombor a=0.7 n 12 d 10 claimed 59.643869 max 59.643869 ok 
+general Sombor a=0.7 n 13 d 2 claimed 396.193773 max 396.193773 ok 
+general Sombor a=0.7 n 13 d 3 claimed 330.415524 max 330.415524 ok 
+general Sombor a=0.7 n 13 d 4 claimed 271.047974 max 271.047974 ok 
+general Sombor a=0.7 n 13 d 5 claimed 219.014496 max 219.014496 ok 
+general Sombor a=0.7 n 13 d 6 claimed 175.269288 max 175.269288 ok 
+general Sombor a=0.7 n 13 d 7 claimed 139.250947 max 139.250947 ok 
+general Sombor a=0.7 n 13 d 8 claimed 110.561873 max 110.561873 ok 
+general Sombor a=0.7 n 13 d 9 claimed 88.770702 max 88.770702 ok 
+general Sombor a=0.7 n 13 d 10 claimed 73.403706 max 73.403706 ok 
+general Sombor a=0.7 n 13 d 11 claimed 63.930963 max 63.930963 ok 
+general Sombor a=0.7       cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.8 n 4 d 2 claimed 27.153879 max 27.153879 ok 
+general Sombor a=0.8 n 5 d 2 claimed 46.54177 max 46.54177 ok 
+general Sombor a=0.8 n 5 d 3 claimed 38.283017 max 38.283017 ok 
+general Sombor a=0.8 n 6 d 2 claimed 75.508328 max 75.508328 ok 
+general Sombor a=0.8 n 6 d 3 claimed 57.503483 max 57.503483 ok 
+general Sombor a=0.8 n 6 d 4 claimed 43.751695 max 43.751695 ok 
+general Sombor a=0.8 n 7 d 2 claimed 115.414333 max 115.414333 ok 
+general Sombor a=0.8 n 7 d 3 claimed 86.329823 max 86.329823 ok 
+general Sombor a=0.8 n 7 d 4 claimed 63.139586 max 63.139586 ok 
+general Sombor a=0.8 n 7 d 5 claimed 48.849157 max 48.849157 ok 
+general Sombor a=0.8 n 8 d 2 claimed 167.517 max 167.517 ok 
+general Sombor a=0.8 n 8 d 3 claimed 126.118928 max 126.118928 ok 
+general Sombor a=0.8 n 8 d 4 claimed 92.106144 max 92.106144 ok 
+general Sombor a=0.8 n 8 d 5 claimed 68.237048 max 68.237048 ok 
+general Sombor a=0.8 n 8 d 6 claimed 54.127189 max 54.127189 ok 
+general Sombor a=0.8 n 9 d 2 claimed 232.993825 max 232.993825 ok 
+general Sombor a=0.8 n 9 d 3 claimed 178.123261 max 178.123261 ok 
+general Sombor a=0.8 n 9 d 4 claimed 132.012149 max 132.012149 ok 
+general Sombor a=0.8 n 9 d 5 claimed 97.203606 max 97.203606 ok 
+general Sombor a=0.8 n 9 d 6 claimed 73.51508 max 73.51508 ok 
+general Sombor a=0.8 n 9 d 7 claimed 59.405221 max 59.405221 ok 
+general Sombor a=0.8 n 10 d 2 claimed 312.957846 max 312.957846 ok 
+general Sombor a=0.8 n 10 d 3 claimed 243.516331 max 243.516331 ok 
+general Sombor a=0.8 n 10 d 4 claimed 184.114816 max 184.114816 ok 
+general Sombor a=0.8 n 10 d 5 claimed 137.109611 max 137.109611 ok 
+general Sombor a=0.8 n 10 d 6 claimed 102.481638 max 102.481638 ok 
+general Sombor a=0.8 n 10 d 7 claimed 78.793112 max 78.793112 ok 
+general Sombor a=0.8 n 10 d 8 claimed 64.683252 max 64.683252 ok 
+general Sombor a=0.8 n 11 d 2 claimed 408.468404 max 408.468404 ok 
+general Sombor a=0.8 n 11 d 3 claimed 323.408107 max 323.408107 ok 
+general Sombor a=0.8 n 11 d 4 claimed 249.591641 max 249.591641 ok 
+general Sombor a=0.8 n 11 d 5 claimed 189.212278 max 189.212278 ok 
+general Sombor a=0.8 n 11 d 6 claimed 142.387643 max 142.387643 ok 
+general Sombor a=0.8 n 11 d 7 claimed 107.759669 max 107.759669 ok 
+general Sombor a=0.8 n 11 d 8 claimed 84.071143 max 84.071143 ok 
+general Sombor a=0.8 n 11 d 9 claimed 69.961284 max 69.961284 ok 
+general Sombor a=0.8 n 12 d 2 claimed 520.539151 max 520.539151 ok 
+general Sombor a=0.8 n 12 d 3 claimed 418.855616 max 418.855616 ok 
+general Sombor a=0.8 n 12 d 4 claimed 329.555662 max 329.555662 ok 
+general Sombor a=0.8 n 12 d 5 claimed 254.689103 max 254.689103 ok 
+general Sombor a=0.8 n 12 d 6 claimed 194.490309 max 194.490309 ok 
+general Sombor a=0.8 n 12 d 7 claimed 147.665675 max 147.665675 ok 
+general Sombor a=0.8 n 12 d 8 claimed 113.037701 max 113.037701 ok 
+general Sombor a=0.8 n 12 d 9 claimed 89.349175 max 89.349175 ok 
+general Sombor a=0.8 n 12 d 10 claimed 75.239316 max 75.239316 ok 
+general Sombor a=0.8 n 13 d 2 claimed 650.144211 max 650.144211 ok 
+general Sombor a=0.8 n 13 d 3 claimed 530.870756 max 530.870756 ok 
+general Sombor a=0.8 n 13 d 4 claimed 425.06622 max 425.06622 ok 
+general Sombor a=0.8 n 13 d 5 claimed 334.653124 max 334.653124 ok 
+general Sombor a=0.8 n 13 d 6 claimed 259.967134 max 259.967134 ok 
+general Sombor a=0.8 n 13 d 7 claimed 199.768341 max 199.768341 ok 
+general Sombor a=0.8 n 13 d 8 claimed 152.943706 max 152.943706 ok 
+general Sombor a=0.8 n 13 d 9 claimed 118.315733 max 118.315733 ok 
+general Sombor a=0.8 n 13 d 10 claimed 94.627206 max 94.627206 ok 
+general Sombor a=0.8 n 13 d 11 claimed 80.517347 max 80.517347 ok 
+general Sombor a=0.8       cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.9 n 4 d 2 claimed 34.559033 max 34.559033 ok 
+general Sombor a=0.9 n 5 d 2 claimed 61.754839 max 61.754839 ok 
+general Sombor a=0.9 n 5 d 3 claimed 49.486015 max 49.486015 ok 
+general Sombor a=0.9 n 6 d 2 claimed 104.227453 max 104.227453 ok 
+general Sombor a=0.9 n 6 d 3 claimed 76.55577 max 76.55577 ok 
+general Sombor a=0.9 n 6 d 4 claimed 56.122028 max 56.122028 ok 
+general Sombor a=0.9 n 7 d 2 claimed 164.961674 max 164.961674 ok 
+general Sombor a=0.9 n 7 d 3 claimed 118.918946 max 118.918946 ok 
+general Sombor a=0.9 n 7 d 4 claimed 83.317834 max 83.317834 ok 
+general Sombor a=0.9 n 7 d 5 claimed 62.494311 max 62.494311 ok 
+general Sombor a=0.9 n 8 d 2 claimed 246.82418 max 246.82418 ok 
+general Sombor a=0.9 n 8 d 3 claimed 179.558955 max 179.558955 ok 
+general Sombor a=0.9 n 8 d 4 claimed 125.790448 max 125.790448 ok 
+general Sombor a=0.9 n 8 d 5 claimed 89.690117 max 89.690117 ok 
+general Sombor a=0.9 n 8 d 6 claimed 68.99233 max 68.99233 ok 
+general Sombor a=0.9 n 9 d 2 claimed 352.587662 max 352.587662 ok 
+general Sombor a=0.9 n 9 d 3 claimed 261.339924 max 261.339924 ok 
+general Sombor a=0.9 n 9 d 4 claimed 186.524669 max 186.524669 ok 
+general Sombor a=0.9 n 9 d 5 claimed 132.162731 max 132.162731 ok 
+general Sombor a=0.9 n 9 d 6 claimed 96.188136 max 96.188136 ok 
+general Sombor a=0.9 n 9 d 7 claimed 75.49035 max 75.49035 ok 
+general Sombor a=0.9 n 10 d 2 claimed 484.946827 max 484.946827 ok 
+general Sombor a=0.9 n 10 d 3 claimed 367.032172 max 367.032172 ok 
+general Sombor a=0.9 n 10 d 4 claimed 268.387175 max 268.387175 ok 
+general Sombor a=0.9 n 10 d 5 claimed 192.896952 max 192.896952 ok 
+general Sombor a=0.9 n 10 d 6 claimed 138.66075 max 138.66075 ok 
+general Sombor a=0.9 n 10 d 7 claimed 102.686155 max 102.686155 ok 
+general Sombor a=0.9 n 10 d 8 claimed 81.988369 max 81.988369 ok 
+general Sombor a=0.9 n 11 d 2 claimed 646.529931 max 646.529931 ok 
+general Sombor a=0.9 n 11 d 3 claimed 499.328475 max 499.328475 ok 
+general Sombor a=0.9 n 11 d 4 claimed 374.150657 max 374.150657 ok 
+general Sombor a=0.9 n 11 d 5 claimed 274.759458 max 274.759458 ok 
+general Sombor a=0.9 n 11 d 6 claimed 199.394971 max 199.394971 ok 
+general Sombor a=0.9 n 11 d 7 claimed 145.158769 max 145.158769 ok 
+general Sombor a=0.9 n 11 d 8 claimed 109.184174 max 109.184174 ok 
+general Sombor a=0.9 n 11 d 9 claimed 88.486388 max 88.486388 ok 
+general Sombor a=0.9 n 12 d 2 claimed 839.907504 max 839.907504 ok 
+general Sombor a=0.9 n 12 d 3 claimed 660.855572 max 660.855572 ok 
+general Sombor a=0.9 n 12 d 4 claimed 506.509822 max 506.509822 ok 
+general Sombor a=0.9 n 12 d 5 claimed 380.52294 max 380.52294 ok 
+general Sombor a=0.9 n 12 d 6 claimed 281.257477 max 281.257477 ok 
+general Sombor a=0.9 n 12 d 7 claimed 205.892991 max 205.892991 ok 
+general Sombor a=0.9 n 12 d 8 claimed 151.656788 max 151.656788 ok 
+general Sombor a=0.9 n 12 d 9 claimed 115.682193 max 115.682193 ok 
+general Sombor a=0.9 n 12 d 10 claimed 94.984407 max 94.984407 ok 
+general Sombor a=0.9 n 13 d 2 claimed 1067.599185 max 1067.599185 ok 
+general Sombor a=0.9 n 13 d 3 claimed 854.182812 max 854.182812 ok 
+general Sombor a=0.9 n 13 d 4 claimed 668.092926 max 668.092926 ok 
+general Sombor a=0.9 n 13 d 5 claimed 512.882105 max 512.882105 ok 
+general Sombor a=0.9 n 13 d 6 claimed 387.020959 max 387.020959 ok 
+general Sombor a=0.9 n 13 d 7 claimed 287.755496 max 287.755496 ok 
+general Sombor a=0.9 n 13 d 8 claimed 212.39101 max 212.39101 ok 
+general Sombor a=0.9 n 13 d 9 claimed 158.154807 max 158.154807 ok 
+general Sombor a=0.9 n 13 d 10 claimed 122.180213 max 122.180213 ok 
+general Sombor a=0.9 n 13 d 11 claimed 101.482426 max 101.482426 ok 
+general Sombor a=0.9       cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.95 n 4 d 2 claimed 38.993041 max 38.993041 ok 
+general Sombor a=0.95 n 5 d 2 claimed 71.154805 max 71.154805 ok 
+general Sombor a=0.95 n 5 d 3 claimed 56.273445 max 56.273445 ok 
+general Sombor a=0.95 n 6 d 2 claimed 122.497063 max 122.497063 ok 
+general Sombor a=0.95 n 6 d 3 claimed 88.358239 max 88.358239 ok 
+general Sombor a=0.95 n 6 d 4 claimed 63.566074 max 63.566074 ok 
+general Sombor a=0.95 n 7 d 2 claimed 197.287852 max 197.287852 ok 
+general Sombor a=0.95 n 7 d 3 claimed 139.632458 max 139.632458 ok 
+general Sombor a=0.95 n 7 d 4 claimed 95.727838 max 95.727838 ok 
+general Sombor a=0.95 n 7 d 5 claimed 70.702232 max 70.702232 ok 
+general Sombor a=0.95 n 8 d 2 claimed 299.709511 max 299.709511 ok 
+general Sombor a=0.95 n 8 d 3 claimed 214.363727 max 214.363727 ok 
+general Sombor a=0.95 n 8 d 4 claimed 147.070097 max 147.070097 ok 
+general Sombor a=0.95 n 8 d 5 claimed 102.863996 max 102.863996 ok 
+general Sombor a=0.95 n 8 d 6 claimed 77.912236 max 77.912236 ok 
+general Sombor a=0.95 n 9 d 2 claimed 433.874948 max 433.874948 ok 
+general Sombor a=0.95 n 9 d 3 claimed 316.733136 max 316.733136 ok 
+general Sombor a=0.95 n 9 d 4 claimed 221.860885 max 221.860885 ok 
+general Sombor a=0.95 n 9 d 5 claimed 154.206255 max 154.206255 ok 
+general Sombor a=0.95 n 9 d 6 claimed 110.074 max 110.074 ok 
+general Sombor a=0.95 n 9 d 7 claimed 85.12224 max 85.12224 ok 
+general Sombor a=0.95 n 10 d 2 claimed 603.838624 max 603.838624 ok 
+general Sombor a=0.95 n 10 d 3 claimed 450.852343 max 450.852343 ok 
+general Sombor a=0.95 n 10 d 4 claimed 324.282544 max 324.282544 ok 
+general Sombor a=0.95 n 10 d 5 claimed 228.997044 max 228.997044 ok 
+general Sombor a=0.95 n 10 d 6 claimed 161.416259 max 161.416259 ok 
+general Sombor a=0.95 n 10 d 7 claimed 117.284004 max 117.284004 ok 
+general Sombor a=0.95 n 10 d 8 claimed 92.332243 max 92.332243 ok 
+general Sombor a=0.95 n 11 d 2 claimed 813.60457 max 813.60457 ok 
+general Sombor a=0.95 n 11 d 3 claimed 620.774755 max 620.774755 ok 
+general Sombor a=0.95 n 11 d 4 claimed 458.447981 max 458.447981 ok 
+general Sombor a=0.95 n 11 d 5 claimed 331.418702 max 331.418702 ok 
+general Sombor a=0.95 n 11 d 6 claimed 236.207047 max 236.207047 ok 
+general Sombor a=0.95 n 11 d 7 claimed 168.626262 max 168.626262 ok 
+general Sombor a=0.95 n 11 d 8 claimed 124.494007 max 124.494007 ok 
+general Sombor a=0.95 n 11 d 9 claimed 99.542247 max 99.542247 ok 
+general Sombor a=0.95 n 12 d 2 claimed 1067.132518 max 1067.132518 ok 
+general Sombor a=0.95 n 12 d 3 claimed 830.503555 max 830.503555 ok 
+general Sombor a=0.95 n 12 d 4 claimed 628.411657 max 628.411657 ok 
+general Sombor a=0.95 n 12 d 5 claimed 465.584139 max 465.584139 ok 
+general Sombor a=0.95 n 12 d 6 claimed 338.628706 max 338.628706 ok 
+general Sombor a=0.95 n 12 d 7 claimed 243.417051 max 243.417051 ok 
+general Sombor a=0.95 n 12 d 8 claimed 175.836266 max 175.836266 ok 
+general Sombor a=0.95 n 12 d 9 claimed 131.704011 max 131.704011 ok 
+general Sombor a=0.95 n 12 d 10 claimed 106.752251 max 106.752251 ok 
+general Sombor a=0.95 n 13 d 2 claimed 1368.342754 max 1368.342754 ok 
+general Sombor a=0.95 n 13 d 3 claimed 1083.997804 max 1083.997804 ok 
+general Sombor a=0.95 n 13 d 4 claimed 838.177603 max 838.177603 ok 
+general Sombor a=0.95 n 13 d 5 claimed 635.547816 max 635.547816 ok 
+general Sombor a=0.95 n 13 d 6 claimed 472.794143 max 472.794143 ok 
+general Sombor a=0.95 n 13 d 7 claimed 345.83871 max 345.83871 ok 
+general Sombor a=0.95 n 13 d 8 claimed 250.627055 max 250.627055 ok 
+general Sombor a=0.95 n 13 d 9 claimed 183.04627 max 183.04627 ok 
+general Sombor a=0.95 n 13 d 10 claimed 138.914015 max 138.914015 ok 
+general Sombor a=0.95 n 13 d 11 claimed 113.962254 max 113.962254 ok 
+general Sombor a=0.95      cases 55 claimed graph beaten 0; ties 0
+general Sombor a=0.99 n 4 d 2 claimed 42.949328 max 42.949328 ok 
+general Sombor a=0.99 n 5 d 2 claimed 79.705066 max 79.705066 ok 
+general Sombor a=0.99 n 5 d 3 claimed 62.373518 max 62.373518 ok 
+general Sombor a=0.99 n 6 d 2 claimed 139.414485 max 139.414485 ok 
+general Sombor a=0.99 n 6 d 3 claimed 99.111228 max 99.111228 ok 
+general Sombor a=0.99 n 6 d 4 claimed 70.227931 max 70.227931 ok 
+general Sombor a=0.99 n 7 d 2 claimed 227.689204 max 227.689204 ok 
+general Sombor a=0.99 n 7 d 3 claimed 158.80448 max 158.80448 ok 
+general Sombor a=0.99 n 7 d 4 claimed 106.983669 max 106.983669 ok 
+general Sombor a=0.99 n 7 d 5 claimed 78.046527 max 78.046527 ok 
+general Sombor a=0.99 n 8 d 2 claimed 350.118074 max 350.118074 ok 
+general Sombor a=0.99 n 8 d 3 claimed 247.064874 max 247.064874 ok 
+general Sombor a=0.99 n 8 d 4 claimed 166.693088 max 166.693088 ok 
+general Sombor a=0.99 n 8 d 5 claimed 114.802266 max 114.802266 ok 
+general Sombor a=0.99 n 8 d 6 claimed 85.88189 max 85.88189 ok 
+general Sombor a=0.99 n 9 d 2 claimed 512.271224 max 512.271224 ok 
+general Sombor a=0.99 n 9 d 3 claimed 369.481026 max 369.481026 ok 
+general Sombor a=0.99 n 9 d 4 claimed 254.967807 max 254.967807 ok 
+general Sombor a=0.99 n 9 d 5 claimed 174.511685 max 174.511685 ok 
+general Sombor a=0.99 n 9 d 6 claimed 122.637628 max 122.637628 ok 
+general Sombor a=0.99 n 9 d 7 claimed 93.717252 max 93.717252 ok 
+general Sombor a=0.99 n 10 d 2 claimed 719.702829 max 719.702829 ok 
+general Sombor a=0.99 n 10 d 3 claimed 531.622807 max 531.622807 ok 
+general Sombor a=0.99 n 10 d 4 claimed 377.396677 max 377.396677 ok 
+general Sombor a=0.99 n 10 d 5 claimed 262.786404 max 262.786404 ok 
+general Sombor a=0.99 n 10 d 6 claimed 182.347047 max 182.347047 ok 
+general Sombor a=0.99 n 10 d 7 claimed 130.47299 max 130.47299 ok 
+general Sombor a=0.99 n 10 d 8 claimed 101.552614 max 101.552614 ok 
+general Sombor a=0.99 n 11 d 2 claimed 977.953161 max 977.953161 ok 
+general Sombor a=0.99 n 11 d 3 claimed 739.044171 max 739.044171 ok 
+general Sombor a=0.99 n 11 d 4 claimed 539.549827 max 539.549827 ok 
+general Sombor a=0.99 n 11 d 5 claimed 385.215274 max 385.215274 ok 
+general Sombor a=0.99 n 11 d 6 claimed 270.621766 max 270.621766 ok 
+general Sombor a=0.99 n 11 d 7 claimed 190.182409 max 190.182409 ok 
+general Sombor a=0.99 n 11 d 8 claimed 138.308353 max 138.308353 ok 
+general Sombor a=0.99 n 11 d 9 claimed 109.387977 max 109.387977 ok 
+general Sombor a=0.99 n 12 d 2 claimed 1292.550169 max 1292.550169 ok 
+general Sombor a=0.99 n 12 d 3 claimed 997.285209 max 997.285209 ok 
+general Sombor a=0.99 n 12 d 4 claimed 746.981432 max 746.981432 ok 
+general Sombor a=0.99 n 12 d 5 claimed 547.368423 max 547.368423 ok 
+general Sombor a=0.99 n 12 d 6 claimed 393.050636 max 393.050636 ok 
+general Sombor a=0.99 n 12 d 7 claimed 278.457128 max 278.457128 ok 
+general Sombor a=0.99 n 12 d 8 claimed 198.017772 max 198.017772 ok 
+general Sombor a=0.99 n 12 d 9 claimed 146.143715 max 146.143715 ok 
+general Sombor a=0.99 n 12 d 10 claimed 117.223339 max 117.223339 ok 
+general Sombor a=0.99 n 13 d 2 claimed 1669.010732 max 1669.010732 ok 
+general Sombor a=0.99 n 13 d 3 claimed 1311.873721 max 1311.873721 ok 
+general Sombor a=0.99 n 13 d 4 claimed 1005.231764 max 1005.231764 ok 
+general Sombor a=0.99 n 13 d 5 claimed 754.800028 max 754.800028 ok 
+general Sombor a=0.99 n 13 d 6 claimed 555.203786 max 555.203786 ok 
+general Sombor a=0.99 n 13 d 7 claimed 400.885999 max 400.885999 ok 
+general Sombor a=0.99 n 13 d 8 claimed 286.292491 max 286.292491 ok 
+general Sombor a=0.99 n 13 d 9 claimed 205.853134 max 205.853134 ok 
+general Sombor a=0.99 n 13 d 10 claimed 153.979077 max 153.979077 ok 
+general Sombor a=0.99 n 13 d 11 claimed 125.058702 max 125.058702 ok 
+general Sombor a=0.99      cases 55 claimed graph beaten 0; ties 0

@@ -1,0 +1,15 @@
+n=14 graphs=33642660
+VIOL k=6 gap=3.8488410469 M???FAX`yjdnK~Q~_
+VIOL k=6 gap=3.8488410469 M???FbLi{nfnU~X~_
+SUM n=14 k=1 maxgap=8.98836560737e-13 eq_ok=503220 eq_bad=0 viol=0 best_noneq=-8.53623872148
+SUM n=14 k=2 maxgap=3.16191517413e-13 eq_ok=11248 eq_bad=0 viol=0 best_noneq=-1.1748830366
+SUM n=14 k=3 maxgap=9.94759830064e-14 eq_ok=634 eq_bad=0 viol=0 best_noneq=-2.58897931086
+SUM n=14 k=4 maxgap=5.3290705182e-14 eq_ok=72 eq_bad=0 viol=0 best_noneq=-4.33417936247
+SUM n=14 k=5 maxgap=-4.08562073062e-14 eq_ok=14 eq_bad=0 viol=0 best_noneq=-2.27652124135
+SUM n=14 k=6 maxgap=3.8488410469 eq_ok=4 eq_bad=0 viol=2 best_noneq=-1.07988796015
+SUM n=14 k=7 maxgap=-49 eq_ok=0 eq_bad=0 viol=0 best_noneq=-49
+SUM n=14 k=8 maxgap=-49 eq_ok=0 eq_bad=0 viol=0 best_noneq=-49
+SUM n=14 k=9 maxgap=-42 eq_ok=0 eq_bad=0 viol=0 best_noneq=-42
+SUM n=14 k=10 maxgap=-34.304951685 eq_ok=0 eq_bad=0 viol=0 best_noneq=-34.304951685
+
+[exited with code 0]

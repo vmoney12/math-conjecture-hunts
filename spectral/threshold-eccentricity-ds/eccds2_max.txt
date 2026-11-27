@@ -1,0 +1,3 @@
+n=19 mode=max graphs=131072 cospectral classes (two roundings): [0, 0]
+n=20 mode=max graphs=262144 cospectral classes (two roundings): [0, 0]
+n=21 mode=max graphs=524288 cospectral classes (two roundings): [0, 0]

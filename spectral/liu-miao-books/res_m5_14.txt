@@ -1,0 +1,126 @@
+== m=5
+r=1 max rho 2.342923083 graphs: DC{
+r=2 max rho 2.561552813 graphs: C^
+r=3 max rho 2.561552813 graphs: C^
+r=4 max rho 2.561552813 graphs: C^
+m=5 r=1 best S+: rho=2.342923083 s=1
+m=5 r=2 best S+: rho=2.561552813 s=2
+m=5 r=3 best S+: rho=2.561552813 s=2
+m=5 r=4 best S+: rho=2.561552813 s=2
+== m=6
+r=1 max rho 2.561552813 graphs: DQ{
+r=2 max rho 3.000000000 graphs: C~
+r=3 max rho 3.000000000 graphs: C~
+r=4 max rho 3.000000000 graphs: C~
+m=6 r=1 best S+: rho=2.514136929 s=1
+m=6 r=2 best S+: rho=2.514136929 s=1
+m=6 r=3 best S+: rho=2.514136929 s=1
+m=6 r=4 best S+: rho=2.514136929 s=1
+== m=7
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 2.709275359 graphs: ECRw
+r=2 max rho 3.086130198 graphs: DT{
+r=3 max rho 3.086130198 graphs: DT{
+r=4 max rho 3.086130198 graphs: DT{
+m=7 r=1 best S+: rho=2.681330644 s=1
+m=7 r=2 best S+: rho=2.855772507 s=2
+m=7 r=3 best S+: rho=3.000000000 s=3
+m=7 r=4 best S+: rho=3.000000000 s=3
+== m=8
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 2.855772507 graphs: F?`Fw
+r=2 max rho 3.236067977 graphs: D]{
+r=3 max rho 3.323404276 graphs: DV{
+r=4 max rho 3.323404276 graphs: DV{
+m=8 r=1 best S+: rho=2.843404487 s=1
+m=8 r=2 best S+: rho=2.843404487 s=1
+m=8 r=3 best S+: rho=2.843404487 s=1
+m=8 r=4 best S+: rho=2.843404487 s=1
+== m=9
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 3.000000000 graphs: EUxo FCOfw G?AAF{ H???CB~
+r=2 max rho 3.323404276 graphs: EErw
+r=3 max rho 3.645751311 graphs: D^{
+r=4 max rho 3.645751311 graphs: D^{
+m=9 r=1 best S+: rho=3.000000000 s=1
+m=9 r=2 best S+: rho=3.141336116 s=2
+m=9 r=3 best S+: rho=3.141336116 s=2
+m=9 r=4 best S+: rho=3.372281323 s=4
+== m=10
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 3.151148357 graphs: I????A?~w
+r=2 max rho 3.467932365 graphs: EUzW
+r=3 max rho 4.000000000 graphs: D~{
+r=4 max rho 4.000000000 graphs: D~{
+m=10 r=1 best S+: rho=3.151148357 s=1
+m=10 r=2 best S+: rho=3.151148357 s=1
+m=10 r=3 best S+: rho=3.392344346 s=3
+m=10 r=4 best S+: rho=3.392344346 s=3
+== m=11
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 3.297070544 graphs: J??????_F~_
+r=2 max rho 3.713584662 graphs: E]zo
+r=3 max rho 4.051374242 graphs: ETnw
+r=4 max rho 4.051374242 graphs: ETnw
+m=11 r=1 best S+: rho=3.297070544 s=1
+m=11 r=2 best S+: rho=3.414213562 s=2
+m=11 r=3 best S+: rho=3.414213562 s=2
+m=11 r=4 best S+: rho=3.414213562 s=2
+== m=12
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 3.438069399 graphs: K???????C?^~
+r=2 max rho 4.000000000 graphs: E]~o
+r=3 max rho 4.105482617 graphs: FCe^w
+r=4 max rho 4.201472338 graphs: ET~w
+m=12 r=1 best S+: rho=3.438069399 s=1
+m=12 r=2 best S+: rho=3.438069399 s=1
+m=12 r=3 best S+: rho=3.438069399 s=1
+m=12 r=4 best S+: rho=3.438069399 s=1
+== m=13
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 3.574473106 graphs: L?????????O?~~
+r=2 max rho 4.043129800 graphs: FEr^o
+r=3 max rho 4.162277660 graphs: G?aK^{
+r=4 max rho 4.427878872 graphs: EV~w
+m=13 r=1 best S+: rho=3.574473106 s=1
+m=13 r=2 best S+: rho=3.673697783 s=2
+m=13 r=3 best S+: rho=3.764369394 s=3
+m=13 r=4 best S+: rho=3.848217078 s=4
+== m=14
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use nauty-geng -help to see more detailed instructions.
+r=1 max rho 3.706606622 graphs: M???????????_?~~_
+r=2 max rho 4.168668654 graphs: FEr~o
+r=3 max rho 4.237244735 graphs: FEu~g
+r=4 max rho 4.701562119 graphs: E^~w
+m=14 r=1 best S+: rho=3.706606622 s=1
+m=14 r=2 best S+: rho=3.706606622 s=1
+m=14 r=3 best S+: rho=3.706606622 s=1
+m=14 r=4 best S+: rho=3.706606622 s=1

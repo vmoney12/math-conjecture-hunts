@@ -1,0 +1,18 @@
+43394007823 isprime: 1  p%12: 7  z values that work: 0  (z values tried: 32)
+44172408919 isprime: 1  p%12: 7  z values that work: 0  (z values tried: 32)
+46796931343 isprime: 1  p%12: 7  z values that work: 0  (z values tried: 32)
+  nearby 43394007967: 16
+  nearby 43394008027: 13
+  nearby 43394008111: 13
+  nearby 43394008159: 12
+  nearby 43394008171: 15
+  nearby 44172409003: 13
+  nearby 44172409087: 16
+  nearby 44172409207: 15
+  nearby 44172409219: 12
+  nearby 44172409231: 20
+  nearby 46796931427: 13
+  nearby 46796931487: 15
+  nearby 46796931631: 16
+  nearby 46796931667: 17
+  nearby 46796931751: 16

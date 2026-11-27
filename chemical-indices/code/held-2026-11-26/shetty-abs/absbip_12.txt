@@ -1,0 +1,6 @@
+n=12 kappa=1 graphs=146859 ABSmax 28.0520677884 x1 K???Fz{~Fw^o
+n=12 kappa=2 graphs=60548 ABSmax 28.9998979647 x1 K???Fz{~F{^o
+n=12 kappa=3 graphs=5205 ABSmax 29.9693667030 x1 K???Fz{~f{^o
+n=12 kappa=4 graphs=160 ABSmax 30.9542426375 x1 K???Fz}~f{^o
+n=12 kappa=5 graphs=7 ABSmax 31.9504825211 x1 K???F~}~f{^o
+n=12 kappa=6 graphs=1 ABSmax 32.8633534503 x1 K??F~z{~Fw^_

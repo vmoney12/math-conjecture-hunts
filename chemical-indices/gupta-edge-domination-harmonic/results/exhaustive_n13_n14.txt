@@ -1,0 +1,19 @@
+# Gupta (arXiv 2606.15761) Conjecture 1: mu*(G) <= H(G) for connected G with max degree <= 4. hm.c over nauty geng -c -D4.
+# n = 13, 2 parts (68.5 million graphs total):
+graphs 33347691 counterexamples 0 equality 0 max_ratio 0.968858 (L??CCD_S?WH_oo)
+graphs 35183927 counterexamples 0 equality 0 max_ratio 0.982456 (L??CA?_F?w[?F@)
+# n = 14, 4 parts (748,593,936 graphs total; max ratio is the largest mu*/H):
+graphs 156523411 counterexamples 0 equality 0 max_ratio 0.926811 (M???C@_SCO?oP_qA?)
+graphs 250817252 counterexamples 0 equality 0 max_ratio 0.926471 (M????B?K?[@gr?N??)
+graphs 186556010 counterexamples 0 equality 0 max_ratio 0.942056 (M??CA?_E?gQOWEc`?)
+graphs 154696263 counterexamples 0 equality 0 max_ratio 0.976744 (M??CA?_C?O?_{?r??)
+# graphs with mu* >= H (equality cases) at small n:
+low_n4.txt:
+EQ mu=2 H=1680/840 C]
+EQ mu=2 H=1680/840 C~
+low_n6.txt:
+EQ mu=3 H=2520/840 EFz_
+low_n8.txt:
+EQ mu=4 H=3360/840 G?~vf_
+low_n9.txt:
+EQ mu=4 H=3360/840 H?`@?bo

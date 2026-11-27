@@ -1,0 +1,12 @@
+n=10 graphs=4744676 violations=0
+n=10 graphs=3987305 violations=0
+n=10 graphs=3273187 violations=0
+n=11 graphs=18413109 violations=0
+n=11 graphs=15323203 violations=0
+n=11 graphs=15235821 violations=0
+n=11 graphs=13272868 violations=0
+n=11 graphs=11299872 violations=0
+n=11 graphs=14767034 violations=0
+n=12 graphs=740028 violations=0
+n=12 graphs=911386 violations=0
+n=12 graphs=707966 violations=0

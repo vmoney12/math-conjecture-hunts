@@ -1,0 +1,9 @@
+42 I??HOj?{? n 10 blocks [4, 7] proper cactus True networkx Mo 42 | C: ['HIST 42:1']
+98 MhCGGE@_C?g??@O?_ n 14 blocks [3, 4, 9] proper cactus True networkx Mo 98 | C: ['HIST']
+90 MhCGGE@_C?c??@G?_ n 14 blocks [3, 4, 9] proper cactus True networkx Mo 90 | C: ['HIST']
+82 MhCGGE@_C?a??@C?_ n 14 blocks [3, 4, 9] proper cactus True networkx Mo 82 | C: ['HIST']
+second path: Mo = sum over edges |Tr(u) - Tr(v)| (transmission identity)
+42 I??HOj?{? 42
+98 MhCGGE@_C?g??@O?_ 98
+90 MhCGGE@_C?c??@G?_ 90
+82 MhCGGE@_C?a??@C?_ 82

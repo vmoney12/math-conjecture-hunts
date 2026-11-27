@@ -1,0 +1,55 @@
+n 12 graphs 6800637
+m 11 all max 9.452841483901 cnt 1 : K????A?[?[OJ
+m 11 all min 7.252425212859 cnt 1 : K??CB@OI?gP?
+m 12 all max 10.206119101861 cnt 1 : K????B?M?MCF
+m 12 all min 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 12 mindeg>=2 max 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 12 mindeg>=2 min 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 13 all max 11.055978665874 cnt 1 : K????B?M?NWE
+m 13 all min 6.926363668333 cnt 1 : K?AA@AOEBO?w
+m 13 mindeg>=2 max 8.667159056210 cnt 1 : K?AA@AOQ@g@W
+m 13 mindeg>=2 min 6.926363668333 cnt 1 : K?AA@AOEBO?w
+m 14 all max 11.718650604730 cnt 1 : K???C@_eALOM
+m 14 all min 7.210207584788 cnt 1 : K?AEB?oE?WWO
+m 14 mindeg>=2 max 9.960610973371 cnt 1 : K?AA@AOQ@gDW
+m 14 mindeg>=2 min 7.210207584788 cnt 1 : K?AEB?oE?WWO
+m 15 all max 12.460912670657 cnt 1 : K??CAAA[C[WI
+m 15 all min 7.476305411228 cnt 1 : K??ED@OJ?wOW
+m 15 mindeg>=2 max 11.238483261869 cnt 2 : K??CE?oB@pGq K?AACH_EDCBa
+m 15 mindeg>=2 min 7.476305411228 cnt 1 : K??ED@OJ?wOW
+m 16 all max 13.168480589521 cnt 1 : K??CCD_SK[SE
+m 16 all min 7.544058120210 cnt 2 : K?ABA_gdCWKO K?ABA_gdCWGW
+m 16 mindeg>=2 max 12.516355550367 cnt 1 : K??CB?W`bIRC
+m 16 mindeg>=2 min 7.544058120210 cnt 2 : K?ABA_gdCWKO K?ABA_gdCWGW
+m 17 all max 13.876048508385 cnt 1 : K??CB@PbCSsK
+m 17 all min 7.670292420294 cnt 1 : K?ABA_gdCWOb
+m 17 mindeg>=2 max 13.843981530513 cnt 1 : K??E@_Ko`b@s
+m 17 mindeg>=2 min 7.670292420294 cnt 1 : K?ABA_gdCWOb
+m 18 all max 14.444668842834 cnt 1 : K?AA@_hpECqK
+m 18 all min 8.315358857650 cnt 1 : K?`@CQWWOkPK
+m 18 mindeg>=2 max 14.348563699799 cnt 2 : K??E@_Koo\EK K??E@_KgqTAk
+m 18 mindeg>=2 min 8.315358857650 cnt 1 : K?`@CQWWOkPK
+m 19 all max 15.013289177282 cnt 1 : K?`@CQWXBCyC
+m 19 all min 8.654126682871 cnt 1 : K?ABBFCd@oOe
+m 19 mindeg>=2 max 15.013289177282 cnt 1 : K?`@CQWXBCyC
+m 19 mindeg>=2 min 8.671174866633 cnt 1 : K?`CPagPagPS
+m 20 all max 15.147414164542 cnt 1 : K?`CQGoqd`Hc
+m 20 all min 8.762232854145 cnt 1 : K?ABBDWhCwKW
+m 20 mindeg>=2 max 15.147414164542 cnt 1 : K?`CQGoqd`Hc
+m 20 mindeg>=2 min 8.762232854145 cnt 1 : K?ABBDWhCwKW
+m 21 all max 15.545365900415 cnt 1 : K?`@`egpEPKQ
+m 21 all min 8.829985563126 cnt 1 : K?`@`egTEWEW
+m 21 mindeg>=2 max 15.545365900415 cnt 1 : K?`@`egpEPKQ
+m 21 mindeg>=2 min 8.829985563126 cnt 1 : K?`@`egTEWEW
+m 22 all max 15.661858988685 cnt 1 : KCOcaQoXbQPS
+m 22 all min 9.036388337054 cnt 2 : K?`CRHSicsGk KCOcaQoRQUQS
+m 22 mindeg>=2 max 15.661858988685 cnt 1 : KCOcaQoXbQPS
+m 22 mindeg>=2 min 9.036388337054 cnt 2 : K?`CRHSicsGk KCOcaQoRQUQS
+m 23 all max 16.179771373293 cnt 1 : KCOcaQqxAYF_
+m 23 all min 10.445677229234 cnt 1 : KCOce_kcpXDo
+m 23 mindeg>=2 max 16.179771373293 cnt 1 : KCOcaQqxAYF_
+m 23 mindeg>=2 min 10.445677229234 cnt 1 : KCOce_kcpXDo
+m 24 all max 15.972291767098 cnt 1 : K?qa``edeQFG
+m 24 all min 11.532647991939 cnt 1 : K?`DQiimBgIg
+m 24 mindeg>=2 max 15.972291767098 cnt 1 : K?qa``edeQFG
+m 24 mindeg>=2 min 11.532647991939 cnt 1 : K?`DQiimBgIg

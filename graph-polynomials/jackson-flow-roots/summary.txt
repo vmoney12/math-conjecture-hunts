@@ -1,0 +1,61 @@
+n=12
+SUMMARY descartesV1 8 V>=2 0 count 85 with_root_in_(2,tau2) 8 with_>=2 0 noconv 1 bridge(F=0) 4 minroot 2.5466023485 K?ABApok?[P_ hist(<2.1,2.2,2.3,2.4,2.5,2.55,2.6,tau2) 0 0 0 0 0 6 1 1
+SUMMARY_C4EC with_root(DescartesV>=1) 2 V1 2 V>=2 0 minroot 2.5948285615 K??FEagT@WB_ hist 0 0 0 0 0 0 1 1
+n=14
+SUMMARY descartesV1 31 V>=2 1 count 509 with_root_in_(2,tau2) 31 with_>=2 1 noconv 25 bridge(F=0) 29 minroot 2.5466022208 M???FBObB_DOD_B_? hist(<2.1,2.2,2.3,2.4,2.5,2.55,2.6,tau2) 0 0 0 0 0 27 1 3
+SUMMARY_C4EC with_root(DescartesV>=1) 2 V1 2 V>=2 0 minroot 2.6099631708 M?AA@BOk@cH_BOAo? hist 0 0 0 0 0 0 0 1
+n=16
+SUMMARY descartesV1 239 V>=2 5 count 4060 with_root_in_(2,tau2) 238 with_>=2 5 noconv 805 bridge(F=0) 186 minroot 2.5466022208 O????B_sDOM?D_BO@W?M? hist(<2.1,2.2,2.3,2.4,2.5,2.55,2.6,tau2) 0 0 0 0 0 191 12 35
+SUMMARY_C4EC with_root(DescartesV>=1) 10 V1 10 V>=2 0 minroot 2.6091303512 O????B_sDOI_I_DO@W?M? hist 0 0 0 0 0 0 0 7
+n=18
+SUMMARY descartesV1 1813 V>=2 44 count 41301 with_root_in_(2,tau2) 1796 with_>=2 44 noconv 16341 bridge(F=0) 1435 minroot 2.5466022208 Q??????wE_T?[?F?@W?L?@W?B_? hist(<2.1,2.2,2.3,2.4,2.5,2.55,2.6,tau2) 0 0 0 0 0 1454 71 271
+SUMMARY_C4EC with_root(DescartesV>=1) 24 V1 24 V>=2 0 minroot 2.6150737829 Q????A?WC_x?X?H_@o?e?CW?H_? hist 0 0 0 0 0 0 0 9
+n=20
+6 files {'count': 510489, 'V1': 17038, 'V2': 427, 'br': 12671, 'c4': 87, 'c4V1': 87, 'c4V2': 0} c4ec_minroot (2.6145405099, 'S???????F?Y?i?T?DO?i?Ag?DO?D_?B_?') c4ec_hist(<2.1..2.6,tau2) [0, 0, 0, 0, 0, 0, 0, 53]
+n=22
+64 files {'count': 7319447, 'V1': 176356, 'V2': 4627, 'br': 131820, 'c4': 313, 'c4V1': 313, 'c4V2': 0} c4ec_minroot (2.6166087304, 'U???????C?K?U?T?@Oco?Go?`_?EOCG_?Co??M??') c4ec_hist(<2.1..2.6,tau2) [0, 0, 0, 0, 0, 0, 0, 141]
+n=18 V>=2 exact check
+Q??????wF?R?T?F?@W?L??w?`_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??????wE_T?[?F?@W?L?@W?B_? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??????wE_T?X?E_Ao?R?@W?B_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??????wE_T?X?E_Ag?X??w?B_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??????wE_T?X?CoB_?T?@W?B_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??????wE_T?X?CoBO?X?@W?B_? cyc_edge_conn= 3 distinct 2 with_mult 2 [('2.54660234848360', 1), ('2.59482856146156', 1)] ok
+Q??????wE_P_Q_B_?w@B?CW?o_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?oF?IAIGM?Ao?J?@o?J?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?o@oE_I_U?Gg?M??kA@_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?oE?m?IG@gF??i?@o?J?? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?oD?j?T?F?@o@E??w?`_? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoY?EGgG?q?Y?@o?b?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoY?DGgGCQ?M?BO?J?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoM?k?AK?s?Y?_o?F?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoM?M?b?OQ?M?@W?B_? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoM?L?_cOS?U?BO?D_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoM?L?_KOS?U?@o?L?? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WAoW_c_E_DO?I_GW?D_? cyc_edge_conn= 3 distinct 2 with_mult 2 [('2.54660234848360', 1), ('2.61496997749143', 1)] ok
+Q????A?WAoI_ICE_SCCI?@o?B_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?W?wBOT?J?GWDC??[A@_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?W?wBOD_QOK_@E?_WA?o? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?W?wAWE_Q_CaEA?@WA__? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WC_r?T?X?Co?U??w?H_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WC_qCU?Y?Co?Y?@o?B_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WC_pCPGX?Co?e?Ao?X?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WA_h_B_a_?sDA?CW?p?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q????A?WC@y?R?B_@W?M?KO?o_? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?GE_[?BCAS@g?k?Gg?Q_? cyc_edge_conn= 3 distinct 2 with_mult 2 [('2.54660234848360', 1), ('2.61496997749143', 1)] ok
+Q???C@?GCoY?EGPGDA@K?@o?BO? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?GCoY?DGOWCI@K?B_?IO? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?GCoQ_F?R?KA@E??w?Ao? cyc_edge_conn= 2 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?G?wBOD_q?S_AB??k?`O? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?GEAQCKGF?@W?[?@c@_O? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?GEAQCKGCS@aAS?B_?e?? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?GEAKAk?CWB_?T?B_?EO? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?g@_QAOIWOB_?U?B_?E_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?g?oAoF?J?CHAE??kB?_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?g?oQAOIX?CW?e?B_?K_? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?g?oOaH_KO@gAc?Ag@?g? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?K?WEOg_CoX??W_@W@?g? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q???C@?K?WOIa_J?K_?e?Cg@?g? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??CA?_CCOWOAoIOGc?h?@E?oO? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??CA?_CCOWOWAKCB_?U?@W?Co? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok
+Q??CA?_CCOWGWAGoAQ?w?BG?Co? cyc_edge_conn= 3 distinct 1 with_mult 2 [('2.54660234848360', 2)] ok

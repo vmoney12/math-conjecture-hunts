@@ -1,0 +1,126 @@
+COGRAPH n=3 graphs=2 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=2 sei_in(-1,1)=0
+   sei_max_below_-1=-2.000000000 at (K1 v K1 v K1)
+   sei_min_above_1=2.000000000 at (K1 v (K1 + K1))
+COGRAPH n=4 graphs=5 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=4 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.864885154 at (K1 v (K1 + (K1 v K1)))
+   ecc_max_le_R=-2.864885154 at (K1 v (K1 + (K1 v K1)))
+   sei_max_below_-1=-2.236067977 at (K1 v K1 v (K1 + K1))
+   sei_min_above_1=2.236067977 at (K1 v (K1 + (K1 v K1)))
+COGRAPH n=5 graphs=12 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=10 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.828427125 at ((K1 + K1) v (K1 + (K1 v K1)))
+   ecc_max_le_R=-2.828427125 at ((K1 + K1) v (K1 + (K1 v K1)))
+   sei_max_below_-1=-1.561552813 at (K1 v K1 v (K1 + (K1 v K1)))
+   sei_min_above_1=1.561552813 at (K1 v (K1 + (K1 v (K1 + K1))))
+COGRAPH n=6 graphs=33 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=24 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.492925339 at (K1 v (K1 + (K1 v K1) + (K1 v K1)))
+   ecc_max_le_R=-2.492925339 at (K1 v (K1 + (K1 v K1) + (K1 v K1)))
+   sei_max_below_-1=-1.589925799 at (K1 v (K1 + (K1 v (K1 + (K1 v K1)))))
+   sei_min_above_1=1.589925799 at (K1 v ((K1 v K1) + (K1 v (K1 + K1))))
+COGRAPH n=7 graphs=90 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=66 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.472135955 at ((K1 + K1) v (K1 + (K1 v K1) + (K1 v K1)))
+   ecc_max_le_R=-2.472135955 at ((K1 + K1) v (K1 + (K1 v K1) + (K1 v K1)))
+   sei_max_below_-1=-1.372281323 at (K1 v ((K1 v K1) + (K1 v K1) + (K1 v K1)))
+   sei_min_above_1=1.372281323 at (K1 v (K1 + (K1 v (K1 + K1) v (K1 + K1))))
+COGRAPH n=8 graphs=261 ecc_in(-1-√2,-2)=2 ecc_in(-2,0)=180 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.336594269 at (K1 v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+   ecc_max_le_R=-2.448956661 at (K1 v (K1 + (K1 v K1) + (K1 v (K1 + (K1 v K1)))))
+   sei_max_below_-1=-1.379881727 at (K1 v (K1 + K1) v (K1 + (K1 v K1) + (K1 v K1)))
+   sei_min_above_1=1.379881727 at (K1 v ((K1 v K1) + (K1 v (K1 + K1) v (K1 + K1))))
+   ecc example: ('(K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))', [-2.369975864713588])
+COGRAPH n=9 graphs=766 ecc_in(-1-√2,-2)=11 ecc_in(-2,0)=521 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.242640687 at (K1 v K1 v K1 v (K1 + K1) v (K1 + K1) v (K1 + K1))
+   ecc_max_le_R=-2.417433546 at (K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v K1 v K1)))))
+   sei_max_below_-1=-1.274917218 at (((K1 v K1) + (K1 v K1)) v (K1 + (K1 v K1) + (K1 v K1)))
+   sei_min_above_1=1.274917218 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1))
+   ecc example: ('(K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v (K1 + K1))))))', [-2.377306627951375])
+COGRAPH n=10 graphs=2312 ecc_in(-1-√2,-2)=43 ecc_in(-2,0)=1530 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.194859674 at (K1 v K1 v K1 v (K1 + K1) v (K1 + K1) v (K1 + (K1 v K1)))
+   ecc_max_le_R=-2.415263924 at (K1 v K1 v ((K1 v K1) + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))
+   sei_max_below_-1=-1.277856093 at (K1 v (K1 + K1) v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+   sei_min_above_1=1.277856093 at (K1 v ((K1 v K1) + (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1))))
+   ecc example: ('(K1 v (K1 + (K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))))', [-2.3607494116963452])
+COGRAPH n=11 graphs=7068 ecc_in(-1-√2,-2)=186 ecc_in(-2,0)=4615 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.113090584 at (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v ((K1 v K1) + (K1 v K1)))
+   ecc_max_le_R=-2.414650449 at (K1 v (K1 + K1) v ((K1 v K1) + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))
+   sei_max_below_-1=-1.216990566 at (((K1 v K1) + (K1 v K1)) v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+   sei_min_above_1=1.216990566 at (K1 v (K1 + (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1))))
+   ecc example: ('(K1 v (K1 + (K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v (K1 + K1))))))))', [-2.3668788029755685])
+COGRAPH n=12 graphs=21965 ecc_in(-1-√2,-2)=754 ecc_in(-2,0)=14108 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.060324755 at (K1 v K1 v K1 v ((K1 v K1) + (K1 v K1)) v ((K1 v K1) + (K1 v K1 v K1)))
+   ecc_max_le_R=-2.414234180 at ((K1 + K1) v (((K1 + K1) v (K1 + K1)) + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))
+   sei_max_below_-1=-1.218400815 at (((K1 v K1) + (K1 v (K1 + K1))) v (K1 + (K1 v K1) + (K1 v K1) + (K1 v K1)))
+   sei_min_above_1=1.218400815 at (K1 v ((K1 v K1) + (K1 v (K1 + K1) v (K1 + K1) v (K1 + K1) v (K1 + K1))))
+   ecc example: ('(K1 v (K1 + (K1 v (K1 + (K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))))))', [-2.35933295319058])
+CGRAPH n=3 graphs=2 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=2 sei_in(-1,1)=0
+   sei_max_below_-1=-2.000000000 at (2, 1)
+   sei_min_above_1=2.000000000 at (1, 2)
+CGRAPH n=4 graphs=4 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=4 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.864885154 at (1, 1, 1, 1)
+   ecc_max_le_R=-2.864885154 at (1, 1, 1, 1)
+   sei_max_below_-1=-2.236067977 at (2, 2)
+   sei_min_above_1=2.236067977 at (2, 2)
+CGRAPH n=5 graphs=8 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=7 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.828427125 at (1, 1, 1, 2)
+   ecc_max_le_R=-2.828427125 at (1, 1, 1, 2)
+   sei_max_below_-1=-1.561552813 at (1, 1, 2, 1)
+   sei_min_above_1=1.561552813 at (1, 2, 1, 1)
+CGRAPH n=6 graphs=16 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=12 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.548112428 at (1, 1, 1, 1, 1, 1)
+   ecc_max_le_R=-2.548112428 at (1, 1, 1, 1, 1, 1)
+   sei_max_below_-1=-1.589925799 at (1, 2, 2, 1)
+   sei_min_above_1=1.589925799 at (1, 1, 1, 1, 1, 1)
+CGRAPH n=7 graphs=32 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=21 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.542660741 at (1, 1, 1, 1, 1, 2)
+   ecc_max_le_R=-2.542660741 at (1, 1, 1, 1, 1, 2)
+   sei_max_below_-1=-1.484861953 at (1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.484861953 at (1, 2, 1, 1, 1, 1)
+CGRAPH n=8 graphs=64 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=38 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.480701009 at (1, 1, 1, 1, 1, 1, 1, 1)
+   ecc_max_le_R=-2.480701009 at (1, 1, 1, 1, 1, 1, 1, 1)
+   sei_max_below_-1=-1.493959207 at (1, 1, 1, 1, 1, 1, 1, 1)
+   sei_min_above_1=1.493959207 at (1, 1, 1, 1, 1, 1, 1, 1)
+CGRAPH n=9 graphs=128 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=71 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.478853273 at (1, 1, 1, 1, 1, 1, 1, 2)
+   ecc_max_le_R=-2.478853273 at (1, 1, 1, 1, 1, 1, 1, 2)
+   sei_max_below_-1=-1.456211590 at (1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.456211590 at (1, 2, 1, 1, 1, 1, 1, 1)
+CGRAPH n=10 graphs=256 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=136 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.454357945 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   ecc_max_le_R=-2.454357945 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   sei_max_below_-1=-1.460299398 at (1, 2, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.460299398 at (1, 2, 1, 1, 1, 1, 2, 1)
+CGRAPH n=11 graphs=512 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=265 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.453503219 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   ecc_max_le_R=-2.453503219 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   sei_max_below_-1=-1.442180498 at (1, 1, 1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.442180498 at (1, 2, 1, 1, 1, 1, 1, 1, 1, 1)
+CGRAPH n=12 graphs=1024 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=522 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.441187087 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   ecc_max_le_R=-2.441187087 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   sei_max_below_-1=-1.444374092 at (1, 2, 1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.444374092 at (1, 2, 1, 1, 1, 1, 1, 1, 2, 1)
+CGRAPH n=13 graphs=2048 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=1035 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.440719708 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   ecc_max_le_R=-2.440719708 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   sei_max_below_-1=-1.434216309 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.434216309 at (1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+CGRAPH n=14 graphs=4096 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=2060 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.433619940 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   ecc_max_le_R=-2.433619940 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   sei_max_below_-1=-1.435531726 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   sei_min_above_1=1.435531726 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+CGRAPH n=15 graphs=8192 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=4109 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.433335870 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   ecc_max_le_R=-2.433335870 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   sei_max_below_-1=-1.429246387 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.429246387 at (1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+CGRAPH n=16 graphs=16384 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=8206 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.428859561 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   ecc_max_le_R=-2.428859561 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+   sei_max_below_-1=-1.430098001 at (1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.430098001 at (1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1)
+CGRAPH n=17 graphs=32768 ecc_in(-1-√2,-2)=0 ecc_in(-2,0)=16399 sei_in(-1,1)=0
+   ecc_max_below_-2=-2.428673765 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   ecc_max_le_R=-2.428673765 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2)
+   sei_max_below_-1=-1.425931290 at (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1)
+   sei_min_above_1=1.425931290 at (1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)

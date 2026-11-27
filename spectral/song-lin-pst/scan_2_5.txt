@@ -1,0 +1,57 @@
+== n=2
+('two-way', 'arc', True) 1
+('two-way', 'undirected', True) 1
+('two-way', 'arc', True) ('&AO', 0, 1, np.float64(0.5), np.float64(0.5), [np.float64(-1.0), np.float64(1.0)])
+('two-way', 'undirected', True) ('&AW', 0, 1, np.float64(0.5), np.float64(0.5), [np.float64(-1.0), np.float64(1.0)])
+== n=3
+('one-way', 'arc', True) 7
+('one-way', 'undirected', True) 2
+('two-way', 'none', True) 6
+('two-way', 'none', True) ('&BH?', 0, 1, np.float64(0.707107), np.float64(0.707107), [np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142)])
+('two-way', 'none', True) ('&BGO', 0, 1, np.float64(0.707107), np.float64(0.707107), [np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142)])
+('two-way', 'none', True) ('&B?o', 0, 1, np.float64(0.707107), np.float64(0.707107), [np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142)])
+('two-way', 'none', True) ('&BH_', 0, 1, np.float64(0.707107), np.float64(0.707107), [np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142)])
+('two-way', 'none', True) ('&BGo', 0, 1, np.float64(0.707107), np.float64(0.707107), [np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142)])
+('one-way', 'arc', True) ('&BX?', 0, 1, np.float64(0.3849), np.float64(0.7698), [np.float64(-1.7321), np.float64(0.0), np.float64(1.7321)])
+('one-way', 'arc', True) ('&BX?', 0, 2, np.float64(0.7698), np.float64(0.3849), [np.float64(-1.7321), np.float64(0.0), np.float64(1.7321)])
+('one-way', 'arc', True) ('&BX?', 1, 2, np.float64(0.3849), np.float64(0.7698), [np.float64(-1.7321), np.float64(0.0), np.float64(1.7321)])
+('one-way', 'arc', True) ('&BP_', 0, 1, np.float64(0.7698), np.float64(0.3849), [np.float64(-1.7321), np.float64(-0.0), np.float64(1.7321)])
+('one-way', 'arc', True) ('&BP_', 0, 2, np.float64(0.3849), np.float64(0.7698), [np.float64(-1.7321), np.float64(-0.0), np.float64(1.7321)])
+('one-way', 'undirected', True) ('&B\\_', 0, 1, np.float64(0.3849), np.float64(0.7698), [np.float64(-1.7321), np.float64(-0.0), np.float64(1.7321)])
+('one-way', 'undirected', True) ('&B\\_', 0, 2, np.float64(0.7698), np.float64(0.3849), [np.float64(-1.7321), np.float64(-0.0), np.float64(1.7321)])
+== n=4
+('one-way', 'arc', True) 9
+('one-way', 'undirected', True) 3
+('two-way', 'none', True) 14
+('two-way', 'none', True) ('&CKo?', 0, 1, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-0.0), np.float64(2.0)])
+('two-way', 'none', True) ('&CKo?', 2, 3, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-0.0), np.float64(2.0)])
+('two-way', 'none', True) ('&CKCO', 0, 1, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-0.0), np.float64(2.0)])
+('two-way', 'none', True) ('&CKCO', 2, 3, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-0.0), np.float64(2.0)])
+('two-way', 'none', True) ('&CGS_', 0, 1, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-0.0), np.float64(2.0)])
+('one-way', 'arc', True) ('&CKp?', 2, 3, np.float64(0.327485), np.float64(0.566942), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'arc', True) ('&CKDO', 2, 3, np.float64(0.327485), np.float64(0.566942), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'arc', True) ('&CG`o', 2, 3, np.float64(0.566942), np.float64(0.327485), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'arc', True) ('&CG_w', 2, 3, np.float64(0.327485), np.float64(0.566942), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'arc', True) ('&CGT_', 2, 3, np.float64(0.566942), np.float64(0.327485), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'undirected', True) ('&CK\\W', 2, 3, np.float64(0.566942), np.float64(0.327485), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'undirected', True) ('&CK|G', 2, 3, np.float64(0.566942), np.float64(0.327485), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+('one-way', 'undirected', True) ('&CGlw', 2, 3, np.float64(0.327485), np.float64(0.566942), [np.float64(-2.2361), np.float64(-0.0), np.float64(2.2361)])
+== n=5
+('one-way', 'arc', True) 39
+('one-way', 'undirected', True) 10
+('two-way', 'none', True) 44
+('two-way', 'none', True) ('&DEKW??', 3, 4, np.float64(0.408248), np.float64(0.408248), [np.float64(-2.4495), np.float64(-0.0), np.float64(2.4495)])
+('two-way', 'none', True) ('&DEKOA?', 0, 1, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142), np.float64(2.0)])
+('two-way', 'none', True) ('&DEK@A?', 3, 4, np.float64(0.408248), np.float64(0.408248), [np.float64(-2.4495), np.float64(-0.0), np.float64(2.4495)])
+('two-way', 'none', True) ('&DEGOE?', 1, 2, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-1.4142), np.float64(0.0), np.float64(1.4142), np.float64(2.0)])
+('two-way', 'none', True) ('&DEGHC?', 1, 2, np.float64(0.5), np.float64(0.5), [np.float64(-2.0), np.float64(-1.4142), np.float64(0.0), np.float64(1.4142), np.float64(2.0)])
+('one-way', 'arc', True) ('&DEKWO?', 3, 4, np.float64(0.291012), np.float64(0.464917), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'arc', True) ('&DEK@Q?', 3, 4, np.float64(0.291012), np.float64(0.464917), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'arc', True) ('&DE?BU?', 3, 4, np.float64(0.291012), np.float64(0.464917), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'arc', True) ('&DCGO]?', 3, 4, np.float64(0.464917), np.float64(0.291012), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'arc', True) ('&DCGON?', 3, 4, np.float64(0.291012), np.float64(0.464917), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'undirected', True) ('&DECNV?', 3, 4, np.float64(0.464917), np.float64(0.291012), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'undirected', True) ('&DEKNR?', 3, 4, np.float64(0.464917), np.float64(0.291012), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'undirected', True) ('&DEK^P?', 3, 4, np.float64(0.464917), np.float64(0.291012), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'undirected', True) ('&DCGV^?', 3, 4, np.float64(0.291012), np.float64(0.464917), [np.float64(-2.6458), np.float64(-0.0), np.float64(2.6458)])
+('one-way', 'undirected', True) ('&DMVIA?', 2, 4, np.float64(0.566942), np.float64(0.327485), [np.float64(-2.2361), np.float64(-1.4142), np.float64(-0.0), np.float64(1.4142), np.float64(2.2361)])

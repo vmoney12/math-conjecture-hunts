@@ -1,0 +1,19 @@
+n 6 graphs 29
+m 5 all max 4.244375430666 cnt 1 : E?ow
+m 5 all min 3.869734611040 cnt 1 : ECZ?
+m 6 all max 4.804601916559 cnt 1 : ECqg
+m 6 all min 4.000000000000 cnt 1 : EEh_
+m 6 mindeg>=2 max 4.000000000000 cnt 1 : EEh_
+m 6 mindeg>=2 min 4.000000000000 cnt 1 : EEh_
+m 7 all max 5.168527067788 cnt 1 : EEho
+m 7 all min 4.130768281804 cnt 1 : EQjO
+m 7 mindeg>=2 max 5.168527067788 cnt 1 : EEho
+m 7 mindeg>=2 min 4.130768281804 cnt 1 : EQjO
+m 8 all max 6.013533219417 cnt 1 : EQzO
+m 8 all min 4.949747468306 cnt 1 : EUZO
+m 8 mindeg>=2 max 6.013533219417 cnt 1 : EQzO
+m 8 mindeg>=2 min 4.949747468306 cnt 1 : EUZO
+m 9 all max 6.242640687119 cnt 1 : EUxo
+m 9 all min 6.000000000000 cnt 1 : EFz_
+m 9 mindeg>=2 max 6.242640687119 cnt 1 : EUxo
+m 9 mindeg>=2 min 6.000000000000 cnt 1 : EFz_

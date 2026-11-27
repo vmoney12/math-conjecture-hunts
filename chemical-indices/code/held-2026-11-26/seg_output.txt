@@ -1,0 +1,11 @@
+pairs (n,s): 152  n range 6 21
+1 recip sum-conn sqrt(x+y)                 min-ok 134 no-case 18 failures {}
+2 Sombor                                   min-ok 134 no-case 18 failures {}
+3 reduced Sombor                           min-ok 134 no-case 18 failures {}
+4 Euler Sombor                             min-ok 134 no-case 18 failures {}
+5a third Sombor sqrt2*pi*(x2+y2)/(x+y)     min-ok 134 no-case 18 failures {}
+5b third Sombor sqrt(2pi)*(x2+y2)/(x+y)    min-ok 134 no-case 18 failures {}
+6 fourth Sombor                            min-ok 134 no-case 18 failures {}
+7a diminished sqrt(x2+y2)/(x+y)            min-ok 134 no-case 18 failures {}
+7b diminished sqrt((x2+y2)/(x+y))          min-ok 134 no-case 18 failures {}
+8 elliptic (x+y)sqrt(x2+y2)                min-ok 0 no-case 0 failures {}

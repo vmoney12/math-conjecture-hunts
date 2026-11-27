@@ -1,0 +1,52 @@
+t 3 L 21 m 10 E nonzero at {0: -1, 17: -1, 18: 1, 20: 1} identity holds OK
+t 4 L 27 m 13 E nonzero at {0: -1, 20: -1, 21: 1, 26: 1} identity holds OK
+t 5 L 33 m 16 E nonzero at {0: -1, 23: -1, 24: 1, 32: 1} identity holds OK
+t = 3..40 checked, failures 0
+
+t=3 table (h shown relative to 0 or to m)
+    -2 levels h-1,h,h+1 =   1  K3   1 | antipodal h+m,h+m+1 =   1   1 | E = +0
+    -1 levels h-1,h,h+1 =  K3   1   1 | antipodal h+m,h+m+1 =   1 2K1 | E = +1
+     0 levels h-1,h,h+1 =   1   1  K2 | antipodal h+m,h+m+1 = 2K1 2K1 | E = -1
+     1 levels h-1,h,h+1 =   1  K2 2K1 | antipodal h+m,h+m+1 = 2K1  K2 | E = +0
+     2 levels h-1,h,h+1 =  K2 2K1 2K1 | antipodal h+m,h+m+1 =  K2   1 | E = +0
+     3 levels h-1,h,h+1 = 2K1 2K1  K2 | antipodal h+m,h+m+1 =   1  K2 | E = +0
+     4 levels h-1,h,h+1 = 2K1  K2   1 | antipodal h+m,h+m+1 =  K2 2K1 | E = +0
+     5 levels h-1,h,h+1 =  K2   1  K2 | antipodal h+m,h+m+1 = 2K1 2K1 | E = +0
+     6 levels h-1,h,h+1 =   1  K2  K3 | antipodal h+m,h+m+1 = 2K1  K2 | E = +0
+     7 levels h-1,h,h+1 =  K2  K3   1 | antipodal h+m,h+m+1 =  K2   1 | E = +0
+     8 levels h-1,h,h+1 =  K3   1   1 | antipodal h+m,h+m+1 =   1  K3 | E = +0
+   m-1 levels h-1,h,h+1 =   1   1 2K1 | antipodal h+m,h+m+1 =  K3   1 | E = +0
+   m+0 levels h-1,h,h+1 =   1 2K1 2K1 | antipodal h+m,h+m+1 =   1   1 | E = +0
+   m+1 levels h-1,h,h+1 = 2K1 2K1  K2 | antipodal h+m,h+m+1 =   1  K2 | E = +0
+   m+2 levels h-1,h,h+1 = 2K1  K2   1 | antipodal h+m,h+m+1 =  K2 2K1 | E = +0
+   m+3 levels h-1,h,h+1 =  K2   1  K2 | antipodal h+m,h+m+1 = 2K1 2K1 | E = +0
+   m+4 levels h-1,h,h+1 =   1  K2 2K1 | antipodal h+m,h+m+1 = 2K1  K2 | E = +0
+   m+5 levels h-1,h,h+1 =  K2 2K1 2K1 | antipodal h+m,h+m+1 =  K2   1 | E = +0
+   m+6 levels h-1,h,h+1 = 2K1 2K1  K2 | antipodal h+m,h+m+1 =   1  K2 | E = +0
+   m+7 levels h-1,h,h+1 = 2K1  K2   1 | antipodal h+m,h+m+1 =  K2  K3 | E = -1
+   m+8 levels h-1,h,h+1 =  K2   1  K3 | antipodal h+m,h+m+1 =  K3   1 | E = +1
+   m+9 levels h-1,h,h+1 =   1  K3   1 | antipodal h+m,h+m+1 =   1   1 | E = +0
+
+t=4 table (h shown relative to 0 or to m)
+    -2 levels h-1,h,h+1 =   1  K3   1 | antipodal h+m,h+m+1 =   1   1 | E = +0
+    -1 levels h-1,h,h+1 =  K3   1   1 | antipodal h+m,h+m+1 =   1 2K1 | E = +1
+     0 levels h-1,h,h+1 =   1   1  K2 | antipodal h+m,h+m+1 = 2K1 2K1 | E = -1
+     1 levels h-1,h,h+1 =   1  K2 2K1 | antipodal h+m,h+m+1 = 2K1  K2 | E = +0
+     2 levels h-1,h,h+1 =  K2 2K1 2K1 | antipodal h+m,h+m+1 =  K2   1 | E = +0
+     3 levels h-1,h,h+1 = 2K1 2K1  K2 | antipodal h+m,h+m+1 =   1  K2 | E = +0
+     4 levels h-1,h,h+1 = 2K1  K2   1 | antipodal h+m,h+m+1 =  K2 2K1 | E = +0
+     5 levels h-1,h,h+1 =  K2   1  K2 | antipodal h+m,h+m+1 = 2K1 2K1 | E = +0
+     6 levels h-1,h,h+1 =   1  K2  K3 | antipodal h+m,h+m+1 = 2K1  K2 | E = +0
+     7 levels h-1,h,h+1 =  K2  K3   1 | antipodal h+m,h+m+1 =  K2   1 | E = +0
+     8 levels h-1,h,h+1 =  K3   1   1 | antipodal h+m,h+m+1 =   1  K3 | E = +0
+   m-1 levels h-1,h,h+1 =   1   1 2K1 | antipodal h+m,h+m+1 =  K3   1 | E = +0
+   m+0 levels h-1,h,h+1 =   1 2K1 2K1 | antipodal h+m,h+m+1 =   1   1 | E = +0
+   m+1 levels h-1,h,h+1 = 2K1 2K1  K2 | antipodal h+m,h+m+1 =   1  K2 | E = +0
+   m+2 levels h-1,h,h+1 = 2K1  K2   1 | antipodal h+m,h+m+1 =  K2 2K1 | E = +0
+   m+3 levels h-1,h,h+1 =  K2   1  K2 | antipodal h+m,h+m+1 = 2K1 2K1 | E = +0
+   m+4 levels h-1,h,h+1 =   1  K2 2K1 | antipodal h+m,h+m+1 = 2K1  K2 | E = +0
+   m+5 levels h-1,h,h+1 =  K2 2K1 2K1 | antipodal h+m,h+m+1 =  K2   1 | E = +0
+   m+6 levels h-1,h,h+1 = 2K1 2K1  K2 | antipodal h+m,h+m+1 =   1  K2 | E = +0
+   m+7 levels h-1,h,h+1 = 2K1  K2   1 | antipodal h+m,h+m+1 =  K2  K3 | E = -1
+   m+8 levels h-1,h,h+1 =  K2   1  K3 | antipodal h+m,h+m+1 =  K3   1 | E = +1
+   m+9 levels h-1,h,h+1 =   1  K3   1 | antipodal h+m,h+m+1 =   1   1 | E = +0

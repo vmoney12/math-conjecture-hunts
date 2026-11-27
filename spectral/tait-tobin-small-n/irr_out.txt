@@ -1,0 +1,15 @@
+4 best pineapple q=2 value 0.232050807569
+5 best pineapple q=2 value 0.400000000000
+6 best pineapple q=2 value 0.569401310833
+7 best pineapple q=2 value 0.735204028497
+8 best pineapple q=5 value 0.912277660168
+9 best pineapple q=5 value 1.110566306405
+10 best pineapple q=6 value 1.344852190759
+11 best pineapple q=7 value 1.556242763915
+n=4 best 0.232050807569 CF
+n=5 best 0.400000000000 D?{
+n=6 best 0.569401310833 E?Bw
+n=7 best 0.735204028497 F??Fw
+n=8 best 0.912277660168 G?aK^{
+n=9 best 1.110566306405 H?ACKN~
+n=10 best 1.344852190759 I?ACKMF~w

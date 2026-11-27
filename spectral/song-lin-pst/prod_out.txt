@@ -1,0 +1,9 @@
+j=1: 16 vertices, H[u,v]=1j, distinct eigenvalues [-5. -3. -1.  1.  3.  5.]
+  |U(pi/2)_{v,u}|=1.000000000000000  |U(pi/2)_{u,v}|=1.000000000000000  U e_u - (-e_v) max err 3.94e-16  U e_v - e_u max err 2.36e-16
+  max |U(t)_{v,u}| on a grid of (0,pi): 0.9999999383149747 at t/pi = 0.50005
+j=2: 32 vertices, H[u,v]=1j, distinct eigenvalues [-9. -7. -1.  1.  7.  9.]
+  |U(pi/2)_{v,u}|=0.999999999999999  |U(pi/2)_{u,v}|=0.999999999999999  U e_u - (-e_v) max err 1.01e-15  U e_v - e_u max err 5.79e-16
+  max |U(t)_{v,u}| on a grid of (0,pi): 0.9999998889669651 at t/pi = 0.50005
+j=3: 48 vertices, H[u,v]=1j, distinct eigenvalues [-13. -11.  -1.   1.  11.  13.]
+  |U(pi/2)_{v,u}|=1.000000000000000  |U(pi/2)_{u,v}|=1.000000000000000  U e_u - (-e_v) max err 5.38e-16  U e_v - e_u max err 3.98e-16
+  max |U(t)_{v,u}| on a grid of (0,pi): 0.999999839618976 at t/pi = 0.50005

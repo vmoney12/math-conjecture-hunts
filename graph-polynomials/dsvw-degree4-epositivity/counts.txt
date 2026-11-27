@@ -1,0 +1,19 @@
+n  trees_in_open_class  e_positive
+5  1  0
+6  1  0
+7  3  0
+8  7  0
+9  16  0
+10  36  0
+11  86  0
+12  200  0
+13  477  0
+14  1141  0
+15  2749  0
+16  6669  0
+17  16265  0
+18  39862  0
+19  98119  0
+20  242537  0
+total  408169  0
+Whole conjecture (any tree with a vertex of degree >= 4): 0 e-positive for every n <= 17 (n=17: 43,531 trees).

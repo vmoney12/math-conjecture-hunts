@@ -1,0 +1,10 @@
+count 156
+chi=2 min_ln=-3.0000000000 ties=1: EFz_
+chi=3 min_ln=-2.7177411175 ties=1: EFzo
+chi=4 min_ln=-2.4142135624 ties=1: E]yw
+chi=5 min_ln=-1.8035424957 ties=1: EV~w
+chi=6 min_ln=-1.0000000000 ties=1: E~~w
+Conj6.1 max slack 0.0000000000 at EFz_
+lambda3=n/3-1 graphs: 2
+  L3 ECO_
+  L3 EEh_

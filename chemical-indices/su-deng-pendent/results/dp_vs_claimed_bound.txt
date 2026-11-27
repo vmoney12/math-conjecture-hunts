@@ -1,0 +1,5 @@
+Exact tree DP minimum over all trees with n vertices, k leaves, 3<=k<=(n+2)/3, k<=40, n<=130, vs Su-Deng Theorem 4 bound
+rsc (No.1, sqrt(x+y))    pairs 2603  bound broken 0  bound attained 2603
+rr (No.10, sqrt(xy))     pairs 2603  bound broken 2603  bound attained 0  DP min equals closed form 2603/2603
+hm (No.11, (x+y)^2)      pairs 2603  bound broken 2603  bound attained 0  DP min equals closed form 2603/2603
+go1 (No.12, x+y+xy)      pairs 2603  bound broken 2603  bound attained 0  DP min equals closed form 2603/2603

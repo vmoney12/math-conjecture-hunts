@@ -1,0 +1,6 @@
+N=10000000 |TP|=7050 fourth powers=57
+a(0..40): 1 2 2 3 2 2 3 2 3 3 2 2 3 3 3 3 2 2 4 5 2 5 4 5 7 3 1 1 4 4 6 4 1 4 4 3 5 6 5 6 4
+n<=10000000: zeros=0:
+a(n)=1 count=57, not on Sun's list=2, listed but a(n)!=1=0
+ones not on list: 254702 283457
+max x shifts needed=36

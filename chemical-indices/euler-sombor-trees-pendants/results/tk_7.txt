@@ -1,0 +1,5 @@
+n 7 k 2 min 19.147909082680 cnt 1 ex Fh_GG
+n 7 k 3 min 21.013950763816 cnt 1 ex FkE?G
+n 7 k 4 min 23.017456503704 cnt 1 ex Fi_K?
+n 7 k 5 min 27.041592166094 cnt 1 ex FiQC?
+n 7 k 6 min 39.344631145812 cnt 1 ex FsaC?

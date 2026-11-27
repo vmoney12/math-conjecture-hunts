@@ -1,0 +1,1 @@
+n=10 graphs=3118280 nu1>nu0 violations=0 (max nu1-nu0=-0.000000000 at I??FFB_ww) equality=3855

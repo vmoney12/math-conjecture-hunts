@@ -1,0 +1,20 @@
+n=5 graphs 10 exceptional 3 min_eta_unexceptional 5 (DUW)  2n-4=6 2n=10
+HIST 5:2 6:1 10:1 12:1 16:1
+n=6 graphs 56 exceptional 3 min_eta_unexceptional 8 (EEjw)  2n-4=8 2n=12
+HIST 8:4 9:2 10:5 11:2 12:5 13:1 14:1 15:2 16:1 17:1 18:4
+n=7 graphs 468 exceptional 3 min_eta_unexceptional 11 (FCpfw)  2n-4=10 2n=14
+HIST 11:3 12:4 13:4 14:8 15:8 16:13 17:12 18:13 19:7 20:16
+n=8 graphs 7123 exceptional 3 min_eta_unexceptional 14 (G?qaf{)  2n-4=12 2n=16
+HIST 14:5 16:10 17:6 18:15 19:4 20:22 21:12 22:33
+n=9 graphs 194066 exceptional 3 min_eta_unexceptional 17 (H?bB@b~)  2n-4=14 2n=18
+HIST 17:7 18:3 19:5 20:11 21:16 22:14 23:22 24:28
+n=10 graphs 9743542 exceptional 3 min_eta_unexceptional 20 (I?BDA_g~w)  2n-4=16 2n=20
+HIST 20:14 22:8 23:12 24:25 25:15 26:53
+n=11 graphs 216407718 exceptional 1 min_eta_unexceptional 25 (J?ACJ@Whf~_)  2n-4=18 2n=22
+HIST 25:1 26:1 28:4
+n=11 graphs 207406381 exceptional 1 min_eta_unexceptional 22 (JCQSjQUlm~_)  2n-4=18 2n=22
+HIST 22:1 23:7 24:1 25:2 26:6 27:7 28:9
+n=11 graphs 235069913 exceptional 1 min_eta_unexceptional 22 (JQil\]nz|~_)  2n-4=18 2n=22
+HIST 22:1 23:4 25:5 26:7 27:15 28:13
+n=11 graphs 242085079 exceptional 0 min_eta_unexceptional 22 (JCQQShilU~_)  2n-4=18 2n=22
+HIST 22:2 23:2 25:2 26:7 27:6 28:3

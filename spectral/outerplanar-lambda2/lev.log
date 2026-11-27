@@ -1,0 +1,4 @@
+n=11 count=111604 19s
+n=12 count=646409 149s
+n=13 count=3846640 1006s
+n=13 count=3846640 (finished after stopping loop)

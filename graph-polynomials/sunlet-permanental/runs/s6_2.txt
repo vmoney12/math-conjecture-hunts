@@ -1,0 +1,2 @@
+MATCH L=1 Q=1 K??CA?_sDOK_
+target KhEKA?_C?O?_ n=12 m=12 sum d^2=60 | graphs 12816 same m and sum d^2 1338 | same psi(L) 1 same psi(Q) 1 both 1 (includes the target itself)

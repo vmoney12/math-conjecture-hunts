@@ -1,0 +1,2 @@
+162 K_n 167968080 dumbbells checked 6561 best (167678050, (67, 67, 29)) K_n - best = 290030
+163 K_n 172180323 dumbbells checked 6642 best (172736923, (67, 68, 29)) K_n - best = -556600

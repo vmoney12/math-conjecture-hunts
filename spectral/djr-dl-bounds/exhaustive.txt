@@ -1,0 +1,8 @@
+n=3 graphs=2 TR=1 violations=0 max(B9-B3)=-0.160246899 at BW
+n=4 graphs=6 TR=2 violations=1 max(B9-B3)=0.000000000 at CF
+n=5 graphs=21 TR=2 violations=1 max(B9-B3)=0.312182217 at D?{
+n=6 graphs=112 TR=5 violations=7 max(B9-B3)=0.718255807 at E?Bw
+n=7 graphs=853 TR=4 violations=53 max(B9-B3)=1.189297646 at F??Fw
+n=8 graphs=11117 TR=15 violations=569 max(B9-B3)=1.850668525 at G??F~{
+n=9 graphs=261080 TR=23 violations=11991 max(B9-B3)=2.715286128 at H??E@cN
+n=10 graphs=11716571 TR=120 violations=486678 max(B9-B3)=3.578560917 at I??E@_K?w

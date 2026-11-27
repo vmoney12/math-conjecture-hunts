@@ -1,0 +1,9 @@
+apex 0 mincost 0 (clique 0) pairs 2 e.g. I?ABA_gc? root 4
+apex 1 mincost 1 (clique 1) pairs 1 e.g. I?ABA_gd? root 4
+apex 2 mincost 3 (clique 3) pairs 1 e.g. I?`CR?oe_ root 5
+apex 3 mincost 6 (clique 6) pairs 1 e.g. I?aJAaKjG root 3
+apex 4 mincost 10 (clique 10) pairs 1 e.g. ICQRCiTlW root 4
+apex 5 mincost 15 (clique 15) pairs 1 e.g. ICdcsuZuw root 2
+apex 6 mincost 21 (clique 21) pairs 1 e.g. IQil\]nzw root 3
+apex 7 mincost 28 (clique 28) pairs 1 e.g. ITm||}~~w root 1
+apex 8 mincost 36 (clique 36) pairs 10 e.g. I~~~~~~~w root 0

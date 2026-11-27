@@ -1,0 +1,5 @@
+phi=8 k=5 rho=2.0000000000 count=1 L??CE@_K?o@_@_
+phi=9 k=4 rho=2.0684326456 count=1 L???EA_S@OA_B_
+phi=10 k=3 rho=2.1700864866 count=1 L??CA?_E?gX?H_
+phi=11 k=2 rho=2.3982351994 count=1 L??CA?_C?O[_Eo
+phi=12 k=1 rho=2.9459952022 count=1 L??CA?_C?O?_~_

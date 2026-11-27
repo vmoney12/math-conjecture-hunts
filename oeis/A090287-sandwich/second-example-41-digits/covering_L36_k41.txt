@@ -1,0 +1,11 @@
+k 41 L 36
+p 3 ord 1 r 1
+p 7 ord 6 r 1
+p 11 ord 2 r 0
+p 13 ord 6 r 2
+p 19 ord 18 r 7
+p 37 ord 3 r 0
+p 9901 ord 12 r 1078
+p 52579 ord 18 r 37430
+p 333667 ord 9 r 11111
+p 999999000001 ord 36 r 989989110000

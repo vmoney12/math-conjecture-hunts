@@ -1,0 +1,45 @@
+D 2 tight groups: [('nonstar', 3, 2), ('nonstar', 3, 3), ('star', 3, 2), ('star', 3, 3)] ... count 4
+   leaf-type minima m(e) for e=D,D+1,D+2: [(2, -0.02877192461848032, 2), (3, 0.0, 2), (4, 0.020584703807149163, 3)]
+   smallest positive slack 0.007458786759519101 ('star', 2, 2)   failures 0 []
+D 3 tight groups: [('nonstar', 4, 2), ('nonstar', 4, 3), ('nonstar', 4, 4), ('star', 4, 2), ('star', 4, 3), ('star', 4, 4)] ... count 6
+   leaf-type minima m(e) for e=D,D+1,D+2: [(3, -0.020584703807149163, 3), (4, -1.0691058840368783e-50, 4), (5, 0.016021041846706573, 4)]
+   smallest positive slack 0.049244904285964584 ('star', 3, 2)   failures 0 []
+D 4 tight groups: [('nonstar', 5, 2), ('nonstar', 5, 3), ('nonstar', 5, 4), ('nonstar', 5, 5), ('star', 5, 2), ('star', 5, 3), ('star', 5, 4), ('star', 5, 5)] ... count 8
+   leaf-type minima m(e) for e=D,D+1,D+2: [(4, -0.016021041846706573, 4), (5, -4.276423536147513e-50, 5), (6, 0.013112572540631378, 5)]
+   smallest positive slack 0.07110013854962355 ('star', 4, 2)   failures 0 []
+D 5 tight groups: [('nonstar', 6, 2), ('nonstar', 6, 3), ('nonstar', 6, 4), ('nonstar', 6, 5), ('nonstar', 6, 6), ('star', 6, 2), ('star', 6, 3), ('star', 6, 4)] ... count 10
+   leaf-type minima m(e) for e=D,D+1,D+2: [(5, -0.013112572540631378, 5), (6, -8.552847072295026e-50, 5), (7, 0.011097420386942475, 6)]
+   smallest positive slack 0.08431104006564595 ('star', 5, 2)   failures 0 []
+D 6 tight groups: [('nonstar', 7, 2), ('nonstar', 7, 3), ('nonstar', 7, 4), ('nonstar', 7, 5), ('nonstar', 7, 6), ('nonstar', 7, 7), ('star', 7, 2), ('star', 7, 3)] ... count 12
+   leaf-type minima m(e) for e=D,D+1,D+2: [(6, -0.011097420386942475, 6), (7, 0.0, 6), (8, 0.009618943233420298, 7)]
+   smallest positive slack 0.09307824602348297 ('star', 6, 2)   failures 0 []
+D 7 tight groups: [('nonstar', 8, 2), ('nonstar', 8, 3), ('nonstar', 8, 4), ('nonstar', 8, 5), ('nonstar', 8, 6), ('nonstar', 8, 7), ('nonstar', 8, 8), ('star', 8, 2)] ... count 14
+   leaf-type minima m(e) for e=D,D+1,D+2: [(7, -0.009618943233420298, 7), (8, 0.0, 7), (9, 0.008487998320778364, 8)]
+   smallest positive slack 0.09928707656208192 ('star', 7, 2)   failures 0 []
+D 8 tight groups: [('nonstar', 9, 2), ('nonstar', 9, 3), ('nonstar', 9, 4), ('nonstar', 9, 5), ('nonstar', 9, 6), ('nonstar', 9, 7), ('nonstar', 9, 8), ('nonstar', 9, 9)] ... count 16
+   leaf-type minima m(e) for e=D,D+1,D+2: [(8, -0.008487998320778364, 8), (9, -8.552847072295026e-50, 8), (10, 0.007594961249993659, 9)]
+   smallest positive slack 0.10389887010515159 ('star', 8, 2)   failures 0 []
+D 9 tight groups: [('nonstar', 10, 2), ('nonstar', 10, 3), ('nonstar', 10, 4), ('nonstar', 10, 5), ('nonstar', 10, 6), ('nonstar', 10, 7), ('nonstar', 10, 8), ('nonstar', 10, 9)] ... count 18
+   leaf-type minima m(e) for e=D,D+1,D+2: [(9, -0.007594961249993659, 9), (10, -1.7105694144590052e-49, 10), (11, 0.006871919187040335, 10)]
+   smallest positive slack 0.10745145114886273 ('star', 9, 2)   failures 0 []
+D 10 tight groups: [('nonstar', 11, 2), ('nonstar', 11, 3), ('nonstar', 11, 4), ('nonstar', 11, 5), ('nonstar', 11, 6), ('nonstar', 11, 7), ('nonstar', 11, 8), ('nonstar', 11, 9)] ... count 20
+   leaf-type minima m(e) for e=D,D+1,D+2: [(10, -0.006871919187040335, 10), (11, -1.4967482376516296e-49, 10), (12, 0.0062745581291862645, 11)]
+   smallest positive slack 0.11026768047249738 ('star', 10, 2)   failures 0 []
+D 11 tight groups: [('nonstar', 12, 2), ('nonstar', 12, 3), ('nonstar', 12, 4), ('nonstar', 12, 5), ('nonstar', 12, 6), ('nonstar', 12, 7), ('nonstar', 12, 8), ('nonstar', 12, 9)] ... count 22
+   leaf-type minima m(e) for e=D,D+1,D+2: [(11, -0.0062745581291862645, 11), (12, -1.282927060844254e-49, 12), (13, 0.005772733096749033, 12)]
+   smallest positive slack 0.11255241329887446 ('star', 11, 2)   failures 0 []
+D 12 tight groups: [('nonstar', 13, 2), ('nonstar', 13, 3), ('nonstar', 13, 4), ('nonstar', 13, 5), ('nonstar', 13, 6), ('nonstar', 13, 7), ('nonstar', 13, 8), ('nonstar', 13, 9)] ... count 24
+   leaf-type minima m(e) for e=D,D+1,D+2: [(12, -0.005772733096749033, 12), (13, -2.352032944881132e-49, 12), (14, 0.0053452248731560795, 13)]
+   smallest positive slack 0.11444156925232936 ('star', 12, 2)   failures 0 []
+D 13 tight groups: [('nonstar', 14, 2), ('nonstar', 14, 3), ('nonstar', 14, 4), ('nonstar', 14, 5), ('nonstar', 14, 6), ('nonstar', 14, 7), ('nonstar', 14, 8), ('nonstar', 14, 9)] ... count 26
+   leaf-type minima m(e) for e=D,D+1,D+2: [(13, -0.0053452248731560795, 13), (14, 8.552847072295026e-50, 13), (15, 0.004976664412219299, 14)]
+   smallest positive slack 0.11602870946136029 ('star', 13, 2)   failures 0 []
+D 14 tight groups: [('nonstar', 15, 2), ('nonstar', 15, 3), ('nonstar', 15, 4), ('nonstar', 15, 5), ('nonstar', 15, 6), ('nonstar', 15, 7), ('nonstar', 15, 8), ('nonstar', 15, 9)] ... count 28
+   leaf-type minima m(e) for e=D,D+1,D+2: [(14, -0.004976664412219299, 14), (15, 2.565854121688508e-49, 15), (16, 0.004655646877506345, 15)]
+   smallest positive slack 0.016994272139841414 ('nonstar', 16, 16)   failures 0 []
+D 15 tight groups: [('nonstar', 16, 2), ('nonstar', 16, 3), ('nonstar', 16, 4), ('nonstar', 16, 5), ('nonstar', 16, 6), ('nonstar', 16, 7), ('nonstar', 16, 8), ('nonstar', 16, 9)] ... count 30
+   leaf-type minima m(e) for e=D,D+1,D+2: [(15, -0.004655646877506345, 15), (16, -1.7105694144590052e-49, 16), (17, 0.004373531026428693, 16)]
+   smallest positive slack 0.014223291345059182 ('nonstar', 17, 16)   failures 2 [('nonstar', 17, 17, -0.11845513094742798), ('star', 17, 17, -0.11845513094742798)]
+D 16 tight groups: [('nonstar', 17, 2), ('nonstar', 17, 3), ('nonstar', 17, 4), ('nonstar', 17, 5), ('nonstar', 17, 6), ('nonstar', 17, 7), ('nonstar', 17, 8), ('nonstar', 17, 9)] ... count 32
+   leaf-type minima m(e) for e=D,D+1,D+2: [(16, -0.004373531026428693, 16), (17, -5.131708243377016e-49, 16), (18, 0.004123649992884358, 17)]
+   smallest positive slack 0.01188461567292599 ('nonstar', 18, 16)   failures 4 [('nonstar', 18, 17, -0.12093369005953764), ('star', 18, 17, -0.12093369005953764), ('nonstar', 18, 18, -0.25375199579200125)]

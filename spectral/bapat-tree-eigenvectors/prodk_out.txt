@@ -1,0 +1,12 @@
+n 4 cumulative tested 8 flagged 0 skipped 0
+n 5 cumulative tested 20 flagged 0 skipped 0
+n 6 cumulative tested 44 flagged 0 skipped 0
+n 7 cumulative tested 88 flagged 0 skipped 0
+n 8 cumulative tested 180 flagged 0 skipped 0
+n 9 cumulative tested 368 flagged 0 skipped 0
+n 10 cumulative tested 792 flagged 0 skipped 0
+n 11 cumulative tested 1732 flagged 0 skipped 0
+n 14 cumulative tested 3332 flagged 0 skipped 0
+n 16 cumulative tested 4932 flagged 0 skipped 0
+n 20 cumulative tested 6532 flagged 0 skipped 0
+n 25 cumulative tested 8132 flagged 0 skipped 0

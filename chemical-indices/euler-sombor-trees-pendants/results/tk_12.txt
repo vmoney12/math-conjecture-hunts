@@ -1,0 +1,10 @@
+n 12 k 2 min 36.468417158369 cnt 1 ex KhCGK?@?G?_@
+n 12 k 3 min 38.334458839505 cnt 5 ex KhCG_E??G?_@
+n 12 k 4 min 40.142956671403 cnt 3 ex KhC_I?@_??_@
+n 12 k 5 min 42.016457139298 cnt 2 ex KhOK?C@?_?o?
+n 12 k 6 min 44.019962879186 cnt 7 ex KhCaC?@?GAO?
+n 12 k 7 min 46.023468619074 cnt 2 ex KhH?GI??G@O?
+n 12 k 8 min 51.846236172551 cnt 2 ex KhHAC?@?S?O?
+n 12 k 9 min 59.819246610038 cnt 1 ex KiQ?GGC_C?O?
+n 12 k 10 min 75.966690088433 cnt 1 ex KiPACA?_C?O?
+n 12 k 11 min 126.858188541379 cnt 1 ex KsaCCA?_C?O?

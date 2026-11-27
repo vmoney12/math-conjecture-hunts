@@ -1,0 +1,13 @@
+core (2, 2, 2) n 9 W nx 72 formula 72 apex brute 5 formula 5 n-4 5
+core (2, 2, 3) n 10 W nx 91 formula 91 apex brute 6 formula 6 n-4 6
+core (2, 3, 3) n 11 W nx 113 formula 113 apex brute 7 formula 7 n-4 7
+core (3, 3, 3) n 12 W nx 138 formula 138 apex brute 8 formula 8 n-4 8
+core (3, 3, 4) n 13 W nx 164 formula 164 apex brute 9 formula 9 n-4 9
+core (2, 2, 5) n 12 W nx 132 formula 132 apex brute 8 formula 8 n-4 8
+core (3, 4, 4) n 14 W nx 193 formula 193 apex brute 10 formula 10 n-4 10
+dumbbell (5, 4, 0) n 9 W 67 apex brute 5 s+t-4 5
+dumbbell (5, 5, 0) n 10 W 85 apex brute 6 s+t-4 6
+dumbbell (6, 5, 0) n 11 W 104 apex brute 7 s+t-4 7
+dumbbell (4, 4, 2) n 10 W 121 apex brute 4 s+t-4 4
+dumbbell (6, 6, 1) n 13 W 184 apex brute 8 s+t-4 8
+ALL OK

@@ -1,0 +1,3 @@
+DRSO graphs 11716571 min 14.0226005622 cmin 1 exmin I?ABA_gc? max 81.0061726043 cmax 1 exmax I??????~w
+FDRSO graphs 11716571 min 14.1421356237 cmin 1 exmin I?BDA_gE? max 729.0000084675 cmax 1 exmax I??????~w
+SDD graphs 11716571 min 19.0000000000 cmin 1 exmin I?ABA_gc? max 90.0000000000 cmax 1 exmax I~~~~~~~w

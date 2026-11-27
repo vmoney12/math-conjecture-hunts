@@ -1,0 +1,11 @@
+N = 9808063171314258103622544746011336111345 (40 digits)
+h(0) = m - C(N,2) = negative ; h(1) = Sz - W = positive (exact integers)
+alpha=0.3  h in [4.46095e+79, 4.46095e+79]  sign +1  h/(Sz+W) ~ 0.3156  (20.5s)
+alpha=0.65  h in [-5.33526e+80, -5.33522e+80]  sign -1  h/(Sz+W) ~ -0.3953  (19.8s)
+alpha=0.85  h in [4.50624e+83, 4.50884e+83]  sign +1  h/(Sz+W) ~ 0.3625  (19.7s)
+alpha=0.97  h in [-6.32968e+85, -6.30923e+85]  sign -1  h/(Sz+W) ~ -0.1876  (20.0s)
+sign sequence [-1, 1, -1, 1, -1, 1] => at least 5 roots in (0,1)
+
+real	1m20.260s
+user	1m3.787s
+sys	0m0.027s

@@ -1,0 +1,27 @@
+n 11 graphs 5524
+m 10 all max 8.190898150395 cnt 1 : J??CE?oBC@_
+m 10 all min 6.765663563904 cnt 1 : J?AAD?oEAO?
+m 11 all max 8.884735980225 cnt 1 : J??CB?W`cB?
+m 11 all min 6.222539674442 cnt 1 : J?AEB?oE?W?
+m 11 mindeg>=2 max 6.222539674442 cnt 1 : J?AEB?oE?W?
+m 11 mindeg>=2 min 6.222539674442 cnt 1 : J?AEB?oE?W?
+m 12 all max 9.432395131112 cnt 1 : J?AAD?WOmA?
+m 12 all min 6.572670690062 cnt 1 : J??ED@OJ?w?
+m 12 mindeg>=2 max 8.166512926876 cnt 1 : J?AAD@OJ?s?
+m 12 mindeg>=2 min 6.572670690062 cnt 1 : J??ED@OJ?w?
+m 13 all max 10.085055640211 cnt 1 : J?AA@aKobA?
+m 13 all min 6.644522159838 cnt 1 : J?BDA_gEEG?
+m 13 mindeg>=2 max 9.190914534315 cnt 1 : J?`@C_WXEC?
+m 13 mindeg>=2 min 6.644522159838 cnt 1 : J?BDA_gEEG?
+m 14 all max 10.597261519033 cnt 1 : J?`@CRCKbO?
+m 14 all min 7.292471013859 cnt 1 : J?ABA_wbEG?
+m 14 mindeg>=2 max 10.127377436662 cnt 1 : J?`CP_opBO?
+m 14 mindeg>=2 min 7.292471013859 cnt 1 : J?ABA_wbEG?
+m 15 all max 10.716023139222 cnt 1 : J?`@CpSKf??
+m 15 all min 7.613136057947 cnt 1 : J?`D@`SRCS?
+m 15 mindeg>=2 max 10.716023139222 cnt 1 : J?`@CpSKf??
+m 15 mindeg>=2 min 7.613136057947 cnt 1 : J?`D@`SRCS?
+m 16 all max 10.689971504428 cnt 1 : J?aJA`QKTO?
+m 16 all min 8.020482410600 cnt 1 : J?`@dQWXAg?
+m 16 mindeg>=2 max 10.689971504428 cnt 1 : J?aJA`QKTO?
+m 16 mindeg>=2 min 8.020482410600 cnt 1 : J?`@dQWXAg?

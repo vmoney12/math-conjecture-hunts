@@ -1,0 +1,4 @@
+(H_n - C*_n)/(pi/2) = (200*D**5 - 1001*D**4 - 7410*D**3 - 25037*D**2 - 52860*D - 36036)/(100*(D + 2)**2*(D + 3)**2)
+numerator at D=E+11 (n=E+13) coefficients: [200, 9999, 190546, 1665707, 6018172, 4044876]
+sign of denominator: positive (product of positive factors): 100*(D + 2)**2*(D + 3)**2
+values n=12,13,14: [-30521/152100, 1011219/828100, 2651/980]  leading behaviour: 2 * D

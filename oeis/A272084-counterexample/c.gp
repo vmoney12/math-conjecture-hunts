@@ -1,0 +1,1 @@
+for(n=3013,3013,c=0;for(x=0,sqrtint(n),for(y=0,sqrtint(n-x^2),for(z=0,sqrtint(n-x^2-y^2),r=n-x^2-y^2-z^2;if(issquare(r),w=sqrtint(r);if(z<w&&issquare(4*x^2+5*y^2+20*z*w),c++;print([x,y,z,w])))))); print("a(",n,")=",c)); print(factor(3013)); quit

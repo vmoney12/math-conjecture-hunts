@@ -1,0 +1,23 @@
+pi(X)=455052511 (X=10000000000)
+check k=3 n=2 pi(8)=4
+check k=3 n=432 pi(80621568)=4703526
+check k=3 n=862 pi(640503928)=33325385
+check k=3 n=1292 pi(2156689088)=105525956
+check k=3 n=1722 pi(5106219048)=239708639
+check k=3 n=2152 pi(9966135808)=453581687
+k=2: n from 2 to 100000, fails=147
+k=3: n from 2 to 2154, fails=0
+k=4: n from 2 to 316, fails=0
+k=5: n from 2 to 100, fails=0
+k=6: n from 2 to 46, fails=0
+k=7: n from 2 to 26, fails=0
+k=8: n from 2 to 17, fails=0
+k=9: n from 2 to 12, fails=0
+k=10: n from 2 to 10, fails=0
+k=11: n from 2 to 8, fails=0
+k=12: n from 2 to 6, fails=0
+
+real	2m25.747s
+user	2m23.933s
+sys	0m0.042s
+

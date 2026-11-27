@@ -1,0 +1,40 @@
+n=10 maxED=68.6857435064 I?ABA_gc?
+conj3 minslack=-0.0000000000 ICOf@pSb?
+conj5 minslack=0.7901233594 IC~vf~}~o
+conj6 minslack=0.0000000000 I~~~~~~~w
+m=9 count=58 maxED=68.6857435064 I?ABA_gc?
+m=10 count=433 maxED=65.0196188598 I?ABA_gd?
+m=11 count=1789 maxED=60.4609823741 I?BDA_gPO
+m=12 count=5234 maxED=57.5281586501 I?BD?pWEO
+m=13 count=13589 maxED=54.9105940664 I?BD?oXSW
+m=14 count=28572 maxED=53.0377435236 I?`@dPSiO
+m=15 count=58328 maxED=50.8717137049 I?b@`doKo
+m=16 count=101414 maxED=48.8135474661 I?b@`doKw
+m=17 count=175622 maxED=48.1594640539 I?`adQhiW
+m=18 count=268963 maxED=46.1476842810 ICQRCiTlO
+m=19 count=373337 maxED=44.0433299489 ICQRCiTlW
+m=20 count=500174 maxED=42.5413455629 ICQRCitlW
+m=21 count=590061 maxED=40.9898385438 ICQRDitlW
+m=22 count=688488 maxED=39.3839835471 ICQbRTjYw
+m=23 count=705478 maxED=36.4718684288 I?`rn`u\g
+m=24 count=637510 maxED=35.0512422949 I?`rn`u\w
+m=25 count=528110 maxED=34.0245048217 ICdeurYuw
+m=26 count=399818 maxED=33.1587309372 ICdeurZuw
+m=27 count=275971 maxED=32.3290222336 ICdeuvZuw
+m=28 count=184210 maxED=29.8762366243 I?bvfbv|w
+m=29 count=116208 maxED=29.2092256477 I?b~vrw~o
+m=30 count=66417 maxED=28.7986819829 I?ze~z{{w
+m=31 count=33754 maxED=28.3176488764 I?zvvrv|o
+m=32 count=15319 maxED=27.6433059920 IC~vfz{~_
+m=33 count=6845 maxED=26.8392483198 IEzvf^}~_
+m=34 count=3146 maxED=26.2251770550 IFzvVz}~_
+m=35 count=1220 maxED=25.8765433073 IC~vf~}~o
+m=36 count=533 maxED=24.7910516121 IC~vf~}~w
+m=37 count=233 maxED=24.1135363408 IFzvn~}~o
+m=38 count=94 maxED=23.3014669702 IFzv~z}~w
+m=39 count=36 maxED=22.3385825795 IFzvn~~~w
+m=40 count=15 maxED=21.6002235031 IFzv~~~~w
+m=41 count=6 maxED=20.7863885131 IFz~~~~~w
+m=42 count=1 maxED=19.6807844909 I]z~~~~~w
+m=43 count=2 maxED=18.8921594377 IV~~~~~~w
+m=45 count=1 maxED=18.0000000000 I~~~~~~~w

@@ -1,0 +1,17 @@
+n=15 k=0 graphs=1 max=95.526843427 deleted-is-matching=True gap-to-2nd=nan Kn-minus-max=0.000000
+n=15 k=1 graphs=1 max=94.601061900 deleted-is-matching=True gap-to-2nd=nan Kn-minus-max=0.925782
+n=15 k=2 graphs=2 max=93.690116645 deleted-is-matching=True gap-to-2nd=0.058571 Kn-minus-max=1.836727
+n=15 k=3 graphs=5 max=92.793488673 deleted-is-matching=True gap-to-2nd=0.056918 Kn-minus-max=2.733355
+n=15 k=4 graphs=11 max=91.910724477 deleted-is-matching=True gap-to-2nd=0.055394 Kn-minus-max=3.616119
+n=15 k=5 graphs=26 max=91.041427010 deleted-is-matching=True gap-to-2nd=0.053984 Kn-minus-max=4.485416
+n=15 k=6 graphs=68 max=90.185249404 deleted-is-matching=True gap-to-2nd=0.052676 Kn-minus-max=5.341594
+n=15 k=7 graphs=177 max=89.341890668 deleted-is-matching=True gap-to-2nd=0.051461 Kn-minus-max=6.184953
+n=16 k=0 graphs=1 max=108.250331128 deleted-is-matching=True gap-to-2nd=nan Kn-minus-max=0.000000
+n=16 k=1 graphs=1 max=107.332895349 deleted-is-matching=True gap-to-2nd=nan Kn-minus-max=0.917436
+n=16 k=2 graphs=2 max=106.428259943 deleted-is-matching=True gap-to-2nd=0.053772 Kn-minus-max=1.822071
+n=16 k=3 graphs=5 max=105.536040797 deleted-is-matching=True gap-to-2nd=0.052465 Kn-minus-max=2.714290
+n=16 k=4 graphs=11 max=104.655894734 deleted-is-matching=True gap-to-2nd=0.051245 Kn-minus-max=3.594436
+n=16 k=5 graphs=26 max=103.787514627 deleted-is-matching=True gap-to-2nd=0.050102 Kn-minus-max=4.462817
+n=16 k=6 graphs=68 max=102.930625748 deleted-is-matching=True gap-to-2nd=0.049030 Kn-minus-max=5.319705
+n=16 k=7 graphs=177 max=102.084983051 deleted-is-matching=True gap-to-2nd=0.048023 Kn-minus-max=6.165348
+n=16 k=8 graphs=497 max=101.250369186 deleted-is-matching=True gap-to-2nd=0.047076 Kn-minus-max=6.999962

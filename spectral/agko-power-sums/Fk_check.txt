@@ -1,0 +1,21 @@
+n=6
+nonbip graphs 95
+k=1 graphs with F_k<0 somewhere 0; min F/S 5.5554e-11 at t=0.0001 E~~w
+k=2 graphs with F_k<0 somewhere 0; min F/S -3.8042e-15 at t=0.000302 ECxo
+k=3 graphs with F_k<0 somewhere 0; min F/S 2.9584e-02 at t=0.0001 ECpo
+k=4 graphs with F_k<0 somewhere 0; min F/S 9.2929e-02 at t=0.0001 ECpo
+k=5 graphs with F_k<0 somewhere 0; min F/S 1.6696e-01 at t=0.0001 ECpo
+n=7
+nonbip graphs 809
+k=1 graphs with F_k<0 somewhere 0; min F/S -8.6636e-16 at t=7.36e+03 FCp`_
+k=2 graphs with F_k<0 somewhere 0; min F/S -2.8906e-15 at t=0.000154 F?bBo
+k=3 graphs with F_k<0 somewhere 0; min F/S -1.8988e-15 at t=0.00097 FCp`_
+k=4 graphs with F_k<0 somewhere 0; min F/S 4.9606e-03 at t=0.0001 FCp`_
+k=5 graphs with F_k<0 somewhere 0; min F/S 2.4381e-02 at t=0.0001 FCp`_
+n=8
+nonbip graphs 10935
+k=1 graphs with F_k<0 somewhere 0; min F/S -1.3276e-15 at t=6.12e+03 G?bB@o
+k=2 graphs with F_k<0 somewhere 0; min F/S -7.5525e-15 at t=0.000267 G?bB`W
+k=3 graphs with F_k<0 somewhere 0; min F/S -5.1422e-15 at t=0.00215 G?bB@o
+k=4 graphs with F_k<0 somewhere 0; min F/S 2.6574e-03 at t=0.0001 G?bB@o
+k=5 graphs with F_k<0 somewhere 0; min F/S 1.2201e-02 at t=0.0001 G?bB`o

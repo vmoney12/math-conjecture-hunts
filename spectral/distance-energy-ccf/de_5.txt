@@ -1,0 +1,11 @@
+n=5 maxED=16.5764315038 DQo
+conj3 minslack=-0.0000000000 D~{
+conj5 minslack=-2.4587844450 DQo
+conj6 minslack=0.0000000000 D~{
+m=4 count=3 maxED=16.5764315038 DQo
+m=5 count=5 maxED=14.0172151802 DQw
+m=6 count=5 maxED=12.4321869561 DTw
+m=7 count=4 maxED=10.7688546951 D]w
+m=8 count=2 maxED=9.8035992322 DV{
+m=9 count=1 maxED=8.8989794856 D^{
+m=10 count=1 maxED=8.0000000000 D~{

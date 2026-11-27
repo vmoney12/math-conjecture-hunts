@@ -1,0 +1,13 @@
+n=10 parts 5,5  each X vertex misses 1, each Y vertex misses 1  g6=I?BZvbgm?
+n=12 parts 6,6  each X vertex misses 1, each Y vertex misses 1  g6=K??Ezzk|FoV_
+n=14 parts 7,7  each X vertex misses 1, each Y vertex misses 1  g6=M???B~{ne{]o}_z_?
+n=15 parts 5,10  each X vertex misses 2, each Y vertex misses 1  g6=N?AzvRg{Bo]?m?u?Z??
+n=16 parts 8,8  each X vertex misses 1, each Y vertex misses 1  g6=O????Bvnu}Nwzo~_^gFu?
+n=18 parts 6,12  each X vertex misses 2, each Y vertex misses 1  g6=Q??FnrwvFWN_n?n?]_FW?v?@{??
+n=20 parts 5,15  each X vertex misses 3, each Y vertex misses 1  g6=S?BuvQw]EoZ?y?m?N?Bo?m?Bo?F_?FO??
+n=21 parts 7,14  each X vertex misses 2, each Y vertex misses 1  g6=T???E~m|d{^_z_|_NoFw?v_By?D{?B{?By??
+n=22 parts 11,11  each X vertex misses 1, each Y vertex misses 1  g6=U?????????^}~m~yV~F^o|}B^wB~oFzoBzw?~u??
+n=24 parts 6,18  each X vertex misses 3, each Y vertex misses 1  g6=W??E~q{|Bw\_v?z?^?FW?}?Bs?Dw?Bw?B[??|??Dw??N_??
+n=25 parts 5,20  each X vertex misses 4, each Y vertex misses 1  g6=X?A~fbWyBo\?{?m?N?Eo?]?Bo?Eo?Do?Aw??y??Bo??Z???y???
+smallest odd n=15 exact charpoly factors: (1, [(x + 2, 5), (x**2 - 26*x + 46, 1), (x**2 + 4*x - 4, 4)])
+top two: sqrt(123) + 13 13 - sqrt(123)  sum= 26   2n-4= 26

@@ -1,0 +1,13 @@
+n=4
+max_d1 10.6055512755 CU
+max_d2 4.0000000000 CU C]
+tree_min_d1 9.4641016151 CF
+tree_min_d2 3.0000000000 CF
+uni_min_d1 8.0000000000 C]
+uni_max_d1 8.3722813233 CV
+uni_min_d2 3.0000000000 CV
+uni_max_d2 4.0000000000 C]
+m=3 count=2 maxd1=10.6055512755 CU
+m=4 count=2 maxd1=8.3722813233 CV
+m=5 count=1 maxd1=7.2360679775 C^
+m=6 count=1 maxd1=6.0000000000 C~

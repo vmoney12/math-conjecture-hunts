@@ -1,0 +1,5 @@
+n 11 graphs 8833
+m 12 all max 10.876029078584 cnt 1 : J??????oF~_
+m 12 all min 6.572670690062 cnt 1 : J??ED@OJ?w?
+m 12 mindeg>=2 max 8.166512926876 cnt 1 : J?AAD@OJ?s?
+m 12 mindeg>=2 min 6.572670690062 cnt 1 : J??ED@OJ?w?

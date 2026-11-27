@@ -1,0 +1,6 @@
+VIOL HQzV]zm u=2 v=3 diff=-0.007169649173
+VIOL HQzV]zn u=2 v=3 diff=-0.030742384701
+VIOL HQzV^^^ u=2 v=3 diff=-0.017515951816
+VIOL HQzn]~^ u=2 v=3 diff=-0.001796006235
+VIOL HTm~vvz u=1 v=5 diff=-0.005121355048
+graphs=274668 violations=5 min_diff=-0.030742384701 at HQzV]zn u=2 v=3

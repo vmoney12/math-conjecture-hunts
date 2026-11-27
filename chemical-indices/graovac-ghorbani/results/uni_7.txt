@@ -1,0 +1,5 @@
+n 7 graphs 33
+m 7 all max 5.951143545223 cnt 1 : F?Bcw
+m 7 all min 4.666666666667 cnt 1 : FCp`_
+m 7 mindeg>=2 max 4.666666666667 cnt 1 : FCp`_
+m 7 mindeg>=2 min 4.666666666667 cnt 1 : FCp`_

@@ -1,0 +1,6 @@
+diam 3 count 34 minW 189 M???FAW`agD_K_Q_? maxW 201 M?AA@_ghCoIGAgP_?
+diam 4 count 351 minW 190 M?AAD?WsAQEOB_HG? maxW 231 M?AA@BChAcBOEOIO?
+diam 5 count 93 minW 211 M??CB@PY?wR?H_`_? maxW 253 M??CB@o[CaP_B_B_?
+diam 6 count 24 minW 237 M?AA@ASs?kL?AoIO? maxW 270 M??CB?[FCoOoW_WO?
+diam 7 count 6 minW 269 M??CB@P[@oP_B_`_? maxW 285 M?AA@_gpCKIOEOIG?
+diam 8 count 1 minW 321 M??E@_Kof?EGF?BG? maxW 321 M??E@_Kof?EGF?BG?

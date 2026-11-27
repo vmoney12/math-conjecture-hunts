@@ -1,0 +1,71 @@
+n=4 total=1
+D=1 count=1 bound=5.828427 violations=0 max_lambda2=4.000000 girth=3 C~ first_violator=-
+n=6 total=2
+D=2 count=2 bound=3.000000 violations=0 max_lambda2=3.000000 girth=4 EFz_ first_violator=-
+n=8 total=5
+D=2 count=2 bound=3.000000 violations=0 max_lambda2=2.000000 girth=4 GCrb`o first_violator=-
+D=3 count=3 bound=1.585786 violations=1 max_lambda2=2.000000 girth=4 G?zTb_ first_violator=G?zTb_
+n=10 total=19
+D=2 count=1 bound=3.000000 violations=0 max_lambda2=2.000000 girth=5 ICOf@pSb? first_violator=-
+D=3 count=15 bound=1.585786 violations=0 max_lambda2=1.438447 girth=4 ICOfBaKF? first_violator=-
+D=4 count=2 bound=1.000000 violations=0 max_lambda2=0.561877 girth=3 I?`bM_we? first_violator=-
+D=5 count=1 bound=0.711754 violations=0 max_lambda2=0.221543 girth=3 I?`cspoX? first_violator=-
+n=12 total=85
+D=3 count=34 bound=1.585786 violations=0 max_lambda2=1.467911 girth=5 K?`@E`gEcKE_ first_violator=-
+D=4 count=43 bound=1.000000 violations=0 max_lambda2=1.000000 girth=4 K??FEagT@WB_ first_violator=-
+D=5 count=6 bound=0.711754 violations=0 max_lambda2=0.411262 girth=3 K?ABAdoi?wP_ first_violator=-
+D=6 count=2 bound=0.550510 violations=0 max_lambda2=0.179154 girth=3 K?ABCiWFBOKO first_violator=-
+n=14 total=509
+D=3 count=34 bound=1.585786 violations=0 max_lambda2=1.585786 girth=6 M???FAW`agD_K_Q_? first_violator=-
+D=4 count=351 bound=1.000000 violations=8 max_lambda2=1.267949 girth=5 M?AAD?WsAQEOB_HG? first_violator=M???FBObASD_D_K_?
+D=5 count=93 bound=0.711754 violations=0 max_lambda2=0.585786 girth=4 M???FBObB_DOD_B_? first_violator=-
+D=6 count=24 bound=0.550510 violations=0 max_lambda2=0.274637 girth=3 M??CBAQe?kH_J?WO? first_violator=-
+D=7 count=6 bound=0.451675 violations=0 max_lambda2=0.146011 girth=3 M??CBAQa_wB_X?WO? first_violator=-
+D=8 count=1 bound=0.386874 violations=0 max_lambda2=0.104893 girth=3 M??E@_Kof?EGF?BG? first_violator=-
+n=16 total=4060
+D=3 count=14 bound=1.585786 violations=0 max_lambda2=1.172909 girth=5 O??CA?_eF?I_CgAW?w@W? first_violator=-
+D=4 count=2167 bound=1.000000 violations=13 max_lambda2=1.267949 girth=6 O????B_eCKIGL?Q_@g@E? first_violator=O????B_eCKIGL?Q_@g@E?
+D=5 count=1499 bound=0.711754 violations=0 max_lambda2=0.709589 girth=4 O????B_sCWHOB_HOAW@a? first_violator=-
+D=6 count=261 bound=0.550510 violations=0 max_lambda2=0.319064 girth=3 O???C@_cSoAo@oR?DOB@? first_violator=-
+D=7 count=101 bound=0.451675 violations=0 max_lambda2=0.215645 girth=3 O???C@_SJ_D_F?a_?wCE? first_violator=-
+D=8 count=14 bound=0.386874 violations=0 max_lambda2=0.126461 girth=3 O???C@_cSoAgB_B_KOB@? first_violator=-
+D=9 count=4 bound=0.342148 violations=0 max_lambda2=0.097711 girth=3 O???C@_cSaB_B_B_KOB@? first_violator=-
+n=18 total=41301
+D=3 count=1 bound=1.585786 violations=0 max_lambda2=1.000000 girth=5 Q???C@?K@OOaWOa_@cAK?Ca?P_? first_violator=-
+D=4 count=12301 bound=1.000000 violations=7 max_lambda2=1.267949 girth=6 Q??????wCoOoSOPG@g@E?IG?Q_? first_violator=Q??????wCoOoSOPG@g@E?IG?Q_?
+D=5 count=22992 bound=0.711754 violations=33 max_lambda2=0.840244 girth=4 Q??????wCoOoOWT?BG@I?Ag?a_? first_violator=Q??????wE_P_J?E_CW?d?@W@@_?
+D=6 count=4400 bound=0.550510 violations=0 max_lambda2=0.398763 girth=4 Q??????wE_T?X?E_Ag?L?AW?B_? first_violator=-
+D=7 count=1229 bound=0.451675 violations=0 max_lambda2=0.237331 girth=3 Q????A?WA_l?F?E_CoCI??wA@_? first_violator=-
+D=8 count=310 bound=0.386874 violations=0 max_lambda2=0.163903 girth=3 Q????A?WB?j?M?D_@oCI??wA@_? first_violator=-
+D=9 count=55 bound=0.342148 violations=0 max_lambda2=0.108462 girth=3 Q????A?WC`QCF?B_@gAE?Go@_O? first_violator=-
+D=10 count=12 bound=0.310006 violations=0 max_lambda2=0.085025 girth=3 Q????B?K?WWCw?GcAW?e?BO?KG? first_violator=-
+D=11 count=1 bound=0.286144 violations=0 max_lambda2=0.062022 girth=3 Q???C@?K?WOW_oOgKC@__F??KG? first_violator=-
+n=20 total=255944
+D=4 count=29698 bound=1.000000 violations=2 max_lambda2=1.064568 girth=6 S??????_B?J?p?c_AK@I?I_?HO?@o?L?? first_violator=S??????_B?J?p?c_AK@I?I_?HO?@o?L??
+D=5 count=173225 bound=0.711754 violations=714 max_lambda2=0.863293 girth=5 S??????_B?J?P_KOCcCg?AE?BO?T?CB?? first_violator=S???????F?Y?b?Q_@K@B?DO?cO?c_?D_?
+D=6 count=42458 bound=0.550510 violations=0 max_lambda2=0.455889 girth=3 S??????_B?J?p?cC@P?q?@S?E_@B?@D?? first_violator=-
+D=7 count=7738 bound=0.451675 violations=0 max_lambda2=0.272058 girth=3 S??????_B?I@Y?F?BO@I??wAB??H_C@_? first_violator=-
+D=8 count=2257 bound=0.386874 violations=0 max_lambda2=0.187544 girth=3 S??????_B?K@U?D_Ag@W?AoAA_?B_C@_? first_violator=-
+D=9 count=429 bound=0.342148 violations=0 max_lambda2=0.127790 girth=3 S????A?O@?WC_KU?BA?k?B_?d??EO@AO? first_violator=-
+D=10 count=118 bound=0.310006 violations=0 max_lambda2=0.093308 girth=3 S????A?OC@E?oGQA@a?S_@o?F?@a?@_G? first_violator=-
+D=11 count=20 bound=0.286144 violations=0 max_lambda2=0.079190 girth=3 S??????_B?QAcCF?@o?Y??w?B_B@?B?O? first_violator=-
+D=12 count=1 bound=0.267949 violations=0 max_lambda2=0.057597 girth=3 S??????o@_@_oCw?E@?e??w?B_?X??WG? first_violator=-
+
+real	2m34.776s
+user	2m32.547s
+sys	0m0.627s
+n=20 total=254545
+D=3 count=1 bound=1.585786 violations=0 max_lambda2=1.000000 girth=5 S????A?O@_@_Aaq?SG@G_DG@P??D_?EG? first_violator=-
+D=4 count=27930 bound=1.000000 violations=2 max_lambda2=1.055809 girth=6 S????A?O@?R?p?D_Cg@__?[?AgAOO?U?? first_violator=S????A?O@?R?p?[?Co?Y?AE?@g?D_?e??
+D=5 count=165131 bound=0.711754 violations=469 max_lambda2=1.000000 girth=6 S???????F?R?`_SOGc@__BO?IO@D??B_? first_violator=S???????F?Y?b?Oo@o@P?GW?BO?`_?g_?
+D=6 count=48412 bound=0.550510 violations=0 max_lambda2=0.471082 girth=4 S???????F?Y?b?Q_@o?J??w?`O?`_@__? first_violator=-
+D=7 count=9543 bound=0.451675 violations=0 max_lambda2=0.290725 girth=4 S???????F?Y?b?[?DO?R?D_?DO?D_?B_? first_violator=-
+D=8 count=2888 bound=0.386874 violations=0 max_lambda2=0.182416 girth=3 S????A?OD?B?h?HAB_?d?Ag@B??AgAA_? first_violator=-
+D=9 count=519 bound=0.342148 violations=0 max_lambda2=0.134668 girth=3 S??????_B?I@[?J?B_?U?@oAA_?B_C@_? first_violator=-
+D=10 count=102 bound=0.310006 violations=0 max_lambda2=0.095695 girth=3 S??????_B?QAe?DC@o?Y??w?B_B@?B?O? first_violator=-
+D=11 count=16 bound=0.286144 violations=0 max_lambda2=0.074577 girth=3 S????A?WA_@_?oB@D_@__s?A?g?F??EC? first_violator=-
+D=12 count=3 bound=0.267949 violations=0 max_lambda2=0.054958 girth=3 S???C@?G?_@__o_oGSB@?KC?OW?WO?WG? first_violator=-
+
+real	2m49.389s
+user	2m46.657s
+sys	0m0.745s

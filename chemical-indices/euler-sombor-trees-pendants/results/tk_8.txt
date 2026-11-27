@@ -1,0 +1,6 @@
+n 8 k 2 min 22.612010697818 cnt 1 ex GhE?GC
+n 8 k 3 min 24.478052378954 cnt 1 ex GhOK?C
+n 8 k 4 min 26.416555482845 cnt 2 ex GhQ?K?
+n 8 k 5 min 28.420061222733 cnt 1 ex Gi_GS?
+n 8 k 6 min 34.423657400011 cnt 1 ex GiQCC?
+n 8 k 7 min 52.848841046895 cnt 1 ex GsaCC?

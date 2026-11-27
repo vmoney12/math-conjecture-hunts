@@ -1,0 +1,21 @@
+n 9 graphs 261080
+k 2 maxASO 48.403069560278 ties 1 : H?B~vrw
+k 3 maxASO 72.448602470993 ties 1 : HFzf~z{
+k 4 maxASO 84.329206821796 ties 1 : HFz~v~}
+k 5 maxASO 92.171888670836 ties 1 : H]~v~z~
+k 6 maxASO 96.432899465226 ties 1 : H]~v~~~
+k 7 maxASO 100.633549655993 ties 1 : H]~~~~~
+k 8 maxASO 104.773839243137 ties 1 : H^~~~~~
+k 9 maxASO 108.853768226657 ties 1 : H~~~~~~
+maxWL 1008 ties 1 : H~~~~~~
+n 10 graphs 11716571
+k 2 maxASO 62.500000000000 ties 1 : I?B~vrw}?
+k 3 maxASO 92.434776196332 ties 1 : I?~vf~}~_
+k 4 maxASO 108.573033054239 ties 1 : IFzf~z~~o
+k 5 maxASO 120.948631362953 ties 1 : I]~v~z~~o
+k 6 maxASO 125.497180949585 ties 1 : I]~v~z~~w
+k 7 maxASO 129.995504925633 ties 1 : I]~v~~~~w
+k 8 maxASO 134.443603291098 ties 1 : I]~~~~~~w
+k 9 maxASO 138.841476045979 ties 1 : I^~~~~~~w
+k 10 maxASO 143.189123190276 ties 1 : I~~~~~~~w
+maxWL 1620 ties 1 : I~~~~~~~w

@@ -1,0 +1,2 @@
+connected graphs n<=8: 12112 failures 0
+connected bipartite graphs n<=10: 5015 failures 0

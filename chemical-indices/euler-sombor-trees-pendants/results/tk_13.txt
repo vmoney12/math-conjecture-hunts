@@ -1,0 +1,11 @@
+n 13 k 2 min 39.932518773507 cnt 1 ex LhCGK?@?G?_@?@
+n 13 k 3 min 41.798560454642 cnt 7 ex LhCG_E??G?_@?@
+n 13 k 4 min 43.607058286541 cnt 4 ex LhC_I?@?K??@?@
+n 13 k 5 min 45.415556118440 cnt 1 ex LhOK?C@?_?o??@
+n 13 k 6 min 47.419061858328 cnt 7 ex LhC_IA??G?_C_?
+n 13 k 7 min 49.422567598216 cnt 6 ex LhCPAA??G?_C_?
+n 13 k 8 min 53.175460324905 cnt 1 ex Li_GS?@?S??@?A
+n 13 k 9 min 59.228301406468 cnt 2 ex LhGaAA??G@O?_?
+n 13 k 10 min 69.192581338429 cnt 1 ex LiPC?CA?c?O?_?
+n 13 k 11 min 89.355626902719 cnt 1 ex LiPAAA?_C?O?_?
+n 13 k 12 min 150.359569033700 cnt 1 ex LsaCCA?_C?O?_?

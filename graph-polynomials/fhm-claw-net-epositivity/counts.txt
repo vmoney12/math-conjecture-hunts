@@ -1,0 +1,22 @@
+4 connected (claw,net)-free graphs: 5, non-e-positive: 0
+5 connected (claw,net)-free graphs: 14, non-e-positive: 0
+6 connected (claw,net)-free graphs: 49, non-e-positive: 0
+7 connected (claw,net)-free graphs: 184, non-e-positive: 0
+8 connected (claw,net)-free graphs: 811, non-e-positive: 0
+9 connected (claw,net)-free graphs: 3932, non-e-positive: 0
+10 connected (claw,net)-free graphs: 22386, non-e-positive: 0
+11 connected (claw,net)-free graphs: 158791, non-e-positive: 0
+12 connected (claw,net)-free graphs: 1570272, non-e-positive: 0
+13 connected (claw,net)-free graphs: 22882200, non-e-positive: 0
+1 connected claw-free (generator check vs OEIS A022562): 1
+2 connected claw-free (generator check vs OEIS A022562): 1
+3 connected claw-free (generator check vs OEIS A022562): 2
+4 connected claw-free (generator check vs OEIS A022562): 5
+5 connected claw-free (generator check vs OEIS A022562): 14
+6 connected claw-free (generator check vs OEIS A022562): 50
+7 connected claw-free (generator check vs OEIS A022562): 191
+8 connected claw-free (generator check vs OEIS A022562): 881
+9 connected claw-free (generator check vs OEIS A022562): 4494
+10 connected claw-free (generator check vs OEIS A022562): 26389
+11 connected claw-free (generator check vs OEIS A022562): 184749
+12 connected claw-free (generator check vs OEIS A022562): -

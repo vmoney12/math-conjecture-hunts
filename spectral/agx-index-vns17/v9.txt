@@ -1,0 +1,6 @@
+n=9 graphs=261080
+ max(l1-dbar)=1.110566306 H?ACKN~
+ max(l1+D)=9.902113033 H?`D@`O bound=9.902113033
+ max(l1*D)=23.800542564 HCQTmiV
+ max(l1*r)=14.293108181 HCdetqZ
+ min(l1-alpha)=-5.171572875 H????B~ bound=-5.171572875

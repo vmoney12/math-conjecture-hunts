@@ -1,0 +1,2 @@
+MO 3 J?BDKpWMBK? maxdeg 4 mindeg 3 tri 1
+MO 3 J?`cjbImBQ? maxdeg 4 mindeg 3 tri 1

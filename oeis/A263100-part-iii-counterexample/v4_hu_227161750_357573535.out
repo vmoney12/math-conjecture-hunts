@@ -1,0 +1,7 @@
+HU: k<=127756 (F=8160797768), m<=127756 (G=8160797768); pi(1e6)check=78498
+n=227161750: a(n)=0 pairs=[] nearest miss |diff|=1 at k=1215 m=98232 (pi F=59388, pi G=227102361)
+n=357573535: a(n)=0 pairs=[] nearest miss |diff|=1 at k=390 m=124637 (pi F=7488, pi G=357566046)
+
+real	1m25.841s
+user	1m10.201s
+sys	0m4.673s

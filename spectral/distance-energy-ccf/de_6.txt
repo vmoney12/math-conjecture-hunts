@@ -1,0 +1,15 @@
+n=6 maxED=24.2186230078 ECZ?
+conj3 minslack=-0.0000000000 E]~o
+conj5 minslack=-3.3359259727 ECZO
+conj6 minslack=-0.0000000000 E~~w
+m=5 count=6 maxED=24.2186230078 ECZ?
+m=6 count=13 maxED=21.3359259727 ECZO
+m=7 count=19 maxED=19.3927512448 EQj_
+m=8 count=22 maxED=17.2557893158 EQjg
+m=9 count=20 maxED=16.0000000000 EFz_
+m=10 count=14 maxED=14.7698178932 EFzo
+m=11 count=9 maxED=13.6112056652 EFzw
+m=12 count=5 maxED=12.4311090056 E]zw
+m=13 count=2 maxED=11.5131826161 EV~w
+m=14 count=1 maxED=10.7445626465 E^~w
+m=15 count=1 maxED=10.0000000000 E~~w

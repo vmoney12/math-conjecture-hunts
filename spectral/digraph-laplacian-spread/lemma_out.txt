@@ -1,0 +1,6 @@
+n 3 regular with spread<=2: 3 not in list: 0
+[(('simple-deg0', np.float64(0.0)), 1), (('simple-deg0-comp', np.float64(0.0)), 1), (('simple-deg2', np.float64(0.0)), 1)]
+n 4 regular with spread<=2: 15 not in list: 0
+[(('simple-deg0', np.float64(0.0)), 1), (('simple-deg0-comp', np.float64(0.0)), 1), (('simple-deg1', np.float64(2.0)), 3), (('simple-deg1-comp', np.float64(2.0)), 3), (('simple-deg2', np.float64(2.0)), 3), (('simple-deg2-comp', np.float64(2.0)), 3), (('simple-deg3', np.float64(0.0)), 1)]
+n 5 regular with spread<=2: 3 not in list: 0
+[(('simple-deg0', np.float64(0.0)), 1), (('simple-deg0-comp', np.float64(0.0)), 1), (('simple-deg4', np.float64(0.0)), 1)]

@@ -1,0 +1,33 @@
+n=5 c=1 e=5 :: count 5 max S2=7.681330644 ties=1 : DC{
+n=5 c=2 e=6 :: count 5 max S2=8.561552813 ties=1 : DQ{
+n=5 c=3 e=7 :: count 4 max S2=9.372281323 ties=2 : DF{ DT{
+n=6 c=1 e=6 :: count 13 max S2=8.746568247 ties=1 : E?bw
+n=6 c=2 e=7 :: count 19 max S2=9.603875472 ties=1 : E?rw
+n=6 c=3 e=8 :: count 22 max S2=10.518816693 ties=2 : E?zw ECfw
+n=6 c=4 e=9 :: count 20 max S2=11.464101615 ties=1 : E?~w
+n=7 c=1 e=7 :: count 33 max S2=9.788715209 ties=1 : F?AFw
+n=7 c=2 e=8 :: count 67 max S2=10.673697783 ties=1 : F?BFw
+n=7 c=3 e=9 :: count 107 max S2=11.605551275 ties=2 : F?Bfw F?aNw
+n=7 c=4 e=10 :: count 132 max S2=12.561552813 ties=1 : F?Bvw
+n=7 c=5 e=11 :: count 138 max S2=13.531128874 ties=1 : F?B~w
+n=8 c=1 e=8 :: count 89 max S2=10.818480815 ties=1 : G??CF{
+n=8 c=2 e=9 :: count 236 max S2=11.721611706 ties=1 : G??EF{
+n=8 c=3 e=10 :: count 486 max S2=12.664325409 ties=2 : G??FF{ G?ACN{
+n=8 c=4 e=11 :: count 814 max S2=13.627213005 ties=1 : G??Ff{
+n=8 c=5 e=12 :: count 1169 max S2=14.601438207 ties=1 : G??Fv{
+n=8 c=6 e=13 :: count 1454 max S2=15.582575695 ties=1 : G??F~{
+n=9 c=1 e=9 :: count 240 max S2=11.840726861 ties=1 : H???CB~
+n=9 c=2 e=10 :: count 797 max S2=12.756822886 ties=1 : H???EB~
+n=9 c=3 e=11 :: count 2075 max S2=13.707223112 ties=2 : H???FB~ H??CCF~
+n=9 c=4 e=12 :: count 4495 max S2=14.674998948 ties=1 : H???Fb~
+n=9 c=5 e=13 :: count 8404 max S2=15.652545227 ties=1 : H???Fr~
+n=9 c=6 e=14 :: count 13855 max S2=16.636063252 ties=1 : H???Fz~
+n=9 c=7 e=15 :: count 20303 max S2=17.623475383 ties=1 : H???F~~
+n=10 c=1 e=10 :: count 657 max S2=12.858027733 ties=1 : I????A?~w
+n=10 c=2 e=11 :: count 2678 max S2=13.783908881 ties=1 : I????B?~w
+n=10 c=3 e=12 :: count 8548 max S2=14.740084332 ties=2 : I????B_~w I???CA@~w
+n=10 c=4 e=13 :: count 22950 max S2=15.711545013 ties=1 : I????Bo~w
+n=10 c=5 e=14 :: count 53863 max S2=16.691607568 ties=1 : I????Bw~w
+n=10 c=6 e=15 :: count 112618 max S2=17.676938505 ties=1 : I????B{~w
+n=10 c=7 e=16 :: count 211866 max S2=18.665712712 ties=1 : I????B}~w
+n=10 c=8 e=17 :: count 361342 max S2=19.656854249 ties=1 : I????B~~w

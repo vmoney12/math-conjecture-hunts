@@ -1,0 +1,45 @@
+trees 326 hits(W*>=78) 0
+HIT W* 78 : 0 1 2 2 2 2 2 2 1 1 1 1 1
+trees 318 hits(W*>=78) 1
+trees 354 hits(W*>=78) 0
+trees 303 hits(W*>=78) 0
+trees 734 hits(W*>=93) 0
+trees 832 hits(W*>=93) 0
+HIT W* 93 : 0 1 2 2 2 2 2 2 1 1 1 1 1 1
+trees 758 hits(W*>=93) 1
+trees 835 hits(W*>=93) 0
+HIT W* 108 : 0 1 2 2 2 2 2 2 2 1 1 1 1 1 1
+trees 2137 hits(W*>=108) 1
+trees 1938 hits(W*>=108) 0
+trees 1870 hits(W*>=108) 0
+trees 1796 hits(W*>=108) 0
+trees 4838 hits(W*>=124) 0
+HIT W* 124 : 0 1 2 2 2 2 2 2 2 1 1 1 1 1 1 1
+trees 5395 hits(W*>=124) 1
+trees 4376 hits(W*>=124) 0
+trees 4711 hits(W*>=124) 0
+trees 11734 hits(W*>=142) 0
+trees 12739 hits(W*>=142) 0
+HIT W* 142 : 0 1 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1
+trees 12719 hits(W*>=142) 1
+trees 11437 hits(W*>=142) 0
+trees 30241 hits(W*>=161) 0
+trees 31925 hits(W*>=161) 0
+trees 29813 hits(W*>=161) 0
+HIT W* 161 : 0 1 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1
+trees 31888 hits(W*>=161) 1
+trees 79655 hits(W*>=180) 0
+trees 81515 hits(W*>=180) 0
+trees 77377 hits(W*>=180) 0
+HIT W* 180 : 0 1 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1
+trees 79408 hits(W*>=180) 1
+HIT W* 202 : 0 1 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1
+trees 204019 hits(W*>=202) 1
+trees 209260 hits(W*>=202) 0
+trees 208870 hits(W*>=202) 0
+trees 200916 hits(W*>=202) 0
+trees 506184 hits(W*>=224) 0
+trees 549220 hits(W*>=224) 0
+trees 536598 hits(W*>=224) 0
+HIT W* 224 : 0 1 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1
+trees 552503 hits(W*>=224) 1

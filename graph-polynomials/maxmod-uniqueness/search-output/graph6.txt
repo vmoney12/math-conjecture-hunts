@@ -1,0 +1,9 @@
+graphs 156 distinct I 54
+7.1842101292 | 1 6 8 1 | EEho EQj_
+6.0329344278 | 1 6 7 1 | EEjo EEjW EEhw EEzO EUZ_
+5.8284271247 | 1 6 1 | E^~w
+5.0489173395 | 1 6 11 7 1 | ECR?
+4.7912878475 | 1 6 6 1 | EEjw EEzo EEzg EEvo EEvW
+3.7320508076 | 1 6 10 6 1 | E?r_ E?rG E?qg E?ow
+3.7320508076 | 1 6 9 2 | ECZO ECXg EEh_
+3.2469796037 | 1 6 5 1 | EEzw EEvw EEnw EFzo EFzW

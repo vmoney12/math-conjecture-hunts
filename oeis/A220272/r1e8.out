@@ -1,0 +1,18 @@
+(m,r)=(2,-1) threshold 2: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=296
+(m,r)=(2,-1) x<=y threshold 2: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=296
+(m,r)=(1,-1) threshold 12782: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=674
+(m,r)=(1,+1) threshold 15372: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=630
+(m,r)=(2,+1) threshold 488: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=290
+(m,r)=(3,-1) threshold 5948: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=480
+(m,r)=(3,+1) threshold 2558: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=446
+(m,r)=(4,-1) threshold 92: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=397
+(m,r)=(4,+1) threshold 822: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=340
+(m,r)=(5,-1) threshold 21702: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=374
+(m,r)=(5,+1) threshold 6164: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=384
+(m,r)=(6,-1) threshold 777: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=250
+(m,r)=(6,+1) threshold 952: n=1000001..100000000 failures above threshold=0, largest failure at/below threshold=0, max x needed=240
+
+real	53m6.827s
+user	53m33.885s
+sys	0m1.317s
+Fri Nov 27 01:19:57 UTC 2026

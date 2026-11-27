@@ -1,0 +1,26 @@
+n=8 maxED=43.6727066940 G?`ad?
+conj3 minslack=-0.0000000000 GQyurg
+conj5 minslack=-1.7976635070 GCZUmk
+conj6 minslack=-0.0000000000 G~~~~{
+m=7 count=23 maxED=43.6727066940 G?`ad?
+m=8 count=89 maxED=40.3271883674 G?`adO
+m=9 count=236 maxED=37.8597262399 GCQRD_
+m=10 count=486 maxED=35.1982211212 GCQRDg
+m=11 count=814 maxED=33.3148442227 GCQbRS
+m=12 count=1169 maxED=31.3216879475 GCdcuo
+m=13 count=1454 maxED=29.1981197029 GCdcus
+m=14 count=1579 maxED=27.7650800763 GCdeus
+m=15 count=1515 maxED=26.2682517423 GCZUmk
+m=16 count=1290 maxED=24.6998457804 GQil^W
+m=17 count=970 maxED=23.0810751316 G?~vfo
+m=18 count=658 maxED=22.2042997896 G?~vfw
+m=19 count=400 maxED=21.5186338516 G?~vf{
+m=20 count=220 maxED=20.6288879805 GC~vf{
+m=21 count=114 maxED=20.0000000000 GFzf~w
+m=22 count=56 maxED=19.1651513899 GFzf~{
+m=23 count=24 maxED=18.0679617742 GFzv~{
+m=24 count=11 maxED=17.0916061086 GFz~~{
+m=25 count=5 maxED=16.0000000000 GF~~~{
+m=26 count=2 maxED=15.1284949664 GV~~~{
+m=27 count=1 maxED=14.5498344353 G^~~~{
+m=28 count=1 maxED=14.0000000000 G~~~~{

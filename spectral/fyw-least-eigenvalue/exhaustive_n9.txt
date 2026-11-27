@@ -1,0 +1,13 @@
+count 274668
+chi=2 min_ln=-4.4721359550 ties=1: H?B~vrw
+chi=3 min_ln=-4.3000680721 ties=1: H?~vfbw
+chi=4 min_ln=-4.0753837273 ties=1: H?b~vr{
+chi=5 min_ln=-3.7649881894 ties=1: HC~vfrx
+chi=6 min_ln=-3.3389553368 ties=1: HCf~vz|
+chi=7 min_ln=-2.8561388647 ties=1: H]zn\}~
+chi=8 min_ln=-2.0801036219 ties=1: HT~~~~~
+chi=9 min_ln=-1.0000000000 ties=1: H~~~~~~
+Conj6.1 max slack 0.0000000000 at H?B~vrw
+lambda3=n/3-1 graphs: 2
+  L3 HCOcaOc
+  L3 HCOethk

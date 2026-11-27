@@ -1,0 +1,14 @@
+k 6: H_k=C~ (4 vertices, cost 3.000000, E 12.0000); hub-class SDD maximiser = ID maximiser for every n >= 14 (direct check 14..73: True); at n=13 SDD picks ['F??Fw'] (binding H F??Fw)
+k 7: H_k=DT{ (5 vertices, cost 3.550000, E 15.0500); hub-class SDD maximiser = ID maximiser for every n >= 19 (direct check 19..78: True); at n=18 SDD picks ['G???F{'] (binding H G???F{)
+k 8: H_k=DV{ (5 vertices, cost 3.766667, E 16.7333); hub-class SDD maximiser = ID maximiser for every n >= 20 (direct check 20..79: True); at n=19 SDD picks ['H????B~'] (binding H H????B~)
+k 9: H_k=D^{ (5 vertices, cost 3.900000, E 18.3000); hub-class SDD maximiser = ID maximiser for every n >= 20 (direct check 20..79: False (float rounding: exact tie at n = 20, true order 21)); at n=19 SDD picks ['I??????~w'] (binding H I??????~w)
+k 10: H_k=D~{ (5 vertices, cost 4.000000, E 20.0000); hub-class SDD maximiser = ID maximiser for every n >= 21 (direct check 21..80: True); at n=20 SDD picks ['J???????F~_'] (binding H J???????F~_)
+k 11: H_k=ETnw (6 vertices, cost 4.533333, E 23.4667); hub-class SDD maximiser = ID maximiser for every n >= 25 (direct check 25..84: True); at n=24 SDD picks ['K?????????^~'] (binding H K?????????^~)
+k 12: H_k=ET~w (6 vertices, cost 4.733333, E 25.2000); hub-class SDD maximiser = ID maximiser for every n >= 26 (direct check 26..85: True); at n=25 SDD picks ['L???????????~~'] (binding H L???????????~~)
+k 13: H_k=EV~w (6 vertices, cost 4.850000, E 26.7000); hub-class SDD maximiser = ID maximiser for every n >= 27 (direct check 27..86: True); at n=26 SDD picks ['M?????????????~~_'] (binding H M?????????????~~_)
+k 14: H_k=E^~w (6 vertices, cost 4.933333, E 28.2667); hub-class SDD maximiser = ID maximiser for every n >= 28 (direct check 28..87: True); at n=27 SDD picks ['N???????????????^~w'] (binding H N???????????????^~w)
+k 15: H_k=E~~w (6 vertices, cost 5.000000, E 30.0000); hub-class SDD maximiser = ID maximiser for every n >= 28 (direct check 28..87: True); at n=27 SDD picks ['O?????????????????F~~'] (binding H O?????????????????F~~)
+
+real	1m16.160s
+user	1m14.233s
+sys	0m1.690s

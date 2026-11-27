@@ -1,0 +1,10 @@
+K_5 (complement E_5)               n= 5  max(h(G),h(Gc)) = 3/4 = 0.750000  ref = 5/7 = 0.714286  VIOLATES
+K_7 (complement E_7)               n= 7  max(h(G),h(Gc)) = 2/3 = 0.666667  ref = 3/5 = 0.600000  VIOLATES
+K_9 (complement E_9)               n= 9  max(h(G),h(Gc)) = 5/8 = 0.625000  ref = 3/5 = 0.600000  VIOLATES
+K_13 (complement E_13)             n=13  max(h(G),h(Gc)) = 7/12 = 0.583333  ref = 19/33 = 0.575758  VIOLATES
+K_11 (complement E_11)             n=11  max(h(G),h(Gc)) = 3/5 = 0.600000  ref = 3/5 = 0.600000  ties
+K_9 plus a pendant vertex          n=10  max(h(G),h(Gc)) = 10/17 = 0.588235  ref = 7/12 = 0.583333  VIOLATES
+complement of K_{1,7} u K_2        n=10  max(h(G),h(Gc)) = 10/17 = 0.588235  ref = 7/12 = 0.583333  VIOLATES
+K_6 minus an edge... (n=7: K_7 - e) n= 7  max(h(G),h(Gc)) = 11/17 = 0.647059  ref = 3/5 = 0.600000  VIOLATES
+G = K_{n-1} u K_1 (complement S_n) n= 8  max(h(G),h(Gc)) = 1 = 1.000000  ref = 5/8 = 0.625000  VIOLATES
+ALL CONFIRMED

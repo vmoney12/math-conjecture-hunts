@@ -1,0 +1,216 @@
+P3       ex(n): 0 1 1 2 2 3 3 4 4
+   equality k=1 eps=1.0000
+   VIOLATION k=2 max eps=2.0000 ex(3)=1 graph=CQ
+   VIOLATION k=3 max eps=3.0000 ex(4)=2 graph=ECO_
+   VIOLATION k=4 max eps=4.0000 ex(5)=2 graph=G?`@?_
+   VIOLATION k=5 max eps=4.0000 ex(6)=3 graph=G?`@?_
+   VIOLATION k=6 max eps=4.0000 ex(7)=3 graph=G?`@?_
+   equality k=7 eps=4.0000
+   equality k=8 eps=4.0000
+2K2      ex(n): 0 1 3 3 4 5 6 7 8
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=3.0000
+   equality k=4 eps=4.0000
+   equality k=5 eps=5.0000
+   equality k=6 eps=6.0000
+   equality k=7 eps=7.0000
+   equality k=8 eps=8.0000
+P4       ex(n): 0 1 3 3 4 6 6 7 9
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   VIOLATION k=3 max eps=4.0000 ex(4)=3 graph=DQg
+   VIOLATION k=4 max eps=6.0000 ex(5)=4 graph=EQhO
+   VIOLATION k=5 max eps=7.0000 ex(6)=6 graph=GCOcaO
+   VIOLATION k=6 max eps=9.0000 ex(7)=6 graph=HCOcaOc
+   VIOLATION k=7 max eps=9.0000 ex(8)=7 graph=HCOcaOc
+   equality k=8 eps=9.0000
+K13      ex(n): 0 1 3 4 5 6 7 8 9
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=4.0000
+   VIOLATION k=4 max eps=6.0000 ex(5)=5 graph=EQhO
+   VIOLATION k=5 max eps=7.0000 ex(6)=6 graph=FCdb?
+   VIOLATION k=6 max eps=9.0000 ex(7)=7 graph=HCOcaOc
+   VIOLATION k=7 max eps=9.0000 ex(8)=8 graph=H?bAP_o
+   equality k=8 eps=9.0000
+P5       ex(n): 0 1 3 6 6 7 9 12 12
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=7.0000 ex(5)=6 graph=EQig
+   VIOLATION k=5 max eps=9.0000 ex(6)=7 graph=FQhTO
+   VIOLATION k=6 max eps=12.0000 ex(7)=9 graph=GQhTQg
+   equality k=7 eps=12.0000
+   equality k=8 eps=12.0000
+K14      ex(n): 0 1 3 6 7 9 10 12 13
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=7.2361 ex(5)=7 graph=EEzO
+   VIOLATION k=5 max eps=9.2361 ex(6)=9 graph=GCXmd_
+   VIOLATION k=6 max eps=12.0000 ex(7)=10 graph=GQhTQg
+   VIOLATION k=7 max eps=13.0000 ex(8)=12 graph=HCdbCpc
+   equality k=8 eps=13.0000
+chair    ex(n): 0 1 3 6 6 7 9 12 12
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=7.0000 ex(5)=6 graph=EQig
+   VIOLATION k=5 max eps=9.0000 ex(6)=7 graph=FQhTO
+   VIOLATION k=6 max eps=12.0000 ex(7)=9 graph=GQhTQg
+   equality k=7 eps=12.0000
+   equality k=8 eps=12.0000
+P3+K2    ex(n): 0 1 3 6 6 6 6 7 8
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   equality k=4 eps=6.0000
+   equality k=5 eps=6.0000
+   equality k=6 eps=6.0000
+   equality k=7 eps=7.0000
+   equality k=8 eps=8.0000
+3K2      ex(n): 0 1 3 6 10 10 11 13 15
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   equality k=4 eps=10.0000
+   equality k=5 eps=10.0000
+   equality k=6 eps=11.0000
+   equality k=7 eps=13.0000
+   equality k=8 eps=15.0000
+K3       ex(n): 0 1 2 4 6 9 12 16 20
+   equality k=1 eps=1.0000
+   VIOLATION k=2 max eps=2.6728 ex(3)=2 graph=H???F?^
+   VIOLATION k=3 max eps=4.5328 ex(4)=4 graph=H??CF?^
+   VIOLATION k=4 max eps=6.9095 ex(5)=6 graph=H?BEFrw
+   VIOLATION k=5 max eps=9.6570 ex(6)=9 graph=H?BFFrw
+   VIOLATION k=6 max eps=12.8137 ex(7)=12 graph=H?Bffrw
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+C4       ex(n): 0 1 3 4 6 7 9 11 13
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   VIOLATION k=3 max eps=5.0000 ex(4)=4 graph=DQ{
+   VIOLATION k=4 max eps=7.0000 ex(5)=6 graph=FCOfw
+   VIOLATION k=5 max eps=9.1676 ex(6)=7 graph=H?`eKot
+   VIOLATION k=6 max eps=11.0415 ex(7)=9 graph=H?`eKot
+   VIOLATION k=7 max eps=12.1753 ex(8)=11 graph=H?`eKot
+   equality k=8 eps=13.0000
+paw      ex(n): 0 1 3 4 6 9 12 16 20
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   VIOLATION k=3 max eps=4.5328 ex(4)=4 graph=H??CF?^
+   VIOLATION k=4 max eps=6.9095 ex(5)=6 graph=H?BEFrw
+   VIOLATION k=5 max eps=9.6570 ex(6)=9 graph=H?BFFrw
+   VIOLATION k=6 max eps=12.8137 ex(7)=12 graph=H?Bffrw
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+diamond  ex(n): 0 1 3 4 6 9 12 16 20
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   VIOLATION k=3 max eps=5.0000 ex(4)=4 graph=DQ{
+   VIOLATION k=4 max eps=7.4710 ex(5)=6 graph=H?B@d\]
+   VIOLATION k=5 max eps=9.9500 ex(6)=9 graph=H?`cmi{
+   VIOLATION k=6 max eps=12.9208 ex(7)=12 graph=H?bffbw
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+K4       ex(n): 0 1 3 5 8 12 16 21 27
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   VIOLATION k=3 max eps=5.7446 ex(4)=5 graph=H??Fe[~
+   VIOLATION k=4 max eps=8.6159 ex(5)=8 graph=H?BDj^Z
+   VIOLATION k=5 max eps=12.4241 ex(6)=12 graph=H?be}w~
+   VIOLATION k=6 max eps=16.8990 ex(7)=16 graph=HErvf^m
+   VIOLATION k=7 max eps=21.5616 ex(8)=21 graph=HFzfvz{
+   equality k=8 eps=27.0000
+C5       ex(n): 0 1 3 6 7 9 12 16 20
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=8.0000 ex(5)=7 graph=EQjw
+   VIOLATION k=5 max eps=11.0000 ex(6)=9 graph=FQhVw
+   VIOLATION k=6 max eps=13.0000 ex(7)=12 graph=HCOcaR~
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+bull     ex(n): 0 1 3 6 6 9 12 16 20
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=7.0000 ex(5)=6 graph=EQig
+   VIOLATION k=5 max eps=9.6570 ex(6)=9 graph=H?BFFrw
+   VIOLATION k=6 max eps=12.8137 ex(7)=12 graph=H?Bffrw
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+banner   ex(n): 0 1 3 6 6 7 9 12 13
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=7.0000 ex(5)=6 graph=EQig
+   VIOLATION k=5 max eps=9.1676 ex(6)=7 graph=H?`eKot
+   VIOLATION k=6 max eps=12.0000 ex(7)=9 graph=GQhTQg
+   VIOLATION k=7 max eps=12.1753 ex(8)=12 graph=H?`eKot
+   equality k=8 eps=13.0000
+house    ex(n): 0 1 3 6 7 9 12 16 20
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=8.0000 ex(5)=7 graph=EQjw
+   VIOLATION k=5 max eps=11.0000 ex(6)=9 graph=FQhVw
+   VIOLATION k=6 max eps=13.1815 ex(7)=12 graph=HCOethm
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+K23      ex(n): 0 1 3 6 7 10 12 16 19
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=8.1876 ex(5)=7 graph=H?B@dL^
+   VIOLATION k=5 max eps=11.0125 ex(6)=10 graph=H?bLdVU
+   VIOLATION k=6 max eps=14.1723 ex(7)=12 graph=HCZTeYj
+   VIOLATION k=7 max eps=16.5616 ex(8)=16 graph=HEhethm
+   equality k=8 eps=19.0000
+bowtie   ex(n): 0 1 3 6 7 10 13 17 21
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=7.9095 ex(5)=7 graph=H?BEFrx
+   VIOLATION k=5 max eps=10.6570 ex(6)=10 graph=H?BFFrx
+   VIOLATION k=6 max eps=14.0000 ex(7)=13 graph=GQzTrg
+   VIOLATION k=7 max eps=17.3209 ex(8)=17 graph=H?Bvvry
+   equality k=8 eps=21.0000
+W4       ex(n): 0 1 3 6 8 11 15 20 24
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=9.0000 ex(5)=8 graph=EQ~w
+   VIOLATION k=5 max eps=12.2217 ex(6)=11 graph=H?`E^z|
+   VIOLATION k=6 max eps=16.2217 ex(7)=15 graph=HCR]~rx
+   VIOLATION k=7 max eps=20.2217 ex(8)=20 graph=HCR]~rx
+   equality k=8 eps=24.0000
+K5       ex(n): 0 1 3 6 9 13 18 24 30
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   VIOLATION k=4 max eps=9.7390 ex(5)=9 graph=H?Be||~
+   VIOLATION k=5 max eps=13.6503 ex(6)=13 graph=H?q~~x~
+   VIOLATION k=6 max eps=18.4996 ex(7)=18 graph=HCz^~zz
+   VIOLATION k=7 max eps=24.1701 ex(8)=24 graph=HE~v~zn
+   equality k=8 eps=30.0000
+K3+K2    ex(n): 0 1 3 6 7 9 12 16 20
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   equality k=4 eps=7.0000
+   VIOLATION k=5 max eps=9.6570 ex(6)=9 graph=H?BFFrw
+   VIOLATION k=6 max eps=12.8137 ex(7)=12 graph=H?Bffrw
+   VIOLATION k=7 max eps=16.3209 ex(8)=16 graph=H?Bvvrw
+   equality k=8 eps=20.0000
+2K3      ex(n): 0 1 3 6 10 12 15 19 24
+   equality k=1 eps=1.0000
+   equality k=2 eps=3.0000
+   equality k=3 eps=6.0000
+   equality k=4 eps=10.0000
+   VIOLATION k=5 max eps=12.5188 ex(6)=12 graph=H?rFffr
+   VIOLATION k=6 max eps=15.8137 ex(7)=15 graph=H?rfffr
+   VIOLATION k=7 max eps=19.6458 ex(8)=19 graph=H?zvfb~
+   equality k=8 eps=24.0000

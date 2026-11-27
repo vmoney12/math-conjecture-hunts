@@ -1,0 +1,6 @@
+n=3 graphs=2 identity_failures=0 min_surplus_edges_off_last=0.5858 max=4.2426406871 (star 4.1231056256) count=1 min=4.1231056256 (path 4.1231056256) count=1
+n=4 graphs=6 identity_failures=0 min_surplus_edges_off_last=0.5858 max=9.0553851381 (star 9.0553851381) count=1 min=5.5373191880 (path 5.5373191880) count=1
+n=5 graphs=21 identity_failures=0 min_surplus_edges_off_last=0.5858 max=16.0312195419 (star 16.0312195419) count=1 min=6.9515327504 (path 6.9515327504) count=1
+n=6 graphs=112 identity_failures=0 min_surplus_edges_off_last=0.5858 max=25.0199920064 (star 25.0199920064) count=1 min=8.3657463127 (path 8.3657463127) count=1
+n=7 graphs=853 identity_failures=0 min_surplus_edges_off_last=0.5858 max=36.0138862107 (star 36.0138862107) count=1 min=9.7799598751 (path 9.7799598751) count=1
+n=8 graphs=11117 identity_failures=0 min_surplus_edges_off_last=0.5858 max=49.0102030194 (star 49.0102030194) count=1 min=11.1941734375 (path 11.1941734375) count=1

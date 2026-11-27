@@ -1,0 +1,1 @@
+target OhCGKE?O@?A?A?@??O?A? n=16 m=16 sum d^2=80 | graphs 3181585 same m and sum d^2 61676 | same psi(L) 0 same psi(Q) 0 both 0 (includes the target itself)

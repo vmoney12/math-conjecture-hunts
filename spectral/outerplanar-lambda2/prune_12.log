@@ -1,0 +1,10 @@
+N=12 target=3.153017829456823 thresholds: 9:0.5649877394781895 10:1.7246460068037557 11:2.518704892398505 12:3.153017829456823 
+level 9 kept 3782
+level 10 kept 13499 4s
+level 11 kept 3973 18s
+final level 12: graphs with lambda2 >= target: 3 7s
+graphs=3
+3.164247938460 count=1 e.g. K??KOtCHKeKE
+3.158381507491 count=1 e.g. K?_Gg`@GZ@ro
+3.153017929457 count=1 e.g. K@GOOIAOTTIi
+done

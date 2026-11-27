@@ -1,0 +1,47 @@
+# cubic graphs (geng -c -d3 -D3)
+n=4 graphs=1 max(3I_e-m)=3 attained_by=1 e.g. C~
+n=6 graphs=2 max(3I_e-m)=0 attained_by=2 e.g. EFz_
+n=8 graphs=5 max(3I_e-m)=0 attained_by=2 e.g. G?zTb_
+n=10 graphs=19 max(3I_e-m)=0 attained_by=10 e.g. I?Bcu`gM?
+n=12 graphs=85 max(3I_e-m)=0 attained_by=13 e.g. K??FEagT@WB_
+n=14 graphs=509 max(3I_e-m)=0 attained_by=11 e.g. M???FBOiAgDOD_B_?
+n=16 graphs=4060 max(3I_e-m)=0 attained_by=18 e.g. O????B_sDOM?D_BO@W?M?
+n=18 graphs=41301 max(3I_e-m)=0 attained_by=28 e.g. Q??????wE_T?[?F?@W?L?@W?B_?
+# connected subcubic graphs (geng -c -D3), n = 11..14
+n=11 graphs=5524 max(3I_e-m)=4 attained_by=1 e.g. J?AEB?oE?W?
+n=12 graphs=19430 max(3I_e-m)=2 attained_by=8 e.g. K??ED@_E?gP_
+n=13 graphs=69322 max(3I_e-m)=2 attained_by=5 e.g. L??CE@_K?o@_@_
+n=14 graphs=262044 max(3I_e-m)=4 attained_by=1 e.g. M???EA_S@OA_A_@_?
+# graphs with 3*I_e - m >= 2
+11 10 4 2 J?AAD?oEAO?
+11 11 5 4 J?AEB?oE?W?
+11 13 5 2 J?ABAaGJ?w?
+11 13 5 2 J?`@CPOdBC?
+11 13 5 2 J?`@CPOKcg?
+12 13 5 2 K??ED@_E?gP_
+12 13 5 2 K??ED@_E?gDO
+12 13 5 2 K?AA@ACEAcU?
+12 13 5 2 K?AAD?oE?WX?
+12 13 5 2 K?AACH_K?oPO
+12 13 5 2 K?AACGoI?o[?
+12 13 5 2 K?AACHAK@OY?
+12 16 6 2 K?`@CPCe@cI_
+13 13 5 2 L??CE@_K?o@_@_
+13 16 6 2 L??CB@Oa@WAoB_
+13 16 6 2 L?AA@ACEAcDGe?
+13 16 6 2 L?AACH_K?oDC`_
+13 16 6 2 L?AACHAK@OQ_Q_
+14 13 5 2 M???C@_S@OA_A_`??
+14 14 6 4 M???EA_S@OA_A_@_?
+14 16 6 2 M???EA_E?gGOI_H_?
+14 16 6 2 M??CAA_S@O@_DOCo?
+14 16 6 2 M??CA?oI?oO_H_oO?
+14 16 6 2 M??CA?oI?oO_POH_?
+14 16 6 2 M??CAAAK@OA_b?OQ?
+14 16 6 2 M??CAAAK@OA_QOb??
+14 16 6 2 M??CAAAOP_@_i?T??
+14 16 6 2 M?AA@?O`ACD?e?QG?
+14 16 6 2 M?AA@?O`ACD?e?OW?
+14 16 6 2 M?AA@?O`ACD?aO[??
+14 16 6 2 M?AA@?O`ACD?aOU??
+14 19 7 2 M?AA@ACSA_dOAob??

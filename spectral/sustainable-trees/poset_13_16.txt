@@ -1,0 +1,8 @@
+n=13 trees=1301 sus=691 sus_unreached=0 non=610 non_cannot_reach_star=0
+  sanity: reachable from path (unrestricted) = 1301 of 1301
+n=14 trees=3159 sus=1682 sus_unreached=0 non=1477 non_cannot_reach_star=0
+  sanity: reachable from path (unrestricted) = 3159 of 3159
+n=15 trees=7741 sus=4182 sus_unreached=0 non=3559 non_cannot_reach_star=0
+  sanity: reachable from path (unrestricted) = 7741 of 7741
+n=16 trees=19320 sus=10522 sus_unreached=0 non=8798 non_cannot_reach_star=0
+  sanity: reachable from path (unrestricted) = 19320 of 19320

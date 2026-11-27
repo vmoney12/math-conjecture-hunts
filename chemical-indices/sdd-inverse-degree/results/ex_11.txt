@@ -1,0 +1,3 @@
+n 11 k 6: graphs 803905 IDmax 7.100000000 (1) SDDmax 86.342857143 (1) DIFFERENT  ID: J???CA@_^~_  SDD: J??????~F~_
+n 11 k 7: graphs 1870168 IDmax 6.550000000 (1) SDDmax 88.400000000 (1) DIFFERENT  ID: J???CA@o^~_  SDD: J??????~f~_
+n 11 k 8: graphs 3978187 IDmax 6.333333333 (1) SDDmax 91.488888889 (1) DIFFERENT  ID: J???CB@o^~_  SDD: J??????~v~_

@@ -1,0 +1,31 @@
+n 12 graphs 19430
+m 11 all max 9.034502466895 cnt 1 : K???C@_ECKOE
+m 11 all min 7.252425212859 cnt 1 : K??CB@OI?gP?
+m 12 all max 9.593779601758 cnt 1 : K???CB?M@KSC
+m 12 all min 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 12 mindeg>=2 max 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 12 mindeg>=2 min 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 13 all max 10.275642298719 cnt 1 : K??CA?obECGK
+m 13 all min 6.926363668333 cnt 1 : K?AA@AOEBO?w
+m 13 mindeg>=2 max 8.667159056210 cnt 1 : K?AA@AOQ@g@W
+m 13 mindeg>=2 min 6.926363668333 cnt 1 : K?AA@AOEBO?w
+m 14 all max 10.787290871132 cnt 1 : K?AA@AOQbASC
+m 14 all min 7.210207584788 cnt 1 : K?AEB?oE?WWO
+m 14 mindeg>=2 max 9.812521186559 cnt 1 : K?AAD?cEAoWO
+m 14 mindeg>=2 min 7.210207584788 cnt 1 : K?AEB?oE?WWO
+m 15 all max 11.291485844587 cnt 1 : K?AACGoIMCK_
+m 15 all min 7.476305411228 cnt 1 : K??ED@OJ?wOW
+m 15 mindeg>=2 max 10.798774228468 cnt 1 : K?`@CPODDCL?
+m 15 mindeg>=2 min 7.476305411228 cnt 1 : K??ED@OJ?wOW
+m 16 all max 11.673894239978 cnt 1 : K?`@?bGg`aI_
+m 16 all min 7.544058120210 cnt 2 : K?ABA_gdCWKO K?ABA_gdCWGW
+m 16 mindeg>=2 max 11.673894239978 cnt 1 : K?`@?bGg`aI_
+m 16 mindeg>=2 min 7.544058120210 cnt 2 : K?ABA_gdCWKO K?ABA_gdCWGW
+m 17 all max 12.029885644963 cnt 1 : K?`@CaWSPKK_
+m 17 all min 8.413429904462 cnt 1 : K?AB?paUDGOg
+m 17 mindeg>=2 max 12.029885644963 cnt 1 : K?`@CaWSPKK_
+m 17 mindeg>=2 min 8.413429904462 cnt 1 : K?AB?paUDGOg
+m 18 all max 11.390511667621 cnt 1 : K?`@CqW[AKCo
+m 18 all min 8.485281374239 cnt 1 : K?`CPagPagEG
+m 18 mindeg>=2 max 11.390511667621 cnt 1 : K?`@CqW[AKCo
+m 18 mindeg>=2 min 8.485281374239 cnt 1 : K?`CPagPagEG

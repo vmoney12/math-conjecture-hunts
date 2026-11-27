@@ -1,0 +1,29 @@
+N=10000000 |S|=14509 |U|=23632 |T|=23631 (T to N/6 only: yes)
+S first: 3 5 7 17 19 29 31 41 79 89 127 197 199 271 307 379 449 461 463 521
+U first: 4 6 12 18 30 42 60 72 108 150 180 192 198 228 240 270 312 348 420 432
+T first: 1 2 3 5 7 10 12 18 25 30 32 33 38 40 45 52 58 70 72 77
+A210681 a(1..40): 0 0 0 0 1 2 3 3 3 2 2 3 5 6 4 3 2 4 7 10 8 5 3 5 8 12 10 6 2 3 6 11 12 6 4 3 5 9 10 6
+main 2n=p+q+r: distinct shifts <= 4000000: 1339314
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 199999
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=7130 (shift 22885)
+(1a) four of S: distinct shifts <= 4000000: 1656530
+  failures m<=200000 (eligible only): 450 (count 1); largest ineligible non-representable m: 199999
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=12627 (shift 31851)
+(1b) s+T_a+T_b: distinct shifts <= 4000000: 1526293
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 2
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=16378 (shift 35995)
+(2b) p+q+x(x+1)/2: distinct shifts <= 4000000: 2578212
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 6
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=16747 (shift 29451)
+(2a) p+q+x^2: distinct shifts <= 4000000: 2480780
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 6
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=26046 (shift 50143)
+(3) three of T (to N/6): distinct shifts <= 4000000: 3301417
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 2
+  DONE m=200001..1666666 fails=0 unresolved=0 max_shift_index=936 (shift 1025)
+(4) two of S + one of T: distinct shifts <= 4000000: 3983772
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 6
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=15119 (shift 16831)
+(5) 2p+q+r: distinct shifts <= 4000000: 1344709
+  failures m<=200000 (eligible only): (count 0); largest ineligible non-representable m: 200000
+  DONE m=200001..10000000 fails=0 unresolved=0 max_shift_index=7836 (shift 25064)

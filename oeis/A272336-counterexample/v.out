@@ -1,0 +1,11 @@
+39062 reps, good, first good: (29736, 458, (0, 35, 189, 46))
+39063 reps, good, first good: (27000, 0, None)
+39064 reps, good, first good: (7920, 208, (0, 42, 70, 180))
+156251 reps, good, first good: (84192, 1214, (0, 1, 15, 395))
+156252 reps, good, first good: (81000, 0, None)
+156253 reps, good, first good: (78580, 498, (0, 0, 277, 282))
+n<=50000 failing (1,60): [39063]
+
+real	9m15.466s
+user	8m57.806s
+sys	0m0.030s

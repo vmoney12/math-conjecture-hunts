@@ -1,0 +1,6 @@
+t=40 d=10 p=2 (p/t=0.05000) s=175 m=8062 f=870 certified=True  p+1 certified=False  (f-m/9)/sqrt(m)=-0.28709398
+t=400 d=100 p=23 (p/t=0.05750) s=1753 m=809623 f=89700 certified=True  p+1 certified=False  (f-m/9)/sqrt(m)=-0.28685689
+t=4000 d=1000 p=235 (p/t=0.05875) s=17529 m=80996235 f=8997000 certified=True  p+1 certified=False  (f-m/9)/sqrt(m)=-0.28685852
+t=40000 d=10000 p=2353 (p/t=0.05883) s=175293 m=8099962353 f=899970000 certified=True  p+1 certified=False  (f-m/9)/sqrt(m)=-0.28685622
+t=400000 d=100000 p=23529 (p/t=0.05882) s=1752941 m=809999623529 f=89999700000 certified=True  p+1 certified=False  (f-m/9)/sqrt(m)=-0.2868555
+limit -395/1377 = -0.28685548  previous -23/81 = -0.28395062

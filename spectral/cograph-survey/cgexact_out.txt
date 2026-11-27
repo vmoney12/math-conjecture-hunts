@@ -1,0 +1,9 @@
+r=1 alpha=(1,1^7) m=8 n=8 connected=True threshold=True Dilworth=1  D^Q eigenvalue 8 has exact multiplicity 2  local block eigenvalues=[]  -> violates 10.10: True
+   H_8 degrees [1, 2, 3, 4, 4, 5, 6, 7] charpoly factors: (1, [(x - 9, 1), (x - 8, 2), (x**5 - 55*x**4 + 1139*x**3 - 11261*x**2 + 53580*x - 98676, 1)])
+r=2 alpha=(2,1^9) m=10 n=11 connected=True threshold=True Dilworth=1  D^Q eigenvalue 12 has exact multiplicity 2  local block eigenvalues=[13]  -> violates 10.10: True
+r=3 alpha=(3,1^11) m=12 n=14 connected=True threshold=True Dilworth=1  D^Q eigenvalue 16 has exact multiplicity 2  local block eigenvalues=[17]  -> violates 10.10: True
+r=4 alpha=(4,1^13) m=14 n=17 connected=True threshold=True Dilworth=1  D^Q eigenvalue 20 has exact multiplicity 2  local block eigenvalues=[21]  -> violates 10.10: True
+r=5 alpha=(5,1^15) m=16 n=20 connected=True threshold=skip Dilworth=1  D^Q eigenvalue 24 has exact multiplicity 2  local block eigenvalues=[25]  -> violates 10.10: True
+r=6 alpha=(6,1^17) m=18 n=23 connected=True threshold=skip Dilworth=1  D^Q eigenvalue 28 has exact multiplicity 2  local block eigenvalues=[29]  -> violates 10.10: True
+r=7 alpha=(7,1^19) m=20 n=26 connected=True threshold=skip Dilworth=1  D^Q eigenvalue 32 has exact multiplicity 2  local block eigenvalues=[33]  -> violates 10.10: True
+r=8 alpha=(8,1^21) m=22 n=29 connected=True threshold=skip Dilworth=1  D^Q eigenvalue 36 has exact multiplicity 2  local block eigenvalues=[37]  -> violates 10.10: True

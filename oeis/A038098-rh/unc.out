@@ -1,0 +1,18 @@
+li(t)-t/ln t-t/ln^2 t = 0 at t1 = 10.3973004231720426074604096057  (positive above, derivative 2/ln^3 t)
+k=3: pairs up to n=2154433; U fails (or x<t1) at n=[2, 3, 4, 5, 6, 7]... last=126; min ratio after = 1.0012
+k=4: pairs up to n=56233; U fails (or x<t1) at n=[2, 3, 4, 5, 6] last=6; min ratio after = 1.1347
+k=5: pairs up to n=6308; U fails (or x<t1) at n=[2, 3] last=3; min ratio after = 1.5202
+k=6: pairs up to n=1466; U fails (or x<t1) at n=[2] last=2; min ratio after = 1.8736
+k=7: pairs up to n=516; U fails (or x<t1) at n=[] last=None; min ratio after = 1.1657
+k=8: pairs up to n=236; U fails (or x<t1) at n=[] last=None; min ratio after = 1.7962
+k=9: pairs up to n=128; U fails (or x<t1) at n=[] last=None; min ratio after = 2.7147
+k=10: pairs up to n=78; U fails (or x<t1) at n=[] last=None; min ratio after = 4.0467
+k=11: pairs up to n=52; U fails (or x<t1) at n=[] last=None; min ratio after = 5.9716
+k=12: pairs up to n=37; U fails (or x<t1) at n=[] last=None; min ratio after = 8.7460
+k=13: pairs up to n=27; U fails (or x<t1) at n=[] last=None; min ratio after = 12.7354
+k=14: pairs up to n=21; U fails (or x<t1) at n=[] last=None; min ratio after = 18.4610
+k=23: pairs up to n=5; U fails (or x<t1) at n=[] last=None; min ratio after = 470.6186
+k=33: pairs up to n=2; U fails (or x<t1) at n=[] last=None; min ratio after = 15852.5382
+k=43: nmax=1
+k=53: nmax=1
+k=63: nmax=1

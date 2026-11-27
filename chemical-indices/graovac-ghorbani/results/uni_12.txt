@@ -1,0 +1,5 @@
+n 12 graphs 5026
+m 12 all max 10.945446666527 cnt 1 : K???????F?R~
+m 12 all min 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 12 mindeg>=2 max 6.324555320337 cnt 1 : K??ED@OI?g@_
+m 12 mindeg>=2 min 6.324555320337 cnt 1 : K??ED@OI?g@_

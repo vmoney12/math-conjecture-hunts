@@ -1,0 +1,6 @@
+n=10 graphs=2708143
+ max(l1-dbar)=1.331312518 I?AELMVbw
+ max(l1+D)=10.918985947 I?ABA_gc? bound=10.918985947
+ max(l1*D)=28.392737586 ICQRCiTlO
+ max(l1*r)=16.844927931 ICdeefRsw
+ min(l1-alpha)=-4.000000000 I??CE@oB_ bound=-6.000000000

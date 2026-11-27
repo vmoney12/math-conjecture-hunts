@@ -1,0 +1,33 @@
+n=9 maxED=55.4843786383 H?`D@`O
+conj3 minslack=-0.0000000000 HEherik
+conj5 minslack=-0.9794946746 HCZUmnV
+conj6 minslack=0.0000000000 H~~~~~~
+m=8 count=47 maxED=55.4843786383 H?`D@`O
+m=9 count=240 maxED=51.9654752428 H?`D@`S
+m=10 count=797 maxED=49.2940481441 H?aJAag
+m=11 count=2075 maxED=46.4387284460 H?aJAak
+m=12 count=4495 maxED=44.3398583775 H?`adQh
+m=13 count=8404 maxED=42.1302632627 HCQRCis
+m=14 count=13855 maxED=39.7906424246 HCQRCit
+m=15 count=20303 maxED=38.1298117671 HCQRDit
+m=16 count=26631 maxED=36.3984497195 HCQbRTj
+m=17 count=31400 maxED=34.5873599270 HCdcsvY
+m=18 count=33366 maxED=32.6857460945 HCdcsvZ
+m=19 count=31996 maxED=31.3928375355 HCdcuvZ
+m=20 count=27764 maxED=30.0561313437 HCdeuvZ
+m=21 count=21817 maxED=28.6718023669 HCZUmnV
+m=22 count=15558 maxED=27.2360396730 HQil\^m
+m=23 count=10096 maxED=25.9445545972 H?~vfb}
+m=24 count=5984 maxED=25.4891252931 H?~vfb~
+m=25 count=3247 maxED=24.6030776402 H?~vfr~
+m=26 count=1635 maxED=24.2136998621 HFzfvz{
+m=27 count=770 maxED=24.0000000000 HFzf~z{
+m=28 count=344 maxED=22.7833669176 HFzf~z}
+m=29 count=148 maxED=21.6970962558 HFzf~z~
+m=30 count=63 maxED=20.8488578018 HFzf~~~
+m=31 count=25 maxED=19.8113610907 HFzv~~~
+m=32 count=11 maxED=18.9196104469 HFz~~~~
+m=33 count=5 maxED=18.0000000000 HF~~~~~
+m=34 count=2 maxED=16.9973325934 HV~~~~~
+m=35 count=1 maxED=16.4852813742 H^~~~~~
+m=36 count=1 maxED=16.0000000000 H~~~~~~

@@ -1,0 +1,6 @@
+total 181866484 nochange 181866484 flagged 0
+total 179209759 nochange 179209759 flagged 0
+total 155868889 nochange 155868889 flagged 0
+total 169918771 nochange 169918771 flagged 0
+total 150864156 nochange 150864156 flagged 0
+total 168972506 nochange 168972506 flagged 0

@@ -1,0 +1,9 @@
+alpha=0.30  float h=4.460952e+79  h/(Sz+W)=0.3156
+alpha=0.65  float h=-5.335239e+80  h/(Sz+W)=-0.3953
+alpha=0.85  float h=4.507541e+83  h/(Sz+W)=0.3626
+alpha=0.97  float h=-6.319457e+85  h/(Sz+W)=-0.1877
+float grid (800 points in [0.005,0.999]) sign changes: 4
+  root in (0.5636, 0.5648)
+  root in (0.7303, 0.7315)
+  root in (0.9293, 0.9306)
+  root in (0.9928, 0.9940)

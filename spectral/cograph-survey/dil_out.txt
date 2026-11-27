@@ -1,0 +1,35 @@
+n=2 connected=1 Dilworth distribution={1: 1} violations=0 equality cases with nabla>=2: 0
+n=3 connected=2 Dilworth distribution={1: 2} violations=0 equality cases with nabla>=2: 0
+n=4 connected=5 Dilworth distribution={1: 4, 2: 1} violations=0 equality cases with nabla>=2: 0
+n=5 connected=12 Dilworth distribution={1: 8, 2: 4} violations=0 equality cases with nabla>=2: 0
+n=6 connected=33 Dilworth distribution={1: 16, 2: 15, 3: 2} violations=0 equality cases with nabla>=2: 0
+n=7 connected=90 Dilworth distribution={1: 32, 2: 46, 3: 12} violations=0 equality cases with nabla>=2: 0
+n=8 connected=261 Dilworth distribution={1: 64, 2: 134, 3: 58, 4: 5} violations=0 equality cases with nabla>=2: 0
+n=9 connected=766 Dilworth distribution={1: 128, 2: 364, 3: 236, 4: 38} violations=0 equality cases with nabla>=2: 2
+     ('(K1 v K1 v K1 v (K1 + K1 + ((K1 + K1) v (K1 + K1))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v K1 v K1 v (K1 + ((K1 + K1) v (K1 + K1))))', 2, [np.float64(0.0)])
+n=10 connected=2312 Dilworth distribution={1: 256, 2: 956, 3: 860, 4: 228, 5: 12} violations=0 equality cases with nabla>=2: 6
+     ('(K1 v K1 v (K1 + (K1 v (K1 + (K1 v ((K1 v K1) + (K1 v K1)))))))', 2, [np.float64(-3.0)])
+     ('(K1 v K1 v (K1 + (K1 v (K1 + K1 + ((K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v (K1 + (K1 v K1 v (K1 + ((K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v (K1 + (K1 v K1 v K1 v ((K1 v K1) + (K1 v K1)))))', 2, [np.float64(-3.0)])
+     ('(K1 v K1 v K1 v (K1 + K1 + (K1 v (K1 + K1) v (K1 + K1))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v K1 v K1 v (K1 + (K1 v (K1 + K1) v (K1 + K1))))', 2, [np.float64(0.0)])
+n=11 connected=7068 Dilworth distribution={1: 512, 2: 2424, 3: 2892, 4: 1118, 5: 122} violations=0 equality cases with nabla>=2: 10
+     ('(K1 v K1 v (K1 + (K1 v (K1 + (K1 v (K1 + (K1 v K1) + (K1 v K1)))))))', 2, [np.float64(-3.0)])
+     ('(K1 v K1 v (K1 + (K1 v (K1 + K1 + (K1 v (K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v (K1 + (K1 v K1 v (K1 + (K1 v (K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v (K1 + (K1 v K1 v K1 v (K1 + (K1 v K1) + (K1 v K1)))))', 2, [np.float64(-3.0)])
+     ('(K1 v K1 v (K1 + K1 + (K1 v (K1 + K1 + ((K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v (K1 + K1 + (K1 v K1 v (K1 + ((K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])
+     ('(K1 v K1 v K1 v (K1 + K1 + ((K1 + K1) v (K1 + K1) v (K1 + K1))))', 3, [np.float64(-0.0)])
+     ('(K1 v K1 v K1 v (K1 + K1 + (K1 v K1 v (K1 + K1) v (K1 + K1))))', 2, [np.float64(-0.0)])
+n=12 connected=21965 Dilworth distribution={1: 1024, 2: 6008, 3: 9164, 4: 4862, 5: 874, 6: 33} violations=0 equality cases with nabla>=2: 23
+     ('(K1 v (K1 + K1 + (K1 v (K1 + (K1 v ((K1 v (K1 + K1)) + (K1 v (K1 + K1))))))))', 2, [np.float64(-3.414214), np.float64(-0.585786)])
+     ('(K1 v (K1 + K1 + (K1 v (K1 + K1 + (K1 v (K1 + ((K1 + K1) v (K1 + K1))))))))', 2, [np.float64(-0.0)])
+     ('(K1 v (K1 + K1 + (K1 v (K1 + K1 + K1 + K1 + ((K1 + K1) v (K1 + K1))))))', 2, [np.float64(0.0)])
+     ('(K1 v (K1 + K1 + K1 + K1 + (K1 v ((K1 v (K1 + K1)) + (K1 v (K1 + K1))))))', 2, [np.float64(-3.414214), np.float64(-0.585786)])
+     ('(K1 v K1 v (K1 + (K1 v (K1 + (K1 v ((K1 v K1) + (K1 v K1) + (K1 v K1)))))))', 3, [np.float64(-3.0)])
+     ('(K1 v K1 v (K1 + (K1 v (K1 + (K1 v (K1 + K1 + (K1 v K1) + (K1 v K1)))))))', 2, [np.float64(-3.0)])
+     ('(K1 v K1 v (K1 + (K1 v (K1 + K1 + ((K1 + K1) v (K1 + K1) v (K1 + K1))))))', 3, [np.float64(-0.0)])
+     ('(K1 v K1 v (K1 + (K1 v (K1 + K1 + (K1 v K1 v (K1 + K1) v (K1 + K1))))))', 2, [np.float64(-0.0)])

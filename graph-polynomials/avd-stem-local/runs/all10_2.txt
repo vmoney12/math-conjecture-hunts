@@ -1,0 +1,1 @@
+graphs 3175898 violations 0 equalities 22 max avd_v-(2n+1)/3 = 0.000000 at I??ED?W`G v=0

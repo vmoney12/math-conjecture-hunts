@@ -1,0 +1,12 @@
+all graphs n=2 (no isolated-vertex restriction): graphs=1 min M2*n^2/(4m^3)=1.000000 at A_
+all graphs n=3 (no isolated-vertex restriction): graphs=3 min M2*n^2/(4m^3)=1.000000 at Bw
+all graphs n=4 (no isolated-vertex restriction): graphs=10 min M2*n^2/(4m^3)=1.000000 at CQ
+all graphs n=5 (no isolated-vertex restriction): graphs=33 min M2*n^2/(4m^3)=1.000000 at DUW
+all graphs n=6 (no isolated-vertex restriction): graphs=155 min M2*n^2/(4m^3)=1.000000 at ECO_
+all graphs n=7 (no isolated-vertex restriction): graphs=1043 min M2*n^2/(4m^3)=1.000000 at FCp`_
+all graphs n=8 (no isolated-vertex restriction): graphs=12345 min M2*n^2/(4m^3)=1.000000 at G?`@?_
+all graphs n=9 (no isolated-vertex restriction): graphs=274667 min M2*n^2/(4m^3)=1.000000 at H?bB@_W
+connected n=10: graphs=11716571 min M2*n^2/(4m^3)=1.000000 at I?BDA_gE?
+triangle-free connected n=11: graphs=90842 min M2*n^2/(4m^3)=1.000000 at J?AEB?oE?W?
+triangle-free connected n=12: graphs=1144061 min M2*n^2/(4m^3)=1.000000 at K??ED@OI?g@_
+triangle-free connected n=13: graphs=19425052 min M2*n^2/(4m^3)=1.000000 at L??CE@_K?o@_@_

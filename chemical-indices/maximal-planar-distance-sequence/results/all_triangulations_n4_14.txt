@@ -1,0 +1,13 @@
+# dseq over all maximal planar graphs (triangulations). n <= 10: nauty geng -c -d3 n 3n-6:3n-6 | planarg, canonical labels. n = 11..14: gen.py from the previous order, canonicalised with labelg, sort -u. Counts match OEIS A000109.
+# generator vs geng+planarg at n = 7..10: identical lists (5, 14, 50, 233)
+n=4 graphs=1 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=5 graphs=1 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=6 graphs=2 violating=0 same_sequence_as_P^3=2 Harary_below_P3=0 hyperWiener_above_P3=0
+n=7 graphs=5 violating=0 same_sequence_as_P^3=5 Harary_below_P3=0 hyperWiener_above_P3=0
+n=8 graphs=14 violating=0 same_sequence_as_P^3=2 Harary_below_P3=0 hyperWiener_above_P3=0
+n=9 graphs=50 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=10 graphs=233 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=11 graphs=1249 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=12 graphs=7595 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=13 graphs=49566 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0
+n=14 graphs=339722 violating=0 same_sequence_as_P^3=1 Harary_below_P3=0 hyperWiener_above_P3=0

@@ -1,0 +1,6 @@
+n=10 graphs=3059480
+ max(l1-dbar)=1.254101966 I??FEfJpw
+ max(l1+D)=10.815072906 I^~~~~~~w bound=10.918985947
+ max(l1*D)=28.088421261 ICQuefRsw
+ max(l1*r)=16.853052756 ICQuefRsw
+ min(l1-alpha)=-3.925686707 I?AA@AWX? bound=-6.000000000

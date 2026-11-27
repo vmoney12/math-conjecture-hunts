@@ -1,0 +1,5 @@
+n=9: A(J_9,x) = [1, 9, 36, 46, 1] (matches Lemma 2.18); every root has modulus < 46
+      A(G_9,x) = [1, 9, 36, 71, 57, 1]; real root in [-56,-55] (A(-56) = -2521847, A(-55) = 6597031)
+n=10: A(J_10,x) = [1, 10, 45, 58, 1] (matches Lemma 2.18); every root has modulus < 58
+      A(G_10,x) = [1, 10, 45, 108, 141, 88, 1]; real root in [-87,-86] (A(-87) = 3022868506, A(-86) = -1764087383)
+ALL CHECKS PASSED
